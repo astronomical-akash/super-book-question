@@ -1,0 +1,551 @@
+{
+  "table_of_contents": [
+    {
+      "title": "General Principles\nand Processes of\nIsolation of Elements",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          184.74308300395256,
+          63.020329138431755
+        ],
+        [
+          524.1897233201581,
+          63.020329138431755
+        ],
+        [
+          524.1897233201581,
+          193.75
+        ],
+        [
+          184.74308300395256,
+          193.75
+        ]
+      ]
+    },
+    {
+      "title": "6.1 Occurrence of Metals",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.6962890625,
+          226.67236328125
+        ],
+        [
+          183.2411067193676,
+          226.67236328125
+        ],
+        [
+          183.2411067193676,
+          239.53857421875
+        ],
+        [
+          43.6962890625,
+          239.53857421875
+        ]
+      ]
+    },
+    {
+      "title": "6.2 Concentration of Ores",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.53125,
+          631.57958984375
+        ],
+        [
+          186.99604743083003,
+          631.57958984375
+        ],
+        [
+          186.99604743083003,
+          645.95947265625
+        ],
+        [
+          44.53125,
+          645.95947265625
+        ]
+      ]
+    },
+    {
+      "title": "6.3 Extraction of Crude Metal from\nConcentrated Ore",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          296.1328125,
+          227.42919921875
+        ],
+        [
+          485.8893280632411,
+          227.42919921875
+        ],
+        [
+          485.8893280632411,
+          253.91845703125
+        ],
+        [
+          296.1328125,
+          253.91845703125
+        ]
+      ]
+    },
+    {
+      "title": "6.4 Thermodynamic Principles of Metallurgy",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          294.462890625,
+          373.1201171875
+        ],
+        [
+          529.4466403162055,
+          373.1201171875
+        ],
+        [
+          529.4466403162055,
+          386.7431640625
+        ],
+        [
+          294.462890625,
+          387.12487899322366
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          244.0869140625,
+          264.51416015625
+        ],
+        [
+          274.7021484375,
+          264.51416015625
+        ],
+        [
+          274.7021484375,
+          274.35302734375
+        ],
+        [
+          244.0869140625,
+          274.35302734375
+        ]
+      ]
+    },
+    {
+      "title": "6.5 Electrochemical Principles of Metallurgy",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          43.974609375,
+          286.083984375
+        ],
+        [
+          277.4291133880615,
+          286.083984375
+        ],
+        [
+          277.4291133880615,
+          301.3299808502197
+        ],
+        [
+          43.974609375,
+          301.3299808502197
+        ]
+      ]
+    },
+    {
+      "title": "6.6 Oxidation Reduction",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          43.974609375,
+          594.873046875
+        ],
+        [
+          180.02618980407715,
+          594.873046875
+        ],
+        [
+          180.02618980407715,
+          610.0730075836182
+        ],
+        [
+          43.974609375,
+          610.0730075836182
+        ]
+      ]
+    },
+    {
+      "title": "6.7 Refining",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          295.576171875,
+          97.25341796875
+        ],
+        [
+          369.189001083374,
+          97.25341796875
+        ],
+        [
+          369.189001083374,
+          112.1359806060791
+        ],
+        [
+          295.576171875,
+          112.1359806060791
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          327.3046875,
+          248.62060546875
+        ],
+        [
+          371.8359375,
+          248.62060546875
+        ],
+        [
+          371.8359375,
+          256.94580078125
+        ],
+        [
+          327.3046875,
+          256.94580078125
+        ]
+      ]
+    },
+    {
+      "title": "Column I Column II",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          311.6030330657959,
+          248.62060546875
+        ],
+        [
+          479.8339900970459,
+          248.62060546875
+        ],
+        [
+          479.8339900970459,
+          261.69756507873535
+        ],
+        [
+          311.6030330657959,
+          261.69756507873535
+        ]
+      ]
+    },
+    {
+      "title": "Code :",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          310.60546875,
+          362.90283203125
+        ],
+        [
+          339.8795528411865,
+          362.90283203125
+        ],
+        [
+          339.8795528411865,
+          374.6906986236572
+        ],
+        [
+          310.60546875,
+          374.6906986236572
+        ]
+      ]
+    },
+    {
+      "title": "A B C D",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          327.3046875,
+          375.76904296875
+        ],
+        [
+          407.4609375,
+          375.76904296875
+        ],
+        [
+          407.4609375,
+          388.8237247467041
+        ],
+        [
+          327.3046875,
+          388.8237247467041
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          255.2197265625,
+          670.556640625
+        ],
+        [
+          312.5537109375,
+          670.556640625
+        ],
+        [
+          312.5537109375,
+          681.1459980010986
+        ],
+        [
+          255.2197265625,
+          681.1459980010986
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          193.7109375,
+          71.52099609375
+        ],
+        [
+          373.1297359466553,
+          71.52099609375
+        ],
+        [
+          373.1297359466553,
+          91.2545108795166
+        ],
+        [
+          193.7109375,
+          91.2545108795166
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          122
+        ],
+        [
+          "Line",
+          102
+        ],
+        [
+          "ListItem",
+          59
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          443
+        ],
+        [
+          "Line",
+          89
+        ],
+        [
+          "ListItem",
+          62
+        ],
+        [
+          "SectionHeader",
+          9
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          363
+        ],
+        [
+          "Line",
+          98
+        ],
+        [
+          "ListItem",
+          26
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\20_General_Principlesand_Processes_ofIsolation_of_Elements"
+}

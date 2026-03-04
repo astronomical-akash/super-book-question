@@ -1,0 +1,1428 @@
+{
+  "metadata": {
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "chapter_number": "03",
+    "source_book": "MTG NEET Biology",
+    "section": "3.1 Algae",
+    "total_questions": 29,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-03T23:50:58.829818"
+  },
+  "questions": [
+    {
+      "id": "q8",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Floridean starch has structure similar to",
+      "question_latex": "Floridean starch has structure similar to",
+      "options": [
+        {
+          "id": "a",
+          "text": "starch and cellulose",
+          "latex": "starch and cellulose",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "amylopectin and glycogen",
+          "latex": "amylopectin and glycogen",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "mannitol and algin",
+          "latex": "mannitol and algin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "laminarin and cellulose.",
+          "latex": "laminarin and cellulose.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "(NEET 2020)"
+    },
+    {
+      "id": "q9",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following pairs is of unicellular algae?",
+      "question_latex": "Which of the following pairs is of unicellular algae?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Laminaria and Sargassum",
+          "latex": "$\\textit{Laminaria}$ and $\\textit{Sargassum}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Gelidium and Gracilaria",
+          "latex": "$\\textit{Gelidium}$ and $\\textit{Gracilaria}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Anabaena and Volvox",
+          "latex": "$\\textit{Anabaena}$ and $\\textit{Volvox}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Chlorella and Spirulina",
+          "latex": "$\\textit{Chlorella}$ and $\\textit{Spirulina}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "(NEET 2020)"
+    },
+    {
+      "id": "q10",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "An example of colonial alga is",
+      "question_latex": "An example of colonial alga is",
+      "options": [
+        {
+          "id": "a",
+          "text": "Volvox",
+          "latex": "$\\textit{Volvox}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Ulothrix",
+          "latex": "$\\textit{Ulothrix}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Spirogyra",
+          "latex": "$\\textit{Spirogyra}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Chlorella.",
+          "latex": "$\\textit{Chlorella}$.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "(NEET 2017)"
+    },
+    {
+      "id": "q11",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following statements is wrong?",
+      "question_latex": "Which one of the following statements is wrong?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Algae increase the level of dissolved oxygen in the immediate environment.",
+          "latex": "Algae increase the level of dissolved oxygen in the immediate environment.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Algin is obtained from red algae, and carrageenan from brown algae.",
+          "latex": "Algin is obtained from red algae, and carrageenan from brown algae.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Agar-agar is obtained from Gelidium and Gracilaria.",
+          "latex": "Agar-agar is obtained from $\\textit{Gelidium}$ and $\\textit{Gracilaria}$.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Laminaria and Sargassum are used as food.",
+          "latex": "$\\textit{Laminaria}$ and $\\textit{Sargassum}$ are used as food.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "(NEET-II 2016)"
+    },
+    {
+      "id": "q12",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following statements is wrong?",
+      "question_latex": "Which one of the following statements is wrong?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chlorella and Spirulina are used as space food.",
+          "latex": "$\\textit{Chlorella}$ and $\\textit{Spirulina}$ are used as space food.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Mannitol is stored food in Rhodophyceae.",
+          "latex": "Mannitol is stored food in Rhodophyceae.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Algin and carrageenan are products of algae.",
+          "latex": "Algin and carrageenan are products of algae.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Agar-agar is obtained from Gelidium and Gracilaria.",
+          "latex": "Agar-agar is obtained from $\\textit{Gelidium}$ and $\\textit{Gracilaria}$.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "(2015 Cancelled)"
+    },
+    {
+      "id": "q13",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Male gametes are flagellated in",
+      "question_latex": "Male gametes are flagellated in",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ectocarpus",
+          "latex": "$\\textit{Ectocarpus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Spirogyra",
+          "latex": "$\\textit{Spirogyra}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Polysiphonia",
+          "latex": "$\\textit{Polysiphonia}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Anabaena.",
+          "latex": "$\\textit{Anabaena.}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015 Cancelled"
+    },
+    {
+      "id": "q14",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following is wrong about Chara?",
+      "question_latex": "Which one of the following is wrong about $\\textit{Chara}$?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Upper oogonium and lower round antheridium",
+          "latex": "Upper oogonium and lower round antheridium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Globule and nucule present on the same plant",
+          "latex": "Globule and nucule present on the same plant",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Upper antheridium and lower oogonium",
+          "latex": "Upper antheridium and lower oogonium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Globule is male reproductive structure",
+          "latex": "Globule is male reproductive structure",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    },
+    {
+      "id": "q15",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following shows isogamy with non-flagellated gametes?",
+      "question_latex": "Which one of the following shows isogamy with non-flagellated gametes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sargassum",
+          "latex": "$\\textit{Sargassum}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Ectocarpus",
+          "latex": "$\\textit{Ectocarpus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Ulothrix",
+          "latex": "$\\textit{Ulothrix}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Spirogyra",
+          "latex": "$\\textit{Spirogyra}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    },
+    {
+      "id": "q16",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Select the wrong statement.",
+      "question_latex": "Select the wrong statement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In oomycetes, female gamete is smaller and motile, while male gamete is larger and nonmotile.",
+          "latex": "In oomycetes, female gamete is smaller and motile, while male gamete is larger and nonmotile.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Chlamydomonas exhibits both isogamy and anisogamy and Fucus shows oogamy.",
+          "latex": "$\\textit{Chlamydomonas}$ exhibits both isogamy and anisogamy and $\\textit{Fucus}$ shows oogamy.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Isogametes are similar in structure, function and behaviour.",
+          "latex": "Isogametes are similar in structure, function and behaviour.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Anisogametes differ either in structure, function or behaviour.",
+          "latex": "Anisogametes differ either in structure, function or behaviour.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2013"
+    },
+    {
+      "id": "q17",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Isogamous condition with non-flagellated gametes is found in",
+      "question_latex": "Isogamous condition with non-flagellated gametes is found in",
+      "options": [
+        {
+          "id": "a",
+          "text": "Volvox",
+          "latex": "$\\textit{Volvox}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Fucus",
+          "latex": "$\\textit{Fucus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Chlamydomonas",
+          "latex": "$\\textit{Chlamydomonas}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Spirogyra.",
+          "latex": "$\\textit{Spirogyra.}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2013"
+    },
+    {
+      "id": "q18",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Monoecious plant of Chara shows occurrence of",
+      "question_latex": "Monoecious plant of $\\textit{Chara}$ shows occurrence of",
+      "options": [
+        {
+          "id": "a",
+          "text": "upper antheridium and lower oogonium on the same plant",
+          "latex": "upper antheridium and lower oogonium on the same plant",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "upper oogonium and lower antheridium on the same plant",
+          "latex": "upper oogonium and lower antheridium on the same plant",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "antheridiophore and archegoniophore on the same plant",
+          "latex": "antheridiophore and archegoniophore on the same plant",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "stamen and carpel on the same plant.",
+          "latex": "stamen and carpel on the same plant.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2013"
+    },
+    {
+      "id": "q19",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following is wrongly matched?",
+      "question_latex": "Which one of the following is wrongly matched?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Spirogyra Motile gametes",
+          "latex": "$\\textit{Spirogyra}$ Motile gametes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Sargassum Chlorophyll",
+          "latex": "$\\textit{Sargassum}$ Chlorophyll",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Basidiomycetes Puffballs",
+          "latex": "Basidiomycetes Puffballs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Nostoc Water blooms",
+          "latex": "$\\textit{Nostoc}$ Water blooms",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Karnataka NEET 2013"
+    },
+    {
+      "id": "q20",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Algae have cells made up of",
+      "question_latex": "Algae have cells made up of",
+      "options": [
+        {
+          "id": "a",
+          "text": "cellulose, galactans and mannans",
+          "latex": "cellulose, galactans and mannans",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "hemicellulose, pectins and proteins",
+          "latex": "hemicellulose, pectins and proteins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "pectins, cellulose and proteins",
+          "latex": "pectins, cellulose and proteins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "cellulose, hemicellulose and pectins.",
+          "latex": "cellulose, hemicellulose and pectins.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2010"
+    },
+    {
+      "id": "q21",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Mannitol is the stored food in",
+      "question_latex": "Mannitol is the stored food in",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porphyra",
+          "latex": "$\\textit{Porphyra}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Fucus",
+          "latex": "$\\textit{Fucus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Gracillaria",
+          "latex": "$\\textit{Gracillaria}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Chara. (2009)",
+          "latex": "$\\textit{Chara. (2009)}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q22",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "If you are asked to classify the various algae into distinct groups, which of the following characters you should choose?",
+      "question_latex": "If you are asked to classify the various algae into distinct groups, which of the following characters you should choose?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nature of stored food materials in the cell",
+          "latex": "Nature of stored food materials in the cell",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Structural organization of thallus",
+          "latex": "Structural organization of thallus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Chemical composition of the cell wall",
+          "latex": "Chemical composition of the cell wall",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d"
+        }
+      ],
+      "answer": ""
+    },
+    {
+      "id": "q23",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Ulothrix can be described as a",
+      "question_latex": "$\\textit{Ulothrix}$ can be described as a",
+      "options": [
+        {
+          "id": "a",
+          "text": "filamentous alga lacking flagellated reproductive stages",
+          "latex": "filamentous alga lacking flagellated reproductive stages",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "membranous alga producing zoospores",
+          "latex": "membranous alga producing zoospores",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "filamentous alga with flagellated reproductive stages",
+          "latex": "filamentous alga with flagellated reproductive stages",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "non-motile colonial alga lacking zoospores.",
+          "latex": "non-motile colonial alga lacking zoospores.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    },
+    {
+      "id": "q24",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "An alga, very rich in protein, is",
+      "question_latex": "An alga, very rich in protein, is",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chlorella",
+          "latex": "$\\textit{Chlorella}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Nostoc",
+          "latex": "$\\textit{Nostoc}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Spirogyra",
+          "latex": "$\\textit{Spirogyra}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Ulothrix.",
+          "latex": "$\\textit{Ulothrix}$.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1997"
+    },
+    {
+      "id": "q25",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Ulothrix filaments produce",
+      "question_latex": "$\\textit{Ulothrix}$ filaments produce",
+      "options": [
+        {
+          "id": "a",
+          "text": "heterogametes",
+          "latex": "heterogametes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "basidiospores",
+          "latex": "basidiospores",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "isogametes",
+          "latex": "isogametes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "anisogametes.",
+          "latex": "anisogametes.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1997"
+    },
+    {
+      "id": "q26",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Brown algae is characterised by the presenceof",
+      "question_latex": "Brown algae is characterised by the presenceof",
+      "options": [
+        {
+          "id": "a",
+          "text": "fucoxanthin",
+          "latex": "fucoxanthin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "haematochrome",
+          "latex": "haematochrome",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "phycocyanin",
+          "latex": "phycocyanin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "phycoerythrin.",
+          "latex": "phycoerythrin.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1997"
+    },
+    {
+      "id": "q27",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The pyrenoids are made up of",
+      "question_latex": "The pyrenoids are made up of",
+      "options": [
+        {
+          "id": "a",
+          "text": "proteinaceous centre and starchy sheath",
+          "latex": "proteinaceous centre and starchy sheath",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "core of nucleic acid surrounded by protein sheath",
+          "latex": "core of nucleic acid surrounded by protein sheath",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "core of protein surrounded by fatty sheath",
+          "latex": "core of protein surrounded by fatty sheath",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "core of starch surrounded by sheath of protein.",
+          "latex": "core of starch surrounded by sheath of protein.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q28",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In Chlorophyceae, the mode of sexual reproduction is",
+      "question_latex": "In Chlorophyceae, the mode of sexual reproduction is",
+      "options": [
+        {
+          "id": "a",
+          "text": "isogamy",
+          "latex": "isogamy",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "anisogamy",
+          "latex": "anisogamy",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "oogamy",
+          "latex": "oogamy",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "all of these.",
+          "latex": "all of these.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q29",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Pyrenoids are the centres for formation of",
+      "question_latex": "Pyrenoids are the centres for formation of",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porphyra",
+          "latex": "$\\textit{Porphyra}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "enzymes",
+          "latex": "enzymes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "fat",
+          "latex": "fat",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "starch.",
+          "latex": "starch.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1993"
+    },
+    {
+      "id": "q30",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Chloroplast of Chlamydomonas is",
+      "question_latex": "Chloroplast of $\\textit{Chlamydomonas}$ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "stellate",
+          "latex": "stellate",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "cup-shaped",
+          "latex": "cup-shaped",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "collar-shaped",
+          "latex": "collar-shaped",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "spiral.",
+          "latex": "spiral.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1993"
+    },
+    {
+      "id": "q31",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In Ulothrix/Spirogyra, reduction division (meiosis) occurs at the time of",
+      "question_latex": "In $\\textit{Ulothrix}$/$\\textit{Spirogyra}$, reduction division (meiosis) occurs at the time of",
+      "options": [
+        {
+          "id": "a",
+          "text": "gamete formation",
+          "latex": "gamete formation",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "zoospore formation",
+          "latex": "zoospore formation",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "zygospore germination",
+          "latex": "zygospore germination",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "vegetative reproduction.",
+          "latex": "vegetative reproduction.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1993"
+    },
+    {
+      "id": "q32",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The common mode of sexual reproduction in Chlamydomonas is",
+      "question_latex": "The common mode of sexual reproduction in $\\textit{Chlamydomonas}$ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "isogamous",
+          "latex": "isogamous",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "anisogamous",
+          "latex": "anisogamous",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "oogamous",
+          "latex": "oogamous",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "hologamous.",
+          "latex": "hologamous.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q33",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The product of conjugation in Spirogyra or fertilization of Chlamydomonas is",
+      "question_latex": "The product of conjugation in $\\textit{Spirogyra}$ or fertilization of $\\textit{Chlamydomonas}$ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "zygospore",
+          "latex": "zygospore",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "zoospore",
+          "latex": "zoospore",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "oospore",
+          "latex": "oospore",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "carpospore.",
+          "latex": "carpospore.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q34",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Sexual reproduction involving fusion of two cells in Chlamydomonas is",
+      "question_latex": "Sexual reproduction involving fusion of two cells in $\\textit{Chlamydomonas}$ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "isogamy",
+          "latex": "isogamy",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "homogamy",
+          "latex": "homogamy",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "somatogamy",
+          "latex": "somatogamy",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "hologamy.",
+          "latex": "hologamy.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1988"
+    },
+    {
+      "id": "q35",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one is wrongly matched?",
+      "question_latex": "Which one is wrongly matched?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uniflagellate gametes Polysiphonia",
+          "latex": "Uniflagellate gametes $\textit{Polysiphonia}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Biflagellate zoospores Brown algae",
+          "latex": "Biflagellate zoospores Brown algae",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Gemma cups Marchantia",
+          "latex": "Gemma cups $\textit{Marchantia}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Unicellular organism Chlorella",
+          "latex": "Unicellular organism $\textit{Chlorella}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2018"
+    },
+    {
+      "id": "q36",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following is responsible for peat formation?",
+      "question_latex": "Which of the following is responsible for peat formation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Marchantia",
+          "latex": "$\textit{Marchantia}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Riccia",
+          "latex": "$\textit{Riccia}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Funaria",
+          "latex": "$\textit{Funaria}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Sphagnum",
+          "latex": "$\textit{Sphagnum}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "subject": "Biology",
+    "chapter": "Body Fluids andCirculation",
+    "chapter_number": "18",
+    "source_book": "MTG NEET Biology",
+    "section": "18.5 Regulation of Cardiac Activity",
+    "total_questions": 1,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T10:58:42.586779"
+  },
+  "questions": [
+    {
+      "id": "q88",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "How do parasympathetic neural signals affect the working of the heart?",
+      "question_latex": "How do parasympathetic neural signals affect the working of the heart?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reduce both heart rate and cardiac output.",
+          "latex": "Reduce both heart rate and cardiac output.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Heart rate is increased without affecting the cardiac output.",
+          "latex": "Heart rate is increased without affecting the cardiac output.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Both heart rate and cardiac output increase.",
+          "latex": "Both heart rate and cardiac output increase.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Heart rate decreases but cardiac output increases.",
+          "latex": "Heart rate decreases but cardiac output increases.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    }
+  ]
+}

@@ -1,0 +1,1359 @@
+{
+  "metadata": {
+    "subject": "Biology",
+    "chapter": "BiologicalClassification",
+    "chapter_number": "02",
+    "source_book": "MTG NEET Biology",
+    "section": "2.3 Kingdom Fungi",
+    "total_questions": 26,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T08:53:13.703541"
+  },
+  "questions": [
+    {
+      "id": "q76",
+      "type": "match_the_following",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Match column -I with column II. Choose the correct answer from the options given below.",
+      "question_latex": "Match column -I with column II. Choose the correct answer from the options given below.",
+      "columns": {
+        "list_1": [
+          {
+            "id": "A",
+            "text": "Saprophyte"
+          },
+          {
+            "id": "B",
+            "text": "Parasite"
+          },
+          {
+            "id": "C",
+            "text": "Lichens"
+          },
+          {
+            "id": "D",
+            "text": "Mycorrhiza"
+          }
+        ],
+        "list_2": [
+          {
+            "id": "i",
+            "text": "Symbiotic association of fungi with plant roots"
+          },
+          {
+            "id": "ii",
+            "text": "Decomposition of dead organic materials"
+          },
+          {
+            "id": "iii",
+            "text": "Living on living plants or animals"
+          },
+          {
+            "id": "iv",
+            "text": "Symbiotic association of algae and fungi"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "(ii) (iii) (iv) (i)",
+          "latex": "(ii) (iii) (iv) (i)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(i) (ii) (iii) (iv)",
+          "latex": "(i) (ii) (iii) (iv)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(iii) (ii) (i) (iv)",
+          "latex": "(iii) (ii) (i) (iv)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(ii) (i) (iii) (iv)",
+          "latex": "(ii) (i) (iii) (iv)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2019"
+    },
+    {
+      "id": "q77",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which among the following is not a prokaryote?",
+      "question_latex": "Which among the following is not a prokaryote?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Saccharomyces",
+          "latex": "$\\textit{Saccharomyces}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Mycobacterium",
+          "latex": "$\\textit{Mycobacterium}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Nostoc",
+          "latex": "$\\textit{Nostoc}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Oscillatoria",
+          "latex": "$\\textit{Oscillatoria}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2018"
+    },
+    {
+      "id": "q78",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "After karyogamy followed by meiosis, spores are produced exogenously in",
+      "question_latex": "After karyogamy followed by meiosis, spores are produced exogenously in",
+      "options": [
+        {
+          "id": "a",
+          "text": "Neurospora",
+          "latex": "$\\textit{Neurospora}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Alternaria",
+          "latex": "$\\textit{Alternaria}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Agaricus",
+          "latex": "$\\textit{Agaricus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Saccharomyces.",
+          "latex": "$\\textit{Saccharomyces.}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2018"
+    },
+    {
+      "id": "q79",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following is wrong for fungi?",
+      "question_latex": "Which one of the following is wrong for fungi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They are eukaryotic.",
+          "latex": "They are eukaryotic.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "All fungi possess a purely cellulosic cell wall.",
+          "latex": "All fungi possess a purely cellulosic cell wall.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "They are heterotrophic.",
+          "latex": "They are heterotrophic.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "They are both unicellular and multicellular.",
+          "latex": "They are both unicellular and multicellular.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-II 2016"
+    },
+    {
+      "id": "q80",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following statements is wrong?",
+      "question_latex": "Which one of the following statements is wrong?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eubacteria are also called false bacteria.",
+          "latex": "Eubacteria are also called false bacteria.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Phycomycetes are also called algal fungi.",
+          "latex": "Phycomycetes are also called algal fungi.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Cyanobacteria are also called blue-green algae.",
+          "latex": "Cyanobacteria are also called blue-green algae.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Golden algae are also called desmids.",
+          "latex": "Golden algae are also called desmids.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-I 2016"
+    },
+    {
+      "id": "q81",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "One of the major components of cell wall of most fungi is",
+      "question_latex": "One of the major components of cell wall of most fungi is",
+      "options": [
+        {
+          "id": "a",
+          "text": "cellulose",
+          "latex": "cellulose",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "hemicellulose",
+          "latex": "hemicellulose",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "chitin",
+          "latex": "chitin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "peptidoglycan.",
+          "latex": "peptidoglycan.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-I 2016"
+    },
+    {
+      "id": "q82",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The imperfect fungi which are decomposers of litter and help in mineral cycling belong to",
+      "question_latex": "The imperfect fungi which are decomposers of litter and help in mineral cycling belong to",
+      "options": [
+        {
+          "id": "a",
+          "text": "Phycomycetes",
+          "latex": "Phycomycetes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Ascomycetes",
+          "latex": "Ascomycetes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Deuteromycetes",
+          "latex": "Deuteromycetes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Basidiomycetes.",
+          "latex": "Basidiomycetes.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015"
+    },
+    {
+      "id": "q83",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Choose the wrong statement.",
+      "question_latex": "Choose the wrong statement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Morels and truffles are poisonous mushrooms.",
+          "latex": "Morels and truffles are poisonous mushrooms.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Yeast is unicellular and useful in fermentation.",
+          "latex": "Yeast is unicellular and useful in fermentation.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Penicillium is multicellular and produces antibiotics.",
+          "latex": "$\\textit{Penicillium}$ is multicellular and produces antibiotics.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Neurospora is used in the study of biochemical genetics.",
+          "latex": "$\\textit{Neurospora}$ is used in the study of biochemical genetics.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015"
+    },
+    {
+      "id": "q84",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following matches is correct?",
+      "question_latex": "Which one of the following matches is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mucor Reproduction by conjugation Ascomycetes",
+          "latex": "$\\textit{Mucor}$ Reproduction by conjugation Ascomycetes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Agaricus Parasitic fungus Basidiomycetes",
+          "latex": "$\\textit{Agaricus}$ Parasitic fungus Basidiomycetes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Phytophthora Aseptate mycelium Basidiomycetes",
+          "latex": "$\\textit{Phytophthora}$ Aseptate mycelium Basidiomycetes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Alternaria Sexual reproduction absent Deuteromycetes",
+          "latex": "$\\textit{Alternaria}$ Sexual reproduction absent Deuteromycetes",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q85",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following fungi contains hallucinogens?",
+      "question_latex": "Which one of the following fungi contains hallucinogens?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Morchella esculenta",
+          "latex": "$\\textit{Morchella esculenta}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Amanita muscaria",
+          "latex": "$\\textit{Amanita muscaria}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Neurospora sp.",
+          "latex": "$\\textit{Neurospora}$ sp.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Ustilago sp.",
+          "latex": "$\\textit{Ustilago}$ sp.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    },
+    {
+      "id": "q86",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following is true for fungi?",
+      "question_latex": "Which one of the following is true for fungi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They lack a rigid cell wall.",
+          "latex": "They lack a rigid cell wall.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "They are heterotrophs.",
+          "latex": "They are heterotrophs.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "They lack nuclear membrane.",
+          "latex": "They lack nuclear membrane.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "They are phagotrophs.",
+          "latex": "They are phagotrophs.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Karnataka NEET 2013"
+    },
+    {
+      "id": "q87",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The pathogen Microsporum responsible for ringworm disease in humans belongs to the same kingdom of organisms as that of",
+      "question_latex": "The pathogen $\\textit{Microsporum}$ responsible for ringworm disease in humans belongs to the same kingdom of organisms as that of",
+      "options": [
+        {
+          "id": "a",
+          "text": "Taenia, a tapeworm",
+          "latex": "$\\textit{Taenia}$, a tapeworm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Wuchereria, a filarial worm",
+          "latex": "$\\textit{Wuchereria}$, a filarial worm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Rhizopus, a mould",
+          "latex": "$\\textit{Rhizopus}$, a mould",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Ascaris, a round worm.",
+          "latex": "$\\textit{Ascaris}$, a round worm.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2011"
+    },
+    {
+      "id": "q88",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Single-celled eukaryotes are included in",
+      "question_latex": "Single-celled eukaryotes are included in",
+      "options": [
+        {
+          "id": "a",
+          "text": "protista",
+          "latex": "protista",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "fungi",
+          "latex": "fungi",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "archaea",
+          "latex": "archaea",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "monera.",
+          "latex": "monera.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2010"
+    },
+    {
+      "id": "q89",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Membrane-bound organelles are absent in",
+      "question_latex": "Membrane-bound organelles are absent in",
+      "options": [
+        {
+          "id": "a",
+          "text": "Saccharomyces",
+          "latex": "$\\textit{Saccharomyces}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Streptococcus",
+          "latex": "$\\textit{Streptococcus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Chlamydomonas",
+          "latex": "$\\textit{Chlamydomonas}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Plasmodium.",
+          "latex": "$\\textit{Plasmodium}$.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2010"
+    },
+    {
+      "id": "q90",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Black (stem) rust of wheat is caused by",
+      "question_latex": "Black (stem) rust of wheat is caused by",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alternaria solani",
+          "latex": "$\\textit{Alternaria solani}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Ustilago nuda",
+          "latex": "$\\textit{Ustilago nuda}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Puccinia graminis",
+          "latex": "$\\textit{Puccinia graminis}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Xanthomonas oryzae.",
+          "latex": "$\\textit{Xanthomonas oryzae}$.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2010"
+    },
+    {
+      "id": "q91",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one is the wrong pairing for the disease and its causal organism?",
+      "question_latex": "Which one is the wrong pairing for the disease and its causal organism?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Black rust of wheat-Puccinia graminis",
+          "latex": "Black rust of wheat-$\\textit{Puccinia graminis}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Loose smut of wheat-Ustilago nuda",
+          "latex": "Loose smut of wheat-$\\textit{Ustilago nuda}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Root knot of vegetables-Meloidogyne sp.",
+          "latex": "Root knot of vegetables-$\\textit{Meloidogyne}$ sp.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Late blight of potato-Alternaria solani",
+          "latex": "Late blight of potato-$\\textit{Alternaria solani}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q92",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which pair of the following belongs to basidiomycetes?",
+      "question_latex": "Which pair of the following belongs to basidiomycetes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Puffballs and Claviceps",
+          "latex": "Puffballs and $\\textit{Claviceps}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Peziza and stink horns",
+          "latex": "$\\textit{Peziza}$ and stink horns",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Morchella and mushrooms",
+          "latex": "$\\textit{Morchella}$ and mushrooms",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Birds nest fungi and puffballs",
+          "latex": "Birds nest fungi and puffballs",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007"
+    },
+    {
+      "id": "q93",
+      "type": "statement_based",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following environmental conditions are essential for optimum growth of Mucor on a piece of bread ?",
+      "question_latex": "Which of the following environmental conditions are essential for optimum growth of $\\textit{Mucor}$ on a piece of bread ?",
+      "statements": [
+        {
+          "id": "A",
+          "text": "Temperature of about 25°C",
+          "latex": "Temperature of about 25°C"
+        },
+        {
+          "id": "B",
+          "text": "Temperature of about 5°C",
+          "latex": "Temperature of about 5°C"
+        },
+        {
+          "id": "C",
+          "text": "Relative humidity of about 5%",
+          "latex": "Relative humidity of about 5%"
+        },
+        {
+          "id": "D",
+          "text": "Relative humidity of about 95%",
+          "latex": "Relative humidity of about 95%"
+        },
+        {
+          "id": "E",
+          "text": "A shady place",
+          "latex": "A shady place"
+        },
+        {
+          "id": "F",
+          "text": "A brightly illuminated place",
+          "latex": "A brightly illuminated place"
+        }
+      ],
+      "sub_question": "Choose the answer from the following options.",
+      "options": [
+        {
+          "id": "a",
+          "text": "B, C and F only",
+          "latex": "B, C and F only",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "A, C and E only",
+          "latex": "A, C and E only",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "A, D and E only",
+          "latex": "A, D and E only",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "B, D and E only",
+          "latex": "B, D and E only",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2006"
+    },
+    {
+      "id": "q94",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which fungal disease spreads by seed and flowers?",
+      "question_latex": "Which fungal disease spreads by seed and flowers?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Loose smut of wheat",
+          "latex": "Loose smut of wheat",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Corn smut",
+          "latex": "Corn smut",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Covered smut of barley",
+          "latex": "Covered smut of barley",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Soft rot of potato",
+          "latex": "Soft rot of potato",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2002"
+    },
+    {
+      "id": "q95",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following secretes toxins during storage conditions of crop plants?",
+      "question_latex": "Which of the following secretes toxins during storage conditions of crop plants?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aspergillus",
+          "latex": "$\\textit{Aspergillus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Penicillium",
+          "latex": "$\\textit{Penicillium}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Fusarium",
+          "latex": "$\\textit{Fusarium}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Colletotrichum",
+          "latex": "$\\textit{Colletotrichum}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2002"
+    },
+    {
+      "id": "q96",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Black rust of wheat is caused by",
+      "question_latex": "Black rust of wheat is caused by",
+      "options": [
+        {
+          "id": "a",
+          "text": "Puccinia",
+          "latex": "$\\textit{Puccinia}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Ustilago",
+          "latex": "$\\textit{Ustilago}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Albugo",
+          "latex": "$\\textit{Albugo}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Phytophthora.",
+          "latex": "$\\textit{Phytophthora}$.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2000"
+    },
+    {
+      "id": "q97",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Columella is a specialized structure found in the sporangium of",
+      "question_latex": "Columella is a specialized structure found in the sporangium of",
+      "options": [
+        {
+          "id": "a",
+          "text": "Spirogyra",
+          "latex": "$\\textit{Spirogyra}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Ulothrix",
+          "latex": "$\\textit{Ulothrix}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Rhizopus",
+          "latex": "$\\textit{Rhizopus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "none of these.",
+          "latex": "none of these.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1999"
+    },
+    {
+      "id": "q98",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Puccinia forms uredia and",
+      "question_latex": "$\\textit{Puccinia}$ forms uredia and",
+      "options": [
+        {
+          "id": "a",
+          "text": "telia on wheat leaves",
+          "latex": "telia on wheat leaves",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "aecia on barberry leaves",
+          "latex": "aecia on barberry leaves",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "pycnia on barberry leaves",
+          "latex": "pycnia on barberry leaves",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "aecia on wheat leaves.",
+          "latex": "aecia on wheat leaves.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    },
+    {
+      "id": "q99",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Mycorrhiza is correctly described as",
+      "question_latex": "Mycorrhiza is correctly described as",
+      "options": [
+        {
+          "id": "a",
+          "text": "parasitic association between roots and some fungi",
+          "latex": "parasitic association between roots and some fungi",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "symbiotic relationship between fungi and roots of some higher plants",
+          "latex": "symbiotic relationship between fungi and roots of some higher plants",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "symbiosis of algae and fungi",
+          "latex": "symbiosis of algae and fungi",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "relation of ants with the stem of some trees.",
+          "latex": "relation of ants with the stem of some trees.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1996"
+    },
+    {
+      "id": "q100",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The black rust of wheat is a fungal disease caused by",
+      "question_latex": "The black rust of wheat is a fungal disease caused by",
+      "options": [
+        {
+          "id": "a",
+          "text": "Albugo candida",
+          "latex": "$\\textit{Albugo candida}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Puccinia graminis tritici",
+          "latex": "$\\textit{Puccinia graminis tritici}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Melampsora lini",
+          "latex": "$\\textit{Melampsora lini}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Claviceps purpurea.",
+          "latex": "$\\textit{Claviceps purpurea}$.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q101",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Select the wrong statement.",
+      "question_latex": "Select the wrong statement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cell wall is present in members of fungi and plantae.",
+          "latex": "Cell wall is present in members of fungi and plantae.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Mushrooms belong to basidiomycetes.",
+          "latex": "Mushrooms belong to basidiomycetes.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Pseudopodia are locomotory and feeding structures in sporozoans.",
+          "latex": "Pseudopodia are locomotory and feeding structures in sporozoans.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Mitochondria are the powerhouse of the cell in all kingdoms except monera.",
+          "latex": "Mitochondria are the powerhouse of the cell in all kingdoms except monera.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2018"
+    }
+  ]
+}

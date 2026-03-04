@@ -1,0 +1,467 @@
+{
+  "metadata": {
+    "subject": "Physics",
+    "chapter": "Motion in aStraight Line",
+    "chapter_number": "03",
+    "source_book": "MTG NEET Physics",
+    "section": "3.4 Instantaneous Velocity and Speed",
+    "total_questions": 9,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T09:22:08.934266"
+  },
+  "questions": [
+    {
+      "id": "q7",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Two cars P and Q start from a point at the same time in a straight line and their positions are represented by xP(t) = (at + bt^2) and xO(t) = (ft - t^2). At what time do the cars have the same velocity?",
+      "question_latex": "Two cars P and Q start from a point at the same time in a straight line and their positions are represented by $x_P(t) = (at + bt^2)$ and $x_Q(t) = (ft - t^2)$. At what time do the cars have the same velocity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(a-f)/(1+b)",
+          "latex": "$\\frac{a-f}{1+b}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(a+f)/(2(b-1))",
+          "latex": "$\\frac{a+f}{2(b-1)}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(a+f)/(2(1+b))",
+          "latex": "$\\frac{a+f}{2(1+b)}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(f-a)/(2(1+b))",
+          "latex": "$\\frac{f-a}{2(1+b)}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-II 2016"
+    },
+    {
+      "id": "q8",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "If the velocity of a particle is v = At + Bt^2, where A and B are constants, then the distance travelled by it between 1 s and 2 s is",
+      "question_latex": "If the velocity of a particle is $v = At + Bt^2$, where A and B are constants, then the distance travelled by it between 1 s and 2 s is",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3/2)A + (7/3)B",
+          "latex": "$\\frac{3}{2}A + \\frac{7}{3}B$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "A/2 + B/3",
+          "latex": "$\\frac{A}{2} + \\frac{B}{3}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(3/2)A + 4B",
+          "latex": "$\\frac{3}{2}A + 4B$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "3A + 7B",
+          "latex": "$3A + 7B$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-I 2016"
+    },
+    {
+      "id": "q9",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The displacement 'x' (in meter) of a particle of mass 'm' (in kg) moving in one dimension under the action of a force, is related to time t (in sec) by t = sqrt(x) + 3. The displacement of the particle when its velocity is zero, will be",
+      "question_latex": "The displacement 'x' (in meter) of a particle of mass 'm' (in kg) moving in one dimension under the action of a force, is related to time t (in sec) by $t = \\sqrt{x} + 3$. The displacement of the particle when its velocity is zero, will be",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 m",
+          "latex": "4 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "0 m (zero)",
+          "latex": "0 m (zero)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "6 m",
+          "latex": "6 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "2 m",
+          "latex": "2 m",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Karnataka NEET 2013"
+    },
+    {
+      "id": "q10",
+      "type": "diagram_based",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_0_Figure_54.jpeg",
+        "alt_text": "distance-time curve"
+      },
+      "question_text": "A particle shows distance-time curve as given in this figure. The maximum instantaneous velocity of the particle is around the point",
+      "question_latex": "A particle shows distance-time curve as given in this figure. The maximum instantaneous velocity of the particle is around the point",
+      "options": [
+        {
+          "id": "a",
+          "text": "D",
+          "latex": "D",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "A",
+          "latex": "A",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "B",
+          "latex": "B",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "C",
+          "latex": "C",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q11",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The position x of a particle with respect to time t along x-axis is given by x = 9t^2 - t^3 where x is in metres and t in seconds. What will be the position of this particle when it achieves maximum speed along the +x direction?",
+      "question_latex": "The position x of a particle with respect to time t along x-axis is given by $x = 9t^2 - t^3$ where x is in metres and $t$ in seconds. What will be the position of this particle when it achieves maximum speed along the +x direction?",
+      "options": [
+        {
+          "id": "a",
+          "text": "54 m",
+          "latex": "54 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "81 m",
+          "latex": "81 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "24 m",
+          "latex": "24 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "32 m.",
+          "latex": "32 m.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007"
+    },
+    {
+      "id": "q12",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A particle moves along a straight line OX. At a time t (in seconds) the distance x (in metres) of the particle from O is given by x = 40 + 12t - t^3. How long would the particle travel before coming to rest?",
+      "question_latex": "A particle moves along a straight line OX. At a time $t$ (in seconds) the distance $x$ (in metres) of the particle from O is given by $x = 40 + 12t - t^3$. How long would the particle travel before coming to rest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16 m",
+          "latex": "16 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "24 m",
+          "latex": "24 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "40 m",
+          "latex": "40 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "56 m",
+          "latex": "56 m",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2006"
+    },
+    {
+      "id": "q13",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The displacement x of a particle varies with time tas x = ae^(-alpha t) + be^(beta t), where a, b, alpha and beta are positive constants. The velocity of the particle will",
+      "question_latex": "The displacement x of a particle varies with time t as $x = ae^{-\\alpha t} + be^{\\beta t}$, where a, b, $\\alpha$ and $\\beta$ are positive constants. The velocity of the particle will",
+      "options": [
+        {
+          "id": "a",
+          "text": "be independent of beta",
+          "latex": "be independent of $\\beta$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "drop to zero when alpha = beta",
+          "latex": "drop to zero when $\\alpha = \\beta$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "go on decreasing with time",
+          "latex": "go on decreasing with time",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "go on increasing with time.",
+          "latex": "go on increasing with time.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2005"
+    },
+    {
+      "id": "q14",
+      "type": "diagram_based",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_1_Figure_14.jpeg",
+        "alt_text": "displacement-time graph"
+      },
+      "question_text": "The displacement-time graph of a moving particle is shown below. The instantaneous velocity of the particle is negative at the point",
+      "question_latex": "The displacement-time graph of a moving particle is shown below. The instantaneous velocity of the particle is negative at the point",
+      "options": [
+        {
+          "id": "a",
+          "text": "E",
+          "latex": "E",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "B",
+          "latex": "B",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "C",
+          "latex": "C",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "D",
+          "latex": "D",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q15",
+      "type": "diagram_based",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_1_Figure_21.jpeg",
+        "alt_text": "Graph showing different types of motion curves"
+      },
+      "question_text": "Which of the following curve does not represent motion in one dimension?",
+      "question_latex": "Which of the following curve does not represent motion in one dimension?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Curve (a)",
+          "latex": "Curve (a)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Curve (b)",
+          "latex": "Curve (b)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Curve (c)",
+          "latex": "Curve (c)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Curve (d)",
+          "latex": "Curve (d)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    }
+  ]
+}

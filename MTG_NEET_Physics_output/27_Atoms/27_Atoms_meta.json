@@ -1,0 +1,646 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Atoms",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          298.359375,
+          111.63330078125
+        ],
+        [
+          406.2845849802371,
+          111.63330078125
+        ],
+        [
+          406.2845849802371,
+          141.14990234375
+        ],
+        [
+          298.359375,
+          141.14990234375
+        ]
+      ]
+    },
+    {
+      "title": "12.2 Alpha-Particle Scattering and\nRutherford's Nuclear Model of Atom",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          42.861328125,
+          226.67236328125
+        ],
+        [
+          259.951171875,
+          226.67236328125
+        ],
+        [
+          259.951171875,
+          254.67529296875
+        ],
+        [
+          42.861328125,
+          254.67529296875
+        ]
+      ]
+    },
+    {
+      "title": "12.3 Atomic Spectra",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          293.6279296875,
+          225.91552734375
+        ],
+        [
+          401.7786561264822,
+          225.91552734375
+        ],
+        [
+          401.7786561264822,
+          240.82768635043564
+        ],
+        [
+          293.6279296875,
+          240.29541015625
+        ]
+      ]
+    },
+    {
+      "title": "12.4 Bohr Model of the Hydrogen Atom",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          292.236328125,
+          583.14208984375
+        ],
+        [
+          500.15810276679844,
+          583.14208984375
+        ],
+        [
+          500.15810276679844,
+          597.9428848015489
+        ],
+        [
+          292.236328125,
+          597.9428848015489
+        ]
+      ]
+    },
+    {
+      "title": "12.5 The Line Spectra of the Hydrogen Atom",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          293.6363636363636,
+          134.33837890625
+        ],
+        [
+          524.1897233201581,
+          134.33837890625
+        ],
+        [
+          524.1897233201581,
+          148.71826171875
+        ],
+        [
+          293.6363636363636,
+          148.71826171875
+        ]
+      ]
+    },
+    {
+      "title": "12.6 de Broglie's Explanation of Bohr's\nSecond Postulate of Quantisation",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          292.79296875,
+          187.6953125
+        ],
+        [
+          528.695652173913,
+          187.6953125
+        ],
+        [
+          528.695652173913,
+          215.31945788964182
+        ],
+        [
+          292.79296875,
+          215.31945788964182
+        ]
+      ]
+    },
+    {
+      "title": "12.A X-Rays",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          292.8853754940711,
+          304.62646484375
+        ],
+        [
+          359.8681640625,
+          304.62646484375
+        ],
+        [
+          359.8681640625,
+          319.00634765625
+        ],
+        [
+          292.8853754940711,
+          319.00634765625
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          254.94140625,
+          622.119140625
+        ],
+        [
+          312.4110671936759,
+          622.119140625
+        ],
+        [
+          312.4110671936759,
+          633.2042594385285
+        ],
+        [
+          254.94140625,
+          633.2042594385285
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          193.7109375,
+          71.52099609375
+        ],
+        [
+          373.99209486166006,
+          71.52099609375
+        ],
+        [
+          373.99209486166006,
+          90.44189453125
+        ],
+        [
+          193.7109375,
+          90.44189453125
+        ]
+      ]
+    },
+    {
+      "title": "15. (d)",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          40.634765625,
+          299.32861328125
+        ],
+        [
+          72.919921875,
+          299.32861328125
+        ],
+        [
+          72.919921875,
+          309.16748046875
+        ],
+        [
+          40.634765625,
+          309.16748046875
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          211.859375,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          211.859375,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          134
+        ],
+        [
+          "Line",
+          76
+        ],
+        [
+          "ListItem",
+          50
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          228
+        ],
+        [
+          "Span",
+          211
+        ],
+        [
+          "ListItem",
+          71
+        ],
+        [
+          "Text",
+          15
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          192
+        ],
+        [
+          "Line",
+          112
+        ],
+        [
+          "ListItem",
+          77
+        ],
+        [
+          "TableCell",
+          12
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "PageHeader",
+          4
+        ],
+        [
+          "Form",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          273
+        ],
+        [
+          "Line",
+          200
+        ],
+        [
+          "ListItem",
+          64
+        ],
+        [
+          "ListGroup",
+          11
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Figure",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          103
+        ],
+        [
+          "Span",
+          89
+        ],
+        [
+          "Text",
+          26
+        ],
+        [
+          "Equation",
+          18
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          101
+        ],
+        [
+          "Span",
+          82
+        ],
+        [
+          "Text",
+          27
+        ],
+        [
+          "Equation",
+          22
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          97
+        ],
+        [
+          "Span",
+          93
+        ],
+        [
+          "Text",
+          20
+        ],
+        [
+          "Equation",
+          15
+        ],
+        [
+          "ListItem",
+          10
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Figure",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          41
+        ],
+        [
+          "Span",
+          32
+        ],
+        [
+          "Equation",
+          10
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\27_Atoms"
+}

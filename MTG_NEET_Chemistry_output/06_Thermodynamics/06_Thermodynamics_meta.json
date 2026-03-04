@@ -1,0 +1,718 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTER 6",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          72.6416015625,
+          77.197265625
+        ],
+        [
+          127.66798418972331,
+          77.197265625
+        ],
+        [
+          127.66798418972331,
+          130.17578125
+        ],
+        [
+          72.6416015625,
+          130.17578125
+        ]
+      ]
+    },
+    {
+      "title": "Thermodynamics",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          209.52569169960475,
+          109.36279296875
+        ],
+        [
+          494.901185770751,
+          109.36279296875
+        ],
+        [
+          494.901185770751,
+          149.47509765625
+        ],
+        [
+          209.52569169960475,
+          149.47509765625
+        ]
+      ]
+    },
+    {
+      "title": "6.1 Thermodynamic Terms",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          46.4794921875,
+          225.91552734375
+        ],
+        [
+          190.0,
+          225.91552734375
+        ],
+        [
+          190.0,
+          240.82768635043564
+        ],
+        [
+          46.4794921875,
+          240.29541015625
+        ]
+      ]
+    },
+    {
+      "title": "6.2 Applications",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.53125,
+          465.07568359375
+        ],
+        [
+          141.18577075098815,
+          465.07568359375
+        ],
+        [
+          141.18577075098815,
+          480.15488867376575
+        ],
+        [
+          44.53125,
+          479.45556640625
+        ]
+      ]
+    },
+    {
+      "title": "6.5 Enthalpies for Different Types of\nReactions",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          42.3046875,
+          612.947725072604
+        ],
+        [
+          241.0671936758893,
+          613.6979670861568
+        ],
+        [
+          241.0671936758893,
+          639.14794921875
+        ],
+        [
+          42.3046875,
+          639.14794921875
+        ]
+      ]
+    },
+    {
+      "title": "6.6 Spontaneity",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          45.9228515625,
+          298.57177734375
+        ],
+        [
+          138.93280632411066,
+          298.57177734375
+        ],
+        [
+          138.93280632411066,
+          312.95166015625
+        ],
+        [
+          45.9228515625,
+          312.95166015625
+        ]
+      ]
+    },
+    {
+      "title": "Thermodynamics",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          40.078125,
+          43.1396484375
+        ],
+        [
+          108.14229249011858,
+          43.1396484375
+        ],
+        [
+          108.14229249011858,
+          53.7353515625
+        ],
+        [
+          40.078125,
+          53.7353515625
+        ]
+      ]
+    },
+    {
+      "title": "6.7 Gibbs Energy Change and Equilibrium",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          293.90625,
+          139.2578125
+        ],
+        [
+          518.1818181818181,
+          139.2578125
+        ],
+        [
+          518.1818181818181,
+          152.880859375
+        ],
+        [
+          293.90625,
+          152.880859375
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          256.3330078125,
+          247.86376953125
+        ],
+        [
+          312.4110671936759,
+          247.86376953125
+        ],
+        [
+          312.4110671936759,
+          258.0832526621491
+        ],
+        [
+          256.3330078125,
+          258.0832526621491
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          195.25691699604744,
+          392.3765730880929
+        ],
+        [
+          374.619140625,
+          392.3765730880929
+        ],
+        [
+          374.619140625,
+          412.6331074540174
+        ],
+        [
+          195.25691699604744,
+          412.6331074540174
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          179
+        ],
+        [
+          "Span",
+          151
+        ],
+        [
+          "ListItem",
+          63
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "ListGroup",
+          10
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          208
+        ],
+        [
+          "Line",
+          129
+        ],
+        [
+          "ListItem",
+          77
+        ],
+        [
+          "Text",
+          18
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Equation",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          241
+        ],
+        [
+          "Line",
+          128
+        ],
+        [
+          "ListItem",
+          73
+        ],
+        [
+          "Text",
+          16
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          218
+        ],
+        [
+          "Line",
+          106
+        ],
+        [
+          "ListItem",
+          65
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          223
+        ],
+        [
+          "Line",
+          127
+        ],
+        [
+          "ListItem",
+          78
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          287
+        ],
+        [
+          "Line",
+          268
+        ],
+        [
+          "ListItem",
+          31
+        ],
+        [
+          "Text",
+          16
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          121
+        ],
+        [
+          "Span",
+          82
+        ],
+        [
+          "Equation",
+          38
+        ],
+        [
+          "Text",
+          22
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          87
+        ],
+        [
+          "Span",
+          76
+        ],
+        [
+          "Equation",
+          35
+        ],
+        [
+          "Text",
+          24
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          146
+        ],
+        [
+          "Line",
+          121
+        ],
+        [
+          "Equation",
+          27
+        ],
+        [
+          "Text",
+          25
+        ],
+        [
+          "ListItem",
+          9
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          128
+        ],
+        [
+          "Line",
+          78
+        ],
+        [
+          "Text",
+          23
+        ],
+        [
+          "Equation",
+          17
+        ],
+        [
+          "ListItem",
+          14
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\06_Thermodynamics"
+}

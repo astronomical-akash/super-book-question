@@ -1,0 +1,650 @@
+{
+  "table_of_contents": [
+    {
+      "title": "States of Matter 5",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          90.05700492858887,
+          94.0473575592041
+        ],
+        [
+          481.3459529876709,
+          94.0473575592041
+        ],
+        [
+          481.3459529876709,
+          150.04949378967285
+        ],
+        [
+          90.05700492858887,
+          150.04949378967285
+        ]
+      ]
+    },
+    {
+      "title": "5.1 Intermolecular Forces",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          45.9228515625,
+          227.05078125
+        ],
+        [
+          186.03709983825684,
+          227.05078125
+        ],
+        [
+          186.03709983825684,
+          241.36101722717285
+        ],
+        [
+          45.9228515625,
+          241.36101722717285
+        ]
+      ]
+    },
+    {
+      "title": "5.4 The Gaseous State",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.2529296875,
+          452.96630859375
+        ],
+        [
+          170.42630577087402,
+          452.96630859375
+        ],
+        [
+          170.42630577087402,
+          467.34619140625
+        ],
+        [
+          44.2529296875,
+          467.34619140625
+        ]
+      ]
+    },
+    {
+      "title": "5.5 The Gas Laws",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.2529296875,
+          599.03564453125
+        ],
+        [
+          145.52631187438965,
+          599.03564453125
+        ],
+        [
+          145.52631187438965,
+          613.040002822876
+        ],
+        [
+          44.2529296875,
+          613.040002822876
+        ]
+      ]
+    },
+    {
+      "title": "5.6 Ideal Gas Equation",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          296.1328125,
+          265.6494140625
+        ],
+        [
+          422.09699058532715,
+          265.6494140625
+        ],
+        [
+          422.09699058532715,
+          279.85698890686035
+        ],
+        [
+          296.1328125,
+          279.85698890686035
+        ]
+      ]
+    },
+    {
+      "title": "5.7 Kinetic Energy and Molecular Speeds",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          296.6403162055336,
+          477.1539206195547
+        ],
+        [
+          515.1778656126482,
+          477.18505859375
+        ],
+        [
+          515.1778656126482,
+          491.56494140625
+        ],
+        [
+          296.6403162055336,
+          491.56494140625
+        ]
+      ]
+    },
+    {
+      "title": "5.8 Kinetic Molecular Theory of Gases",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          45.087890625,
+          163.09814453125
+        ],
+        [
+          249.32806324110672,
+          163.09814453125
+        ],
+        [
+          249.32806324110672,
+          177.8073572120039
+        ],
+        [
+          45.087890625,
+          177.8073572120039
+        ]
+      ]
+    },
+    {
+      "title": "5.9 Behaviour of Real Gases - Deviation\nfrom Ideal Gas Behaviour",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          294.462890625,
+          150.98876953125
+        ],
+        [
+          509.1699604743083,
+          150.98876953125
+        ],
+        [
+          509.1699604743083,
+          177.47802734375
+        ],
+        [
+          294.462890625,
+          177.47802734375
+        ]
+      ]
+    },
+    {
+      "title": "5.10 Liquefaction of Gases",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          294.3873517786561,
+          67.3583984375
+        ],
+        [
+          437.07509881422925,
+          67.3583984375
+        ],
+        [
+          437.07509881422925,
+          79.4677734375
+        ],
+        [
+          294.3873517786561,
+          79.4677734375
+        ]
+      ]
+    },
+    {
+      "title": "5.11 Liquid State",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          293.6363636363636,
+          261.48681640625
+        ],
+        [
+          389.0118577075099,
+          261.48681640625
+        ],
+        [
+          389.0118577075099,
+          274.35302734375
+        ],
+        [
+          293.6363636363636,
+          274.35302734375
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          253.271484375,
+          405.8809293320426
+        ],
+        [
+          313.1620553359684,
+          405.8809293320426
+        ],
+        [
+          313.1620553359684,
+          415.88134765625
+        ],
+        [
+          253.271484375,
+          415.88134765625
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          195.25691699604744,
+          516.9167473378509
+        ],
+        [
+          374.619140625,
+          516.9167473378509
+        ],
+        [
+          374.619140625,
+          536.21826171875
+        ],
+        [
+          195.25691699604744,
+          536.21826171875
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          311
+        ],
+        [
+          "Line",
+          76
+        ],
+        [
+          "ListItem",
+          51
+        ],
+        [
+          "ListGroup",
+          10
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          161
+        ],
+        [
+          "Line",
+          125
+        ],
+        [
+          "ListItem",
+          79
+        ],
+        [
+          "Equation",
+          9
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "TableCell",
+          2
+        ],
+        [
+          "Form",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          194
+        ],
+        [
+          "Line",
+          111
+        ],
+        [
+          "ListItem",
+          77
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          214
+        ],
+        [
+          "Span",
+          187
+        ],
+        [
+          "ListItem",
+          34
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          70
+        ],
+        [
+          "Line",
+          58
+        ],
+        [
+          "Equation",
+          30
+        ],
+        [
+          "Text",
+          23
+        ],
+        [
+          "PageHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          129
+        ],
+        [
+          "Line",
+          98
+        ],
+        [
+          "Text",
+          28
+        ],
+        [
+          "Equation",
+          24
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          86
+        ],
+        [
+          "Span",
+          82
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "ListItem",
+          10
+        ],
+        [
+          "Equation",
+          6
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\05_States_of_Matter"
+}

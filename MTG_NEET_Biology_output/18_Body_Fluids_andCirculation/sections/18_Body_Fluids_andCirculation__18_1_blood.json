@@ -1,0 +1,1869 @@
+{
+  "metadata": {
+    "subject": "Biology",
+    "chapter": "Body Fluids andCirculation",
+    "chapter_number": "18",
+    "source_book": "MTG NEET Biology",
+    "section": "18.1 Blood",
+    "total_questions": 36,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T10:58:42.576755"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "match_the_following",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Match the following columns and select the correct option.",
+      "question_latex": "Match the following columns and select the correct option.",
+      "columns": {
+        "list_1": [
+          {
+            "id": "A",
+            "text": "Eosinophils"
+          },
+          {
+            "id": "B",
+            "text": "Basophils"
+          },
+          {
+            "id": "C",
+            "text": "Neutrophils"
+          },
+          {
+            "id": "D",
+            "text": "Lymphocytes"
+          }
+        ],
+        "list_2": [
+          {
+            "id": "i",
+            "text": "Immune response"
+          },
+          {
+            "id": "ii",
+            "text": "Phagocytosis"
+          },
+          {
+            "id": "iii",
+            "text": "Release histaminase, destructive enzymes"
+          },
+          {
+            "id": "iv",
+            "text": "Release granules containing histamine"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "(iii) (iv) (ii) (i)",
+          "latex": "(iii) (iv) (ii) (i)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(iv) (i) (ii) (iii)",
+          "latex": "(iv) (i) (ii) (iii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(i) (ii) (iv) (iii)",
+          "latex": "(i) (ii) (iv) (iii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(ii) (i) (iii) (iv)",
+          "latex": "(ii) (i) (iii) (iv)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2020"
+    },
+    {
+      "id": "q2",
+      "type": "match_the_following",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Match the items given in column I with those in column II and select the correct option given below.",
+      "question_latex": "Match the items given in column I with those in column II and select the correct option given below.",
+      "columns": {
+        "list_1": [
+          {
+            "id": "A",
+            "text": "Fibrinogen"
+          },
+          {
+            "id": "B",
+            "text": "Globulin"
+          },
+          {
+            "id": "C",
+            "text": "Albumin"
+          }
+        ],
+        "list_2": [
+          {
+            "id": "i",
+            "text": "Osmotic balance"
+          },
+          {
+            "id": "ii",
+            "text": "Blood clotting"
+          },
+          {
+            "id": "iii",
+            "text": "Defence mechanism"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "(iii) (ii) (i)",
+          "latex": "(iii) (ii) (i)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(i) (ii) (iii)",
+          "latex": "(i) (ii) (iii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(i) (iii) (ii)",
+          "latex": "(i) (iii) (ii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(ii) (iii) (i)",
+          "latex": "(ii) (iii) (i)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2018"
+    },
+    {
+      "id": "q3",
+      "type": "statement_based",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Adult human RBCs are enucleate. Which of the following statement(s) is/are most appropriate explanation for this feature?",
+      "question_latex": "Adult human RBCs are enucleate. Which of the following statement(s) is/are most appropriate explanation for this feature?",
+      "statements": [
+        {
+          "id": "1",
+          "text": "They do not need to reproduce."
+        },
+        {
+          "id": "2",
+          "text": "They are somatic cells."
+        },
+        {
+          "id": "3",
+          "text": "They do not metabolise."
+        },
+        {
+          "id": "4",
+          "text": "All their internal space is available for oxygen transport."
+        }
+      ],
+      "sub_question": "",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only (1)",
+          "latex": "Only (1)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(1), (3) and (4)",
+          "latex": "(1), (3) and (4)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(2) and (3)",
+          "latex": "(2) and (3)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Only (4)",
+          "latex": "Only (4)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q4",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Name the blood cells, whose reduction in number can cause clotting disorder, leading to excessive loss of blood from the body.",
+      "question_latex": "Name the blood cells, whose reduction in number can cause clotting disorder, leading to excessive loss of blood from the body.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Erythrocytes",
+          "latex": "Erythrocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Leucocytes",
+          "latex": "Leucocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Neutrophils",
+          "latex": "Neutrophils",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Thrombocytes",
+          "latex": "Thrombocytes",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-II 2016"
+    },
+    {
+      "id": "q5",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Serum differs from blood in",
+      "question_latex": "Serum differs from blood in",
+      "options": [
+        {
+          "id": "a",
+          "text": "lacking globulins",
+          "latex": "lacking globulins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "lacking albumins",
+          "latex": "lacking albumins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "lacking clotting factors",
+          "latex": "lacking clotting factors",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "lacking antibodies.",
+          "latex": "lacking antibodies.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-II 2016"
+    },
+    {
+      "id": "q6",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Erythropoiesis starts in",
+      "question_latex": "Erythropoiesis starts in",
+      "options": [
+        {
+          "id": "a",
+          "text": "spleen",
+          "latex": "spleen",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "red bone marrow",
+          "latex": "red bone marrow",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "kidney",
+          "latex": "kidney",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "liver.",
+          "latex": "liver.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015 Cancelled"
+    },
+    {
+      "id": "q7",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Person with blood group AB is considered as universal recipient because he has",
+      "question_latex": "Person with blood group AB is considered as universal recipient because he has",
+      "options": [
+        {
+          "id": "a",
+          "text": "both A and B antigens on RBC but no antibodies in the plasma",
+          "latex": "both A and B antigens on RBC but no antibodies in the plasma",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "both A and B antibodies in the plasma",
+          "latex": "both A and B antibodies in the plasma",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "no antigen on RBC and no antibody in the plasma",
+          "latex": "no antigen on RBC and no antibody in the plasma",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "both A and B antigens in the plasma but no antibodies.",
+          "latex": "both A and B antigens in the plasma but no antibodies.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    },
+    {
+      "id": "q8",
+      "type": "diagram_based",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_0_Picture_71.jpeg",
+        "alt_text": "A human blood cell"
+      },
+      "question_text": "The figure shows a human blood cell. Identify it and give its characteristics.",
+      "question_latex": "The figure shows a human blood cell. Identify it and give its characteristics.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Basophil Secretes serotonin, inflammatory response",
+          "latex": "Basophil Secretes serotonin, inflammatory response",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "B-lymphocyte Forms about 20% of blood cells involved in immune response",
+          "latex": "B-lymphocyte Forms about 20% of blood cells involved in immune response",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Neutrophil Most abundant blood cells, phagocytic",
+          "latex": "Neutrophil Most abundant blood cells, phagocytic",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Monocyte Lifespan of 3 days, produces antibodies",
+          "latex": "Monocyte Lifespan of 3 days, produces antibodies",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Karnataka NEET 2013"
+    },
+    {
+      "id": "q9",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A certain road accident patient with unknown blood group needs immediate blood transfusion. His one doctor friend at once offers his blood. What was the blood group of the donor?",
+      "question_latex": "A certain road accident patient with unknown blood group needs immediate blood transfusion. His one doctor friend at once offers his blood. What was the blood group of the donor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Blood group B",
+          "latex": "Blood group B",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Blood group AB",
+          "latex": "Blood group AB",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Blood group O",
+          "latex": "Blood group O",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Blood group A",
+          "latex": "Blood group A",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2012"
+    },
+    {
+      "id": "q10",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following human organs is often called the \"graveyard\" of RBCs?",
+      "question_latex": "Which one of the following human organs is often called the \"graveyard\" of RBCs?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gall bladder",
+          "latex": "Gall bladder",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Kidney",
+          "latex": "Kidney",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Spleen",
+          "latex": "Spleen",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Liver",
+          "latex": "Liver",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2012"
+    },
+    {
+      "id": "q11",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following plasma proteins is involved in the coagulation of blood?",
+      "question_latex": "Which one of the following plasma proteins is involved in the coagulation of blood?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Albumin",
+          "latex": "Albumin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Serum amylase",
+          "latex": "Serum amylase",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Globulin",
+          "latex": "Globulin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Fibrinogen",
+          "latex": "Fibrinogen",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2011"
+    },
+    {
+      "id": "q12",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A person with unknown blood group under ABO system, has suffered much blood loss in an accident and needs immediate blood transfusion. His friend who has valid certificate of his own blood type, offers for blood donation without delay. What would have been the type of blood group of the donor friend?",
+      "question_latex": "A person with unknown blood group under ABO system, has suffered much blood loss in an accident and needs immediate blood transfusion. His friend who has valid certificate of his own blood type, offers for blood donation without delay. What would have been the type of blood group of the donor friend?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Type B",
+          "latex": "Type B",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Type AB",
+          "latex": "Type AB",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Type O",
+          "latex": "Type O",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Type A",
+          "latex": "Type A",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2011"
+    },
+    {
+      "id": "q13",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which two of the following changes (i –iv) usually tend to occur in the plain dwellers when they move to high altitudes (3,500 m or more)?\n- (i) Increase in red blood cell size\n- (ii) Increase in red blood cell production\n- (iii)Increased breathing rate\n- (iv) Increase in thrombocyte count\n\nChanges occurring are",
+      "question_latex": "Which two of the following changes (i –iv) usually tend to occur in the plain dwellers when they move to high altitudes (3,500 m or more)?\n- (i) Increase in red blood cell size\n- (ii) Increase in red blood cell production\n- (iii)Increased breathing rate\n- (iv) Increase in thrombocyte count\n\nChanges occurring are",
+      "options": [
+        {
+          "id": "a",
+          "text": "(ii) and (iii)",
+          "latex": "(ii) and (iii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(iii) and (iv)",
+          "latex": "(iii) and (iv)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(i) and (iv)",
+          "latex": "(i) and (iv)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(i) and (ii).",
+          "latex": "(i) and (ii).",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2010"
+    },
+    {
+      "id": "q14",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The haemoglobin content per 100 mL of blood of a normal healthy human adult is",
+      "question_latex": "The haemoglobin content per 100 mL of blood of a normal healthy human adult is",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 11 gm",
+          "latex": "5 11 gm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "25 30 gm",
+          "latex": "25 30 gm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "17 20 gm",
+          "latex": "17 20 gm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "12 16 gm.",
+          "latex": "12 16 gm.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2010"
+    },
+    {
+      "id": "q15",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "There is no DNA in",
+      "question_latex": "There is no DNA in",
+      "options": [
+        {
+          "id": "a",
+          "text": "mature RBCs",
+          "latex": "mature RBCs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "a mature spermatozoan",
+          "latex": "a mature spermatozoan",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "hair root",
+          "latex": "hair root",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "an enucleated ovum",
+          "latex": "an enucleated ovum",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q16",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Globulins contained in human blood plasma are primarily involved in",
+      "question_latex": "Globulins contained in human blood plasma are primarily involved in",
+      "options": [
+        {
+          "id": "a",
+          "text": "osmotic balance of body fluids",
+          "latex": "osmotic balance of body fluids",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "oxygen transport in the blood",
+          "latex": "oxygen transport in the blood",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "clotting of blood",
+          "latex": "clotting of blood",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "defence mechanisms of body.",
+          "latex": "defence mechanisms of body.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q17",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The most popularly known blood grouping is the ABO grouping. It is named ABO and not ABC, because \"O\" in it refers to having",
+      "question_latex": "The most popularly known blood grouping is the ABO grouping. It is named ABO and not ABC, because \"O\" in it refers to having",
+      "options": [
+        {
+          "id": "a",
+          "text": "overdominance of this type on the genes for A and B types",
+          "latex": "overdominance of this type on the genes for A and B types",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "one antibody only either anti A or anti B on the RBCs",
+          "latex": "one antibody only either anti A or anti B on the RBCs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "no antigens A and B on RBCs",
+          "latex": "no antigens A and B on RBCs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "other antigens besides A and B on RBCs.",
+          "latex": "other antigens besides A and B on RBCs.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q18",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The most active phagocytic white blood cells are",
+      "question_latex": "The most active phagocytic white blood cells are",
+      "options": [
+        {
+          "id": "a",
+          "text": "eosinophils and lymphocytes",
+          "latex": "eosinophils and lymphocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "neutrophils and monocytes",
+          "latex": "neutrophils and monocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "neutrophils and eosinophils",
+          "latex": "neutrophils and eosinophils",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "lymphocytes and macrophages.",
+          "latex": "lymphocytes and macrophages.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q19",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which type of white blood cells are concerned with the release of histamine and the natural anticoagulant heparin?",
+      "question_latex": "Which type of white blood cells are concerned with the release of histamine and the natural anticoagulant heparin?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eosinophils",
+          "latex": "Eosinophils",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Monocytes",
+          "latex": "Monocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Neutrophils",
+          "latex": "Neutrophils",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Basophils",
+          "latex": "Basophils",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q20",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A drop of each of the following, is placed separately on four slides. Which of them will not coagulate?",
+      "question_latex": "A drop of each of the following, is placed separately on four slides. Which of them will not coagulate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Blood serum",
+          "latex": "Blood serum",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Sample from the thoracic duct of lymphatic system",
+          "latex": "Sample from the thoracic duct of lymphatic system",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Whole blood from pulmonary vein",
+          "latex": "Whole blood from pulmonary vein",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Blood plasma",
+          "latex": "Blood plasma",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007"
+    },
+    {
+      "id": "q21",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "You are required to draw blood from a patient and to keep it in a test tube for analysis of blood corpuscles and plasma. You are also provided with the following four types of test tubes. Which of these you will not use for the purpose?",
+      "question_latex": "You are required to draw blood from a patient and to keep it in a test tube for analysis of blood corpuscles and plasma. You are also provided with the following four types of test tubes. Which of these you will not use for the purpose?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test tube containing calcium bicarbonate",
+          "latex": "Test tube containing calcium bicarbonate",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Chilled test tube",
+          "latex": "Chilled test tube",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Test tube containing heparin",
+          "latex": "Test tube containing heparin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Test tube containing sodium oxalate",
+          "latex": "Test tube containing sodium oxalate",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2004"
+    },
+    {
+      "id": "q22",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In the ABO system of blood groups, if both antigens are present but no antibody, the blood group of the individual would be",
+      "question_latex": "In the ABO system of blood groups, if both antigens are present but no antibody, the blood group of the individual would be",
+      "options": [
+        {
+          "id": "a",
+          "text": "B",
+          "latex": "B",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "O",
+          "latex": "O",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "AB",
+          "latex": "AB",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A.",
+          "latex": "A.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q23",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "What is correct for blood group O?",
+      "question_latex": "What is correct for blood group O?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No antigens but both a and b antibodies are present.",
+          "latex": "No antigens but both a and b antibodies are present.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "A antigen and b antibody present.",
+          "latex": "A antigen and b antibody present.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Antigen and antibody both absent.",
+          "latex": "Antigen and antibody both absent.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A and B antigens and a, b antibodies present.",
+          "latex": "A and B antigens and a, b antibodies present.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2001"
+    },
+    {
+      "id": "q24",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Erythroblastosis fetalis is caused when fertilisation takes place between gametes of",
+      "question_latex": "Erythroblastosis fetalis is caused when fertilisation takes place between gametes of",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rh– female and Rh+ male",
+          "latex": "Rh– female and Rh+ male",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Rh+ female and Rh– male",
+          "latex": "Rh+ female and Rh– male",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Rh+ female and Rh+ male",
+          "latex": "Rh+ female and Rh+ male",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Rh– female and Rh– male.",
+          "latex": "Rh– female and Rh– male.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2000"
+    },
+    {
+      "id": "q25",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which statement is true for WBC?",
+      "question_latex": "Which statement is true for WBC?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non-nucleated",
+          "latex": "Non-nucleated",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "In deficiency, cancer is caused",
+          "latex": "In deficiency, cancer is caused",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Manufactured in thymus",
+          "latex": "Manufactured in thymus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Can squeeze through blood capillaries",
+          "latex": "Can squeeze through blood capillaries",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2000"
+    },
+    {
+      "id": "q26",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which is the principal cation in the plasma of the blood?",
+      "question_latex": "Which is the principal cation in the plasma of the blood?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Potassium",
+          "latex": "Potassium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Magnesium",
+          "latex": "Magnesium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Calcium",
+          "latex": "Calcium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Sodium",
+          "latex": "Sodium",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1999"
+    },
+    {
+      "id": "q27",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The blood group, with antibody-A and antibody-B is",
+      "question_latex": "The blood group, with antibody-A and antibody-B is",
+      "options": [
+        {
+          "id": "a",
+          "text": "O",
+          "latex": "O",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "B",
+          "latex": "B",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "A",
+          "latex": "A",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "AB.",
+          "latex": "AB.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1999"
+    },
+    {
+      "id": "q28",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The problem, due to Rh– factor arises when the blood of two (Rh+ and Rh–) mix up",
+      "question_latex": "The problem, due to Rh– factor arises when the blood of two (Rh+ and Rh–) mix up",
+      "options": [
+        {
+          "id": "a",
+          "text": "during pregnancy",
+          "latex": "during pregnancy",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "in a test tube",
+          "latex": "in a test tube",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "through transfusion",
+          "latex": "through transfusion",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "both (a) and (c).",
+          "latex": "both (a) and (c).",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1999"
+    },
+    {
+      "id": "q29",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following is agranulocyte?",
+      "question_latex": "Which of the following is agranulocyte?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Basophil",
+          "latex": "Basophil",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Neutrophil",
+          "latex": "Neutrophil",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Lymphocyte",
+          "latex": "Lymphocyte",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Eosinophil",
+          "latex": "Eosinophil",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1997"
+    },
+    {
+      "id": "q30",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The life span of human WBC is approximately",
+      "question_latex": "The life span of human WBC is approximately",
+      "options": [
+        {
+          "id": "a",
+          "text": "between 2 to 3 months",
+          "latex": "between 2 to 3 months",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "more than 4 months",
+          "latex": "more than 4 months",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "less than 10 days",
+          "latex": "less than 10 days",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "between 20 to 30 days.",
+          "latex": "between 20 to 30 days.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1997"
+    },
+    {
+      "id": "q31",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Vitamin K is required for",
+      "question_latex": "Vitamin K is required for",
+      "options": [
+        {
+          "id": "a",
+          "text": "change of prothrombin into thrombin",
+          "latex": "change of prothrombin into thrombin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "synthesis of prothrombin",
+          "latex": "synthesis of prothrombin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "change of fibrinogen to fibrin",
+          "latex": "change of fibrinogen to fibrin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "formation of thromboplastin.",
+          "latex": "formation of thromboplastin.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1993"
+    },
+    {
+      "id": "q32",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Cells formed in bone marrow include",
+      "question_latex": "Cells formed in bone marrow include",
+      "options": [
+        {
+          "id": "a",
+          "text": "RBCs",
+          "latex": "RBCs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "RBCs and leucocytes",
+          "latex": "RBCs and leucocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "leucocytes",
+          "latex": "leucocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "lymphocytes.",
+          "latex": "lymphocytes.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1992"
+    },
+    {
+      "id": "q33",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Component of blood responsible for producing antibodies is",
+      "question_latex": "Component of blood responsible for producing antibodies is",
+      "options": [
+        {
+          "id": "a",
+          "text": "thrombocytes",
+          "latex": "thrombocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "monocytes",
+          "latex": "monocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "erythrocytes",
+          "latex": "erythrocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "lymphocytes.",
+          "latex": "lymphocytes.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1992"
+    },
+    {
+      "id": "q34",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Blood group AB has",
+      "question_latex": "Blood group AB has",
+      "options": [
+        {
+          "id": "a",
+          "text": "no antigen",
+          "latex": "no antigen",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "no antibody",
+          "latex": "no antibody",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "neither antigen nor antibody",
+          "latex": "neither antigen nor antibody",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "both antigen and antibody.",
+          "latex": "both antigen and antibody.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q35",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Carbonic anhydrase occurs in",
+      "question_latex": "Carbonic anhydrase occurs in",
+      "options": [
+        {
+          "id": "a",
+          "text": "lymphocytes",
+          "latex": "lymphocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "blood plasma",
+          "latex": "blood plasma",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "RBCs",
+          "latex": "RBCs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "leucocytes.",
+          "latex": "leucocytes.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q36",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Removal of calcium from freshly collected blood would",
+      "question_latex": "Removal of calcium from freshly collected blood would",
+      "options": [
+        {
+          "id": "a",
+          "text": "cause delayed clotting",
+          "latex": "cause delayed clotting",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "prevent clotting",
+          "latex": "prevent clotting",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Missing option",
+          "latex": "Missing option",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Missing option",
+          "latex": "Missing option",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET YYYY"
+    }
+  ]
+}

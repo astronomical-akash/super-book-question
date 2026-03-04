@@ -1,0 +1,784 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Oscillations",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          258.837890625,
+          110.11962890625
+        ],
+        [
+          447.5889328063241,
+          110.11962890625
+        ],
+        [
+          447.5889328063241,
+          141.14990234375
+        ],
+        [
+          258.837890625,
+          141.14990234375
+        ]
+      ]
+    },
+    {
+      "title": "14.3 Simple Harmonic Motion",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          42.861328125,
+          225.91552734375
+        ],
+        [
+          200.51383399209487,
+          225.91552734375
+        ],
+        [
+          200.51383399209487,
+          240.29541015625
+        ],
+        [
+          42.861328125,
+          240.29541015625
+        ]
+      ]
+    },
+    {
+      "title": "14.4 Simple Harmonic Motion and Uniform\nCircular Motion",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          293.349609375,
+          568.00537109375
+        ],
+        [
+          529.4466403162055,
+          568.00537109375
+        ],
+        [
+          529.4466403162055,
+          595.6921587608906
+        ],
+        [
+          293.349609375,
+          595.6921587608906
+        ]
+      ]
+    },
+    {
+      "title": "14.5 Velocity and Acceleration in Simple\nHarmonic Motion",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          41.748046875,
+          118.44482421875
+        ],
+        [
+          279.3675889328063,
+          118.44482421875
+        ],
+        [
+          279.3675889328063,
+          144.93408203125
+        ],
+        [
+          41.748046875,
+          144.93408203125
+        ]
+      ]
+    },
+    {
+      "title": "14.6 Force Law for Simple Harmonic Motion",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          41.19140625,
+          327.33154296875
+        ],
+        [
+          272.75390625,
+          327.33154296875
+        ],
+        [
+          272.75390625,
+          343.0100040435791
+        ],
+        [
+          41.19140625,
+          343.0100040435791
+        ]
+      ]
+    },
+    {
+      "title": "14.7 Energy in Simple Harmonic Motion",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          42.3046875,
+          486.26708984375
+        ],
+        [
+          249.63828086853027,
+          486.26708984375
+        ],
+        [
+          249.63828086853027,
+          501.4219913482666
+        ],
+        [
+          42.3046875,
+          501.4219913482666
+        ]
+      ]
+    },
+    {
+      "title": "14.8 Some Systems Executing Simple Harmonic",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          42.861328125,
+          299.70703125
+        ],
+        [
+          280.1185770750988,
+          299.70703125
+        ],
+        [
+          280.1185770750988,
+          326.953125
+        ],
+        [
+          42.861328125,
+          326.953125
+        ]
+      ]
+    },
+    {
+      "title": "14.9 Damped Simple Harmonic Motion",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          292.79296875,
+          398.47412109375
+        ],
+        [
+          495.41015625,
+          398.47412109375
+        ],
+        [
+          495.41015625,
+          412.85400390625
+        ],
+        [
+          292.79296875,
+          412.85400390625
+        ]
+      ]
+    },
+    {
+      "title": "14.10 Forced Oscillations and Resonance",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          290.6324110671937,
+          501.161665053243
+        ],
+        [
+          501.533203125,
+          501.40380859375
+        ],
+        [
+          501.533203125,
+          515.78369140625
+        ],
+        [
+          290.6324110671937,
+          515.78369140625
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          255.33596837944663,
+          67.73681640625
+        ],
+        [
+          314.501953125,
+          67.73681640625
+        ],
+        [
+          314.501953125,
+          78.7754114230397
+        ],
+        [
+          255.33596837944663,
+          78.7754114230397
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          194.82421875,
+          201.06485963213942
+        ],
+        [
+          374.74308300395256,
+          201.06485963213942
+        ],
+        [
+          374.74308300395256,
+          220.99609375
+        ],
+        [
+          194.82421875,
+          220.99609375
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          39.7998046875,
+          522.59521484375
+        ],
+        [
+          71.5283203125,
+          522.59521484375
+        ],
+        [
+          71.5283203125,
+          530.92041015625
+        ],
+        [
+          39.7998046875,
+          530.92041015625
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          132
+        ],
+        [
+          "Line",
+          86
+        ],
+        [
+          "ListItem",
+          49
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          182
+        ],
+        [
+          "Line",
+          96
+        ],
+        [
+          "ListItem",
+          58
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Figure",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          462
+        ],
+        [
+          "Line",
+          96
+        ],
+        [
+          "ListItem",
+          54
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "Figure",
+          5
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          211
+        ],
+        [
+          "Line",
+          109
+        ],
+        [
+          "ListItem",
+          58
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          216
+        ],
+        [
+          "Line",
+          112
+        ],
+        [
+          "ListItem",
+          65
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "TableCell",
+          122
+        ],
+        [
+          "Line",
+          76
+        ],
+        [
+          "Span",
+          46
+        ],
+        [
+          "Text",
+          19
+        ],
+        [
+          "Equation",
+          17
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          115
+        ],
+        [
+          "Span",
+          100
+        ],
+        [
+          "Text",
+          31
+        ],
+        [
+          "Equation",
+          25
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          87
+        ],
+        [
+          "Line",
+          70
+        ],
+        [
+          "Equation",
+          25
+        ],
+        [
+          "Text",
+          23
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          87
+        ],
+        [
+          "Line",
+          75
+        ],
+        [
+          "Equation",
+          27
+        ],
+        [
+          "Text",
+          25
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          88
+        ],
+        [
+          "Line",
+          72
+        ],
+        [
+          "Equation",
+          30
+        ],
+        [
+          "Text",
+          22
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\14_Oscillations"
+}

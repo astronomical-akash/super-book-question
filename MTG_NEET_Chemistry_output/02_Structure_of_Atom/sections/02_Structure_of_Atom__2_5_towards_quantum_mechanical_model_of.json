@@ -1,0 +1,504 @@
+{
+  "metadata": {
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "chapter_number": "02",
+    "source_book": "MTG NEET Chemistry",
+    "section": "2.5 Towards Quantum Mechanical Model of",
+    "total_questions": 10,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T10:24:21.805522"
+  },
+  "questions": [
+    {
+      "id": "q26",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In hydrogen atom, the de Broglie wavelength of an electron in the second Bohr orbit is [Given that Bohr radius, a0 = 52.9 pm ]",
+      "question_latex": "In hydrogen atom, the de Broglie wavelength of an electron in the second Bohr orbit is [Given that Bohr radius, $a_0 = 52.9 \\text{ pm}$ ]",
+      "options": [
+        {
+          "id": "a",
+          "text": "211.6 pm",
+          "latex": "211.6 pm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$211.6 \\, \\pi \\, pm$",
+          "latex": "$211.6 \\, \\pi \\, pm$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$52.9 \\, \\pi \\, pm$",
+          "latex": "$52.9 \\, \\pi \\, pm$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "105.8 pm",
+          "latex": "105.8 pm",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Odisha NEET 2019"
+    },
+    {
+      "id": "q27",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A 0.66 kg ball is moving with a speed of 100 m/s. The associated wavelength will be (h = 6.6 x 10^-34 J s)",
+      "question_latex": "A 0.66 kg ball is moving with a speed of 100 m/s. The associated wavelength will be $(h = 6.6 \\times 10^{-34} \\text{ J s})$",
+      "options": [
+        {
+          "id": "a",
+          "text": "$6.6 \\times 10^{-32} \\text{ m}$",
+          "latex": "$6.6 \\times 10^{-32} \\text{ m}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$6.6 \\times 10^{-34}$ m",
+          "latex": "$6.6 \\times 10^{-34}$ m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$1.0 \\times 10^{-35} \\text{ m}$",
+          "latex": "$1.0 \\times 10^{-35} \\text{ m}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "$1.0 \\times 10^{-32}$ m",
+          "latex": "$1.0 \\times 10^{-32}$ m",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2010"
+    },
+    {
+      "id": "q28",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "If uncertainty in position and momentum are equal, then uncertainty in velocity is",
+      "question_latex": "If uncertainty in position and momentum are equal, then uncertainty in velocity is",
+      "options": [
+        {
+          "id": "a",
+          "text": "$\\frac{1}{m}\\sqrt{\\frac{h}{\\pi}}$",
+          "latex": "$\\frac{1}{m}\\sqrt{\\frac{h}{\\pi}}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$\\sqrt{\\frac{h}{\\pi}}$",
+          "latex": "$\\sqrt{\\frac{h}{\\pi}}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{1}{2m}\\sqrt{\\frac{h}{\\pi}}$",
+          "latex": "$\\frac{1}{2m}\\sqrt{\\frac{h}{\\pi}}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "$\\sqrt{\\frac{h}{2\\pi}}$",
+          "latex": "$\\sqrt{\\frac{h}{2\\pi}}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q29",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The measurement of the electron position is associated with an uncertainty in momentum, which is equal to 1 x 10^-18 g cm s^-1. The uncertainty in electron velocity is (mass of an electron is 9 x 10^-28 g)",
+      "question_latex": "The measurement of the electron position is associated with an uncertainty in momentum, which is equal to $1 \\times 10^{-18}$ g cm s$^{-1}$. The uncertainty in electron velocity is (mass of an electron is $9 \\times 10^{-28} \\text{ g}$)",
+      "options": [
+        {
+          "id": "a",
+          "text": "$1 \\times 10^5 \\text{ cm s}^{-1}$",
+          "latex": "$1 \\times 10^5 \\text{ cm s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$1 \\times 10^{11} \\text{ cm s}^{-1}$",
+          "latex": "$1 \\times 10^{11} \\text{ cm s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$1 \\times 10^9 \\text{ cm s}^{-1}$",
+          "latex": "$1 \\times 10^9 \\text{ cm s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "$1 \\times 10^6 \\text{ cm s}^{-1}$",
+          "latex": "$1 \\times 10^6 \\text{ cm s}^{-1}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q30",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Given: The mass of electron is 9.11 x 10^-31 kg, Planck constant is 6.626 x 10^-34 J s, the uncertainty involved in the measurement of velocity within a distance of 0.1 Å is",
+      "question_latex": "Given: The mass of electron is $9.11 \\times 10^{-31}$ kg, Planck constant is $6.626 \\times 10^{-34}$ J s, the uncertainty involved in the measurement of velocity within a distance of 0.1 Å is",
+      "options": [
+        {
+          "id": "a",
+          "text": "$5.79 \\times 10^5 \\text{ m s}^{-1}$",
+          "latex": "$5.79 \\times 10^5 \\text{ m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$5.79 \\times 10^6 \\text{ m s}^{-1}$",
+          "latex": "$5.79 \\times 10^6 \\text{ m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$5.79 \\times 10^7 \\text{ m s}^{-1}$",
+          "latex": "$5.79 \\times 10^7 \\text{ m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "$5.79 \\times 10^8 \\text{ m s}^{-1}$",
+          "latex": "$5.79 \\times 10^8 \\text{ m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q31",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The uncertainty in momentum of an electron is 1 x 10^-5 kg m/s. The uncertainty in its position will be (h = 6.62 x 10^-34 kg m^2/s)",
+      "question_latex": "The uncertainty in momentum of an electron is $1 \\times 10^{-5}$ kg m/s. The uncertainty in its position will be $(h = 6.62 \\times 10^{-34} \\text{ kg m}^2/\\text{s})$",
+      "options": [
+        {
+          "id": "a",
+          "text": "$5.27 \\times 10^{-30}$ m",
+          "latex": "$5.27 \\times 10^{-30}$ m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$1.05 \\times 10^{-26}$ m",
+          "latex": "$1.05 \\times 10^{-26}$ m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$1.05 \\times 10^{-28}$ m",
+          "latex": "$1.05 \\times 10^{-28}$ m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "$5.25 \\times 10^{-28}$ m",
+          "latex": "$5.25 \\times 10^{-28}$ m",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1999"
+    },
+    {
+      "id": "q32",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The de Broglie wavelength of a particle with mass 1 g and velocity 100 m/s is",
+      "question_latex": "The de Broglie wavelength of a particle with mass 1 g and velocity 100 m/s is",
+      "options": [
+        {
+          "id": "a",
+          "text": "$6.63 \\times 10^{-35}$ m",
+          "latex": "$6.63 \\times 10^{-35}$ m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$6.63 \\times 10^{-34}$ m",
+          "latex": "$6.63 \\times 10^{-34}$ m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$6.63 \\times 10^{-33}$ m",
+          "latex": "$6.63 \\times 10^{-33}$ m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "$6.65 \\times 10^{-35}$ m",
+          "latex": "$6.65 \\times 10^{-35}$ m",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1999"
+    },
+    {
+      "id": "q33",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The position of both, an electron and a helium atom is known within 1.0 nm. Further the momentum of the electron is known within 5.0 x 10^-26 kg m s^-1. The minimum uncertainty in the measurement of the momentum of the helium atom is",
+      "question_latex": "The position of both, an electron and a helium atom is known within 1.0 nm. Further the momentum of the electron is known within $5.0 \\times 10^{-26}$ kg m s$^{-1}$. The minimum uncertainty in the measurement of the momentum of the helium atom is",
+      "options": [
+        {
+          "id": "a",
+          "text": "$8.0 \\times 10^{-26} \\text{ kg m s}^{-1}$",
+          "latex": "$8.0 \\times 10^{-26} \\text{ kg m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$80 \\text{ kg m s}^{-1}$",
+          "latex": "$80 \\text{ kg m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$50 \\text{ kg m s}^{-1}$",
+          "latex": "$50 \\text{ kg m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "$5.0 \\times 10^{-26} \\text{ kg m s}^{-1}$",
+          "latex": "$5.0 \\times 10^{-26} \\text{ kg m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    },
+    {
+      "id": "q34",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Uncertainty in position of electron an (Mass = 9.1 x 10^-28 g) moving with a velocity of 3 x 10^4 cm/s accurate upto 0.001% will be (Use h/(4π) in uncertainty expression where h = 6.626 x 10^-27 erg second)",
+      "question_latex": "Uncertainty in position of electron an (Mass = $9.1 \\times 10^{-28}$ g) moving with a velocity of $3 \\times 10^4$ cm/s accurate upto 0.001% will be (Use $h/(4\\pi)$ in uncertainty expression where $h = 6.626 \\times 10^{-27} \\text{ erg second}$)",
+      "options": [
+        {
+          "id": "a",
+          "text": "5.76 cm",
+          "latex": "5.76 cm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "7.68 cm",
+          "latex": "7.68 cm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "1.93 cm",
+          "latex": "1.93 cm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "3.84 cm",
+          "latex": "3.84 cm",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q35",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following statements do not form a part of Bohr's model of hydrogen atom?",
+      "question_latex": "Which of the following statements do not form a part of Bohr's model of hydrogen atom?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Energy of the electrons in the orbits are quantized.",
+          "latex": "Energy of the electrons in the orbits are quantized.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "The electron in the orbit nearest the nucleus has the lowest energy.",
+          "latex": "The electron in the orbit nearest the nucleus has the lowest energy.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Electrons revolve in different orbits around the",
+          "latex": "Electrons revolve in different orbits around the",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "The position and velocity of the electrons in the orbit cannot be determined simultaneously.",
+          "latex": "The position and velocity of the electrons in the orbit cannot be determined simultaneously.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1989"
+    }
+  ]
+}

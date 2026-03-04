@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "subject": "Physics",
+    "chapter": "Motion in aStraight Line",
+    "chapter_number": "03",
+    "source_book": "MTG NEET Physics",
+    "section": "3.3 Average Velocity and Average Speed",
+    "total_questions": 6,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T09:22:08.933121"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A particle covers half of its total distance with speed v1 and the rest half distance with speed v2. Its average speed during the complete journey is",
+      "question_latex": "A particle covers half of its total distance with speed $v_1$ and the rest half distance with speed $v_2$. Its average speed during the complete journey is",
+      "options": [
+        {
+          "id": "a",
+          "text": "(v1 + v2)/2",
+          "latex": "$\\frac{v_1 + v_2}{2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "v1 v2 / (v1 + v2)",
+          "latex": "$\\frac{v_1 v_2}{v_1 + v_2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "2v1 v2 / (v1 + v2)",
+          "latex": "$\\frac{2v_1 v_2}{v_1 + v_2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "v1^2 v2^2 / (v1^2 + v2^2)",
+          "latex": "$\\frac{v_1^2 v_2^2}{v_1^2 + v_2^2}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2011"
+    },
+    {
+      "id": "q2",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A car moves from X to Y with a uniform speed vu and returns to X with a uniform speed vd. The average speed for this round trip is",
+      "question_latex": "A car moves from X to Y with a uniform speed $v_u$ and returns to X with a uniform speed $v_d$. The average speed for this round trip is",
+      "options": [
+        {
+          "id": "a",
+          "text": "sqrt(vu vd)",
+          "latex": "$\\sqrt{v_u v_d}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "vd vu / (vd + vu)",
+          "latex": "$\\frac{v_d v_u}{v_d + v_u}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(vu + vd)/2",
+          "latex": "$\\frac{v_u + v_d}{2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "2vd vu / (vd + vu)",
+          "latex": "$\\frac{2v_d v_u}{v_d + v_u}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q3",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A car runs at a constant speed on a circular track of radius 100 m, taking 62.8 seconds for every circular lap. The average velocity and average speed for each circular lap respectively is",
+      "question_latex": "A car runs at a constant speed on a circular track of radius 100 m, taking 62.8 seconds for every circular lap. The average velocity and average speed for each circular lap respectively is",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 m/s, 0",
+          "latex": "10 m/s, 0",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "0, 0",
+          "latex": "0, 0",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "0, 10 m/s",
+          "latex": "0, 10 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "10 m/s, 10 m/s.",
+          "latex": "10 m/s, 10 m/s.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2006"
+    },
+    {
+      "id": "q4",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A car moves a distance of 200 m. It covers the first half of the distance at speed 40 km/h and the second half of distance at speed v. The average speed is 48 km/h. The value of nu is",
+      "question_latex": "A car moves a distance of 200 m. It covers the first half of the distance at speed 40 km/h and the second half of distance at speed $v$. The average speed is 48 km/h. The value of $v$ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "56 km/h",
+          "latex": "56 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "60 km/h",
+          "latex": "60 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "50 km/h",
+          "latex": "50 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "48 km/h.",
+          "latex": "48 km/h.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007"
+    },
+    {
+      "id": "q5",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A bus travelling the first one-third distance at a speed of 10 km/h, the next one-third at 20 km/h and at last one-third at 60 km/h. The average speed of the bus is",
+      "question_latex": "A bus travelling the first one-third distance at a speed of 10 km/h, the next one-third at 20 km/h and at last one-third at 60 km/h. The average speed of the bus is",
+      "options": [
+        {
+          "id": "a",
+          "text": "9 km/h",
+          "latex": "9 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "16 km/h",
+          "latex": "16 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "18 km/h",
+          "latex": "18 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "48 km/h.",
+          "latex": "48 km/h.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q6",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A car covers the first half of the distance between two places at 40 km/h and another half at 60 km/h. The average speed of the car is",
+      "question_latex": "A car covers the first half of the distance between two places at 40 km/h and another half at 60 km/h. The average speed of the car is",
+      "options": [
+        {
+          "id": "a",
+          "text": "40 km/h",
+          "latex": "40 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "48 km/h",
+          "latex": "48 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "50 km/h",
+          "latex": "50 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "60 km/h.",
+          "latex": "60 km/h.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1990"
+    }
+  ]
+}

@@ -1,0 +1,1221 @@
+{
+  "metadata": {
+    "subject": "Biology",
+    "chapter": "Body Fluids andCirculation",
+    "chapter_number": "18",
+    "source_book": "MTG NEET Biology",
+    "section": "18.3 Circulatory Pathways",
+    "total_questions": 23,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T10:58:42.583152"
+  },
+  "questions": [
+    {
+      "id": "q48",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The QRS complex in a standard ECG represents",
+      "question_latex": "The QRS complex in a standard ECG represents",
+      "options": [
+        {
+          "id": "a",
+          "text": "repolarisation of auricles",
+          "latex": "repolarisation of auricles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "depolarisation of auricles",
+          "latex": "depolarisation of auricles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "depolarisation of ventricles",
+          "latex": "depolarisation of ventricles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "repolarisation of ventricles.",
+          "latex": "repolarisation of ventricles.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2020"
+    },
+    {
+      "id": "q49",
+      "type": "match_the_following",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Match the column I with column II. Select the correct option.",
+      "question_latex": "Match the column I with column II. Select the correct option.",
+      "columns": {
+        "list_1": [
+          {
+            "id": "A",
+            "text": "P-wave"
+          },
+          {
+            "id": "B",
+            "text": "QRS complex"
+          },
+          {
+            "id": "C",
+            "text": "T-wave"
+          },
+          {
+            "id": "D",
+            "text": "Reduction in the size of T- wave"
+          }
+        ],
+        "list_2": [
+          {
+            "id": "i",
+            "text": "Depolarisation of ventricles"
+          },
+          {
+            "id": "ii",
+            "text": "Repolarisation of ventricles"
+          },
+          {
+            "id": "iii",
+            "text": "Coronary ischaemia"
+          },
+          {
+            "id": "iv",
+            "text": "Depolarisation of atria"
+          },
+          {
+            "id": "v",
+            "text": "Repolarisation of atria"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "(A)-(ii), (B)-(iii), (C)-(v), (D)-(iv)",
+          "latex": "(A)-(ii), (B)-(iii), (C)-(v), (D)-(iv)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(A)-(iv), (B)-(i), (C)-(ii), (D)-(iii)",
+          "latex": "(A)-(iv), (B)-(i), (C)-(ii), (D)-(iii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(A)-(iv) (B)-(i) (C)-(ii) (D)-(v)",
+          "latex": "(A)-(iv) (B)-(i) (C)-(ii) (D)-(v)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(A)-(ii) (B)-(i) (C)-(v) (D)-(iii)",
+          "latex": "(A)-(ii) (B)-(i) (C)-(v) (D)-(iii)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2019"
+    },
+    {
+      "id": "q50",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "What would be the heart rate of a person if the cardiac output is 5 L, blood volume in the ventricles at the end of diastole is 100 mL and at the end of ventricular systole is 50 mL ?",
+      "question_latex": "What would be the heart rate of a person if the cardiac output is 5 L, blood volume in the ventricles at the end of diastole is 100 mL and at the end of ventricular systole is 50 mL ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "125 beats per minute",
+          "latex": "125 beats per minute",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "50 beats per minute",
+          "latex": "50 beats per minute",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "75 beats per minute",
+          "latex": "75 beats per minute",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "100 beats per minute",
+          "latex": "100 beats per minute",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2019"
+    },
+    {
+      "id": "q51",
+      "type": "match_the_following",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Match the items given in column I with those in column II and select the correct option given below.",
+      "question_latex": "Match the items given in column I with those in column II and select the correct option given below.",
+      "columns": {
+        "list_1": [
+          {
+            "id": "A",
+            "text": "Tricuspid valve"
+          },
+          {
+            "id": "B",
+            "text": "Bicuspid valve"
+          },
+          {
+            "id": "C",
+            "text": "Semilunar valve"
+          }
+        ],
+        "list_2": [
+          {
+            "id": "i",
+            "text": "Between left atrium and left ventricle"
+          },
+          {
+            "id": "ii",
+            "text": "Between right ventricle and pulmonary artery"
+          },
+          {
+            "id": "iii",
+            "text": "Between right atrium and right ventricle"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "(A)-(iii), (B)-(i), (C)-(ii)",
+          "latex": "(A)-(iii), (B)-(i), (C)-(ii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(A)-(i), (B)-(iii), (C)-(ii)",
+          "latex": "(A)-(i), (B)-(iii), (C)-(ii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(A)-(i) (B)-(ii) (C)-(iii)",
+          "latex": "(A)-(i) (B)-(ii) (C)-(iii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(A)-(ii) (B)-(i) (C)-(iii)",
+          "latex": "(A)-(ii) (B)-(i) (C)-(iii)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2018"
+    },
+    {
+      "id": "q52",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Doctors use stethoscope to hear the sounds produced during each cardiac cycle. The second sound is heard when",
+      "question_latex": "Doctors use stethoscope to hear the sounds produced during each cardiac cycle. The second sound is heard when",
+      "options": [
+        {
+          "id": "a",
+          "text": "AV node receives signal from SA node",
+          "latex": "AV node receives signal from SA node",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "AV valves open up",
+          "latex": "AV valves open up",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Ventricular walls vibrate due to gushing in of blood from atria",
+          "latex": "Ventricular walls vibrate due to gushing in of blood from atria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Semilunar valves close down after the blood flows into vessels from ventricles.",
+          "latex": "Semilunar valves close down after the blood flows into vessels from ventricles.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015"
+    },
+    {
+      "id": "q53",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Blood pressure in the mammalian aorta is maximum during",
+      "question_latex": "Blood pressure in the mammalian aorta is maximum during",
+      "options": [
+        {
+          "id": "a",
+          "text": "systole of the left ventricle",
+          "latex": "systole of the left ventricle",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "diastole of the right atrium",
+          "latex": "diastole of the right atrium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "systole of the left atrium",
+          "latex": "systole of the left atrium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "diastole of the right ventricle.",
+          "latex": "diastole of the right ventricle.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015 Cancelled"
+    },
+    {
+      "id": "q54",
+      "type": "diagram_based",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_3_Figure_57.jpeg",
+        "alt_text": "Standard ECG of a normal person"
+      },
+      "question_text": "The diagram given here is the standard ECG of a normal person. The P-wave represents the",
+      "question_latex": "The diagram given here is the standard ECG of a normal person. The P-wave represents the",
+      "options": [
+        {
+          "id": "a",
+          "text": "beginning of the systole",
+          "latex": "beginning of the systole",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "end of systole",
+          "latex": "end of systole",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "contraction of both the atria",
+          "latex": "contraction of both the atria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "initiation of the ventricular contraction.",
+          "latex": "initiation of the ventricular contraction.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2013"
+    },
+    {
+      "id": "q55",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "'Bundle of His' is a part of which one of the following organs in humans?",
+      "question_latex": "'Bundle of His' is a part of which one of the following organs in humans?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Brain",
+          "latex": "Brain",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Heart",
+          "latex": "Heart",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Kidney",
+          "latex": "Kidney",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Pancreas",
+          "latex": "Pancreas",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2011"
+    },
+    {
+      "id": "q56",
+      "type": "diagram_based",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_3_Figure_69.jpeg",
+        "alt_text": "ECG of a normal human"
+      },
+      "question_text": "Given below is the ECG of a normal human. Which one of its components is correctly interpreted below?",
+      "question_latex": "Given below is the ECG of a normal human. Which one of its components is correctly interpreted below?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Complex QRS one complete pulse",
+          "latex": "Complex QRS one complete pulse",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Peak T initiation of total cardiac contraction",
+          "latex": "Peak T initiation of total cardiac contraction",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Peak P and peak R together systolic and diastolic blood pressures",
+          "latex": "Peak P and peak R together systolic and diastolic blood pressures",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Peak P- initiation of left atrial contraction only",
+          "latex": "Peak P- initiation of left atrial contraction only",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2011"
+    },
+    {
+      "id": "q57",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "If due to some injury the chordae tendinae of the tricuspid valve of the human heart is partially nonfunctional, what will be the immediate effect?",
+      "question_latex": "If due to some injury the chordae tendinae of the tricuspid valve of the human heart is partially nonfunctional, what will be the immediate effect?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The flow of blood into the aorta will be slowed down.",
+          "latex": "The flow of blood into the aorta will be slowed down.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "The 'pacemaker' will stop working.",
+          "latex": "The 'pacemaker' will stop working.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "The blood will tend to flow back into the left atrium.",
+          "latex": "The blood will tend to flow back into the left atrium.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "The flow of blood into the pulmonary artery will be reduced.",
+          "latex": "The flow of blood into the pulmonary artery will be reduced.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2010"
+    },
+    {
+      "id": "q58",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In a standard ECG which one of the following alphabets is the correct representation of the respective activity of the human heart?",
+      "question_latex": "In a standard ECG which one of the following alphabets is the correct representation of the respective activity of the human heart?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S start of systole",
+          "latex": "S start of systole",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "T end of diastole",
+          "latex": "T end of diastole",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "P depolarisation of the atria",
+          "latex": "P depolarisation of the atria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "R repolarisation of ventricles",
+          "latex": "R repolarisation of ventricles",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q59",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In humans, blood passes from the post caval to the diastolic right atrium of heart due to",
+      "question_latex": "In humans, blood passes from the post caval to the diastolic right atrium of heart due to",
+      "options": [
+        {
+          "id": "a",
+          "text": "stimulation of the sino auricular node",
+          "latex": "stimulation of the sino auricular node",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "pressure difference between the post caval and atrium",
+          "latex": "pressure difference between the post caval and atrium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "pushing open of the venous valves",
+          "latex": "pushing open of the venous valves",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "suction pull.",
+          "latex": "suction pull.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q60",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following has an open circulatory system?",
+      "question_latex": "Which one of the following has an open circulatory system?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Octopus",
+          "latex": "$\\textit{Octopus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Pheretima",
+          "latex": "$\\textit{Pheretima}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Periplaneta",
+          "latex": "$\\textit{Periplaneta}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Hirudinaria",
+          "latex": "$\\textit{Hirudinaria}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2006"
+    },
+    {
+      "id": "q61",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The cardiac pacemaker in a patient fails to function normally. The doctors find that an artificial pacemaker is to be grafted in him. It is likely that it will be grafted at the site of",
+      "question_latex": "The cardiac pacemaker in a patient fails to function normally. The doctors find that an artificial pacemaker is to be grafted in him. It is likely that it will be grafted at the site of",
+      "options": [
+        {
+          "id": "a",
+          "text": "atrioventricular bundle",
+          "latex": "atrioventricular bundle",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Purkinje system",
+          "latex": "Purkinje system",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "sinoatrial node",
+          "latex": "sinoatrial node",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "atrioventricular node.",
+          "latex": "atrioventricular node.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q62",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Bundle of His is a network of",
+      "question_latex": "Bundle of His is a network of",
+      "options": [
+        {
+          "id": "a",
+          "text": "muscle fibres distributed throughout the heart walls",
+          "latex": "muscle fibres distributed throughout the heart walls",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "muscle fibres found only in the ventricle wall",
+          "latex": "muscle fibres found only in the ventricle wall",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "nerve fibres distributed in ventricles",
+          "latex": "nerve fibres distributed in ventricles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "nerve fibres found throughout the heart.",
+          "latex": "nerve fibres found throughout the heart.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q63",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Systemic heart refers to",
+      "question_latex": "Systemic heart refers to",
+      "options": [
+        {
+          "id": "a",
+          "text": "the heart that contracts under stimulation from nervous system",
+          "latex": "the heart that contracts under stimulation from nervous system",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "left auricle and left ventricle in higher vertebrates",
+          "latex": "left auricle and left ventricle in higher vertebrates",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "entire heart in lower vertebrates",
+          "latex": "entire heart in lower vertebrates",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "the two ventricles together in humans.",
+          "latex": "the two ventricles together in humans.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q64",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Impulse of heart beat originates from",
+      "question_latex": "Impulse of heart beat originates from",
+      "options": [
+        {
+          "id": "a",
+          "text": "SA node",
+          "latex": "SA node",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "AV node",
+          "latex": "AV node",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "vagus nerve",
+          "latex": "vagus nerve",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "cardiac nerve.",
+          "latex": "cardiac nerve.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2002"
+    },
+    {
+      "id": "q65",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Rate of heart beat is determined by",
+      "question_latex": "Rate of heart beat is determined by",
+      "options": [
+        {
+          "id": "a",
+          "text": "Purkinje fibres",
+          "latex": "Purkinje fibres",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "papillary muscles",
+          "latex": "papillary muscles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "AV node",
+          "latex": "AV node",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "SA node.",
+          "latex": "SA node.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1999"
+    },
+    {
+      "id": "q66",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The correct route through which pulse-making impulse travels in the heart is",
+      "question_latex": "The correct route through which pulse-making impulse travels in the heart is",
+      "options": [
+        {
+          "id": "a",
+          "text": "SA node → Purkinje fibres → bundle of His → AV node → heart muscles",
+          "latex": "SA node $\\rightarrow$ Purkinje fibres $\\rightarrow$ bundle of His $\\rightarrow$ AV node $\\rightarrow$ heart muscles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "SA node → AV node → bundle of His → Purkinje fibres → heart muscles",
+          "latex": "SA node $\\rightarrow$ AV node $\\rightarrow$ bundle of His $\\rightarrow$ Purkinje fibres $\\rightarrow$ heart muscles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "AV node → bundle of His → SA node → Purkinje fibres → heart muscles",
+          "latex": "AV node $\\rightarrow$ bundle of His $\\rightarrow$ SA node $\\rightarrow$ Purkinje fibres $\\rightarrow$ heart muscles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "AV node → SA node → Purkinje fibres → bundle of His → heart muscles.",
+          "latex": "AV node $\\rightarrow$ SA node $\\rightarrow$ Purkinje fibres $\\rightarrow$ bundle of His $\\rightarrow$ heart muscles.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q67",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The neurogenic heart is the characteristic feature of",
+      "question_latex": "The neurogenic heart is the characteristic feature of",
+      "options": [
+        {
+          "id": "a",
+          "text": "humans",
+          "latex": "humans",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "arthropods",
+          "latex": "arthropods",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "rabbits",
+          "latex": "rabbits",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "rats.",
+          "latex": "rats.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q68",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The heart sound 'dup' is produced when",
+      "question_latex": "The heart sound 'dup' is produced when",
+      "options": [
+        {
+          "id": "a",
+          "text": "mitral valve is closed",
+          "latex": "mitral valve is closed",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "semi-lunar valves at the base of aorta get closed",
+          "latex": "semi-lunar valves at the base of aorta get closed",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "tricuspid valve is opened",
+          "latex": "tricuspid valve is opened",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "mitral valve is opened.",
+          "latex": "mitral valve is opened.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q69",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The pacesetter in the heart is called",
+      "question_latex": "The pacesetter in the heart is called",
+      "options": [
+        {
+          "id": "a",
+          "text": "sino-atrial node (SAN)",
+          "latex": "sino-atrial node (SAN)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "atrio-ventricular node (AVN)",
+          "latex": "atrio-ventricular node (AVN)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Purkinje fibres",
+          "latex": "Purkinje fibres",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "papillary muscle.",
+          "latex": "papillary muscle.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q70",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Tricuspid valve is found in between",
+      "question_latex": "Tricuspid valve is found in between",
+      "options": [
+        {
+          "id": "a",
+          "text": "sinus venosus and right auricle",
+          "latex": "sinus venosus and right auricle",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "right auricle and right ventricle",
+          "latex": "right auricle and right ventricle",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "left ventricle and left auricle",
+          "latex": "left ventricle and left auricle",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "ventricle and aorta.",
+          "latex": "ventricle and aorta.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1989"
+    }
+  ]
+}

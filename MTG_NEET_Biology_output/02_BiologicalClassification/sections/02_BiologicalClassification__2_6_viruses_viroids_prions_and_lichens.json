@@ -1,0 +1,1390 @@
+{
+  "metadata": {
+    "subject": "Biology",
+    "chapter": "BiologicalClassification",
+    "chapter_number": "02",
+    "source_book": "MTG NEET Biology",
+    "section": "2.6 Viruses, Viroids, Prions and Lichens",
+    "total_questions": 28,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T08:53:13.708744"
+  },
+  "questions": [
+    {
+      "id": "q109",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Mad cow disease in cattle is caused by an organism which has",
+      "question_latex": "Mad cow disease in cattle is caused by an organism which has",
+      "options": [
+        {
+          "id": "a",
+          "text": "inert crystalline structure",
+          "latex": "inert crystalline structure",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "abnormally folded protein",
+          "latex": "abnormally folded protein",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "free RNA without protein coat",
+          "latex": "free RNA without protein coat",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "free DNA without protein coat.",
+          "latex": "free DNA without protein coat.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Odisha NEET 2019"
+    },
+    {
+      "id": "q110",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following statements is incorrect?",
+      "question_latex": "Which of the following statements is incorrect?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prions consist of abnormally folded proteins.",
+          "latex": "Prions consist of abnormally folded proteins.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Viroids lack a protein coat.",
+          "latex": "Viroids lack a protein coat.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Viruses are obligate parasites.",
+          "latex": "Viruses are obligate parasites.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Infective constituent in viruses is the protein coat.",
+          "latex": "Infective constituent in viruses is the protein coat.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2019"
+    },
+    {
+      "id": "q111",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Viroids differ from viruses in having",
+      "question_latex": "Viroids differ from viruses in having",
+      "options": [
+        {
+          "id": "a",
+          "text": "DNA molecules without protein coat",
+          "latex": "DNA molecules without protein coat",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "RNA molecules with protein coat",
+          "latex": "RNA molecules with protein coat",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "RNA molecules without protein coat",
+          "latex": "RNA molecules without protein coat",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "DNA molecules with protein coat.",
+          "latex": "DNA molecules with protein coat.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q112",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following statements is wrong for viroids?",
+      "question_latex": "Which of the following statements is wrong for viroids?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They cause infections.",
+          "latex": "They cause infections.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Their RNA is of high molecular weight.",
+          "latex": "Their RNA is of high molecular weight.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "They lack a protein coat.",
+          "latex": "They lack a protein coat.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "They are smaller than viruses.",
+          "latex": "They are smaller than viruses.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-I 2016"
+    },
+    {
+      "id": "q113",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Select the wrong statement.",
+      "question_latex": "Select the wrong statement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The term 'contagium vivum fluidum' was coined by M. W. Beijerinck.",
+          "latex": "The term '$\\textit{contagium vivum fluidum}$' was coined by M. W. Beijerinck.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Mosaic disease in tobacco and AIDS in human being are caused by viruses.",
+          "latex": "Mosaic disease in tobacco and AIDS in human being are caused by viruses.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "The viroids were discovered by D.J. Ivanowsky.",
+          "latex": "The viroids were discovered by D.J. Ivanowsky.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "W.M. Stanley showed that viruses could be crystallised.",
+          "latex": "W.M. Stanley showed that viruses could be crystallised.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015"
+    },
+    {
+      "id": "q114",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following shows coiled RNA strand and capsomeres?",
+      "question_latex": "Which of the following shows coiled RNA strand and capsomeres?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Polio virus",
+          "latex": "Polio virus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Tobacco mosaic virus",
+          "latex": "Tobacco mosaic virus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Measles virus",
+          "latex": "Measles virus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Retrovirus",
+          "latex": "Retrovirus",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    },
+    {
+      "id": "q115",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Viruses have",
+      "question_latex": "Viruses have",
+      "options": [
+        {
+          "id": "a",
+          "text": "DNA enclosed in a protein coat",
+          "latex": "DNA enclosed in a protein coat",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "prokaryotic nucleus",
+          "latex": "prokaryotic nucleus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "single chromosome",
+          "latex": "single chromosome",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "both DNA and RNA.",
+          "latex": "both DNA and RNA.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    },
+    {
+      "id": "q116",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which statement is wrong for viruses?",
+      "question_latex": "Which statement is wrong for viruses?",
+      "options": [
+        {
+          "id": "a",
+          "text": "All are parasites.",
+          "latex": "All are parasites.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "All of them have helical symmetry.",
+          "latex": "All of them have helical symmetry.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "They have ability to synthesize nucleic acids and proteins.",
+          "latex": "They have ability to synthesize nucleic acids and proteins.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Antibiotics have no effect on them.",
+          "latex": "Antibiotics have no effect on them.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2012"
+    },
+    {
+      "id": "q117",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one single organism or the pair of organisms is correctly assigned to its or their named taxonomic group?",
+      "question_latex": "Which one single organism or the pair of organisms is correctly assigned to its or their named taxonomic group?",
+      "options": [
+        {
+          "id": "a",
+          "text": "*Paramecium* and *Plasmodium* belong to the same kingdom as that of *Penicillium*.",
+          "latex": "$\\textit{Paramecium}$ and $\\textit{Plasmodium}$ belong to the same kingdom as that of $\\textit{Penicillium}$.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Lichen is a composite organism formed from the symbiotic association of an algae and a protozoan.",
+          "latex": "Lichen is a composite organism formed from the symbiotic association of an algae and a protozoan.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Yeast used in making bread and beer is a fungus.",
+          "latex": "Yeast used in making bread and beer is a fungus.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "*Nostoc* and *Anabaena* are examples of protista.",
+          "latex": "$\\textit{Nostoc}$ and $\\textit{Anabaena}$ are examples of protista.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2012"
+    },
+    {
+      "id": "q118",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Virus envelope is known as",
+      "question_latex": "Virus envelope is known as",
+      "options": [
+        {
+          "id": "a",
+          "text": "capsid",
+          "latex": "capsid",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "virion",
+          "latex": "virion",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "nucleoprotein",
+          "latex": "nucleoprotein",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "core.",
+          "latex": "core.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2010"
+    },
+    {
+      "id": "q119",
+      "type": "diagram_based",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_6_Picture_70.jpeg",
+        "alt_text": "A diagram of a bacteriophage with parts A, B, C, D labeled."
+      },
+      "question_text": "Given below is the diagram of a bacteriophage. In which one of the options all the four parts A, B, C and D are correct?\n\n![](_page_6_Picture_70.jpeg)\n\nA B C D",
+      "question_latex": "Given below is the diagram of a bacteriophage. In which one of the options all the four parts A, B, C and D are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tail fibres Head Sheath Collar",
+          "latex": "Tail fibres Head Sheath Collar",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Sheath Collar Head Tail fibres",
+          "latex": "Sheath Collar Head Tail fibres",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Head Sheath Collar Tail fibres",
+          "latex": "Head Sheath Collar Tail fibres",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Collar Tail fibres Head Sheath",
+          "latex": "Collar Tail fibres Head Sheath",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2010"
+    },
+    {
+      "id": "q120",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "T.O. Diener discovered a",
+      "question_latex": "T.O. Diener discovered a",
+      "options": [
+        {
+          "id": "a",
+          "text": "free infectious DNA",
+          "latex": "free infectious DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "infectious protein",
+          "latex": "infectious protein",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "bacteriophage",
+          "latex": "bacteriophage",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "free infectious RNA.",
+          "latex": "free infectious RNA.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q121",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "There exists a close association between the alga and the fungus within a lichen. The fungus",
+      "question_latex": "There exists a close association between the alga and the fungus within a lichen. The fungus",
+      "options": [
+        {
+          "id": "a",
+          "text": "provides protection, anchorage and absorption for the algae",
+          "latex": "provides protection, anchorage and absorption for the algae",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "provides food for the alga",
+          "latex": "provides food for the alga",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "fixes the atmospheric nitrogen for the alga",
+          "latex": "fixes the atmospheric nitrogen for the alga",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "releases oxygen for the alga.",
+          "latex": "releases oxygen for the alga.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2005"
+    },
+    {
+      "id": "q122",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following statements is not true for retroviruses?",
+      "question_latex": "Which of the following statements is not true for retroviruses?",
+      "options": [
+        {
+          "id": "a",
+          "text": "DNA is not present at any stage in the life cycle of retroviruses.",
+          "latex": "DNA is not present at any stage in the life cycle of retroviruses.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Retroviruses carry gene for RNA-dependent DNA polymerase.",
+          "latex": "Retroviruses carry gene for RNA-dependent DNA polymerase.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "The genetic material in mature retroviruses is RNA.",
+          "latex": "The genetic material in mature retroviruses is RNA.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Retroviruses are causative agents for certain kinds of cancer in man.",
+          "latex": "Retroviruses are causative agents for certain kinds of cancer in man.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2004"
+    },
+    {
+      "id": "q123",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Viruses that infect bacteria multiply and cause their lysis, are called",
+      "question_latex": "Viruses that infect bacteria multiply and cause their lysis, are called",
+      "options": [
+        {
+          "id": "a",
+          "text": "lysozymes",
+          "latex": "lysozymes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "lipolytic",
+          "latex": "lipolytic",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "lytic",
+          "latex": "lytic",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "lysogenic.",
+          "latex": "lysogenic.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2004"
+    },
+    {
+      "id": "q124",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Lichens are well known combination of an alga and a fungus where fungus has",
+      "question_latex": "Lichens are well known combination of an alga and a fungus where fungus has",
+      "options": [
+        {
+          "id": "a",
+          "text": "a saprophytic relationship with the alga",
+          "latex": "a saprophytic relationship with the alga",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "an epiphytic relationship with the alga",
+          "latex": "an epiphytic relationship with the alga",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "a parasitic relationship with alga",
+          "latex": "a parasitic relationship with alga",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "a symbiotic relationship with alga.",
+          "latex": "a symbiotic relationship with alga.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2004"
+    },
+    {
+      "id": "q125",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following statements about viruses is correct?",
+      "question_latex": "Which one of the following statements about viruses is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Viruses possess their own metabolic system.",
+          "latex": "Viruses possess their own metabolic system.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "All viruses contain both RNA and DNA.",
+          "latex": "All viruses contain both RNA and DNA.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Viruses are obligate parasites.",
+          "latex": "Viruses are obligate parasites.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Nucleic acid of viruses is known as capsid.",
+          "latex": "Nucleic acid of viruses is known as capsid.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q126",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Tobacco mosaic virus is a tubular filament of size",
+      "question_latex": "Tobacco mosaic virus is a tubular filament of size",
+      "options": [
+        {
+          "id": "a",
+          "text": "300 × 10nm",
+          "latex": "$300 \\times 10nm$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "300 × 5nm",
+          "latex": "$300 \\times 5nm$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "300 × 20nm",
+          "latex": "$300 \\times 20nm$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "700 × 30nm.",
+          "latex": "$700 \\times 30nm$.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q127",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Viruses are no more \"alive\" than isolated chromosomes because",
+      "question_latex": "Viruses are no more \"alive\" than isolated chromosomes because",
+      "options": [
+        {
+          "id": "a",
+          "text": "they require both RNA and DNA",
+          "latex": "they require both RNA and DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "they both need food molecules",
+          "latex": "they both need food molecules",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "they both require oxygen for respiration",
+          "latex": "they both require oxygen for respiration",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "both require the environment of a cell to replicate.",
+          "latex": "both require the environment of a cell to replicate.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q128",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Cauliflower mosaic virus contains",
+      "question_latex": "Cauliflower mosaic virus contains",
+      "options": [
+        {
+          "id": "a",
+          "text": "ss RNA",
+          "latex": "ss RNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "ds RNA",
+          "latex": "ds RNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "ds DNA",
+          "latex": "ds DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "ss DNA.",
+          "latex": "ss DNA.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2001"
+    },
+    {
+      "id": "q129",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Viruses possess",
+      "question_latex": "Viruses possess",
+      "options": [
+        {
+          "id": "a",
+          "text": "ribosomes to synthesize protein",
+          "latex": "ribosomes to synthesize protein",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "organelle for its vital mechanism",
+          "latex": "organelle for its vital mechanism",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "either DNA or RNA",
+          "latex": "either DNA or RNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "none of these.",
+          "latex": "none of these.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1997"
+    },
+    {
+      "id": "q130",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Most of the lichens consist of",
+      "question_latex": "Most of the lichens consist of",
+      "options": [
+        {
+          "id": "a",
+          "text": "green algae and ascomycetes",
+          "latex": "green algae and ascomycetes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "brown algae and higher plant",
+          "latex": "brown algae and higher plant",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "blue green algae and basidiomycetes",
+          "latex": "blue green algae and basidiomycetes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "red algae and ascomycetes.",
+          "latex": "red algae and ascomycetes.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1997"
+    },
+    {
+      "id": "q131",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "What is the genetic material in influenza virus?",
+      "question_latex": "What is the genetic material in influenza virus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Double helical DNA",
+          "latex": "Double helical DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "RNA",
+          "latex": "RNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Single helix DNA",
+          "latex": "Single helix DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "None of these",
+          "latex": "None of these",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1996"
+    },
+    {
+      "id": "q132",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following statement about lichens is wrong?",
+      "question_latex": "Which one of the following statement about lichens is wrong?",
+      "options": [
+        {
+          "id": "a",
+          "text": "These grow very rapidly (2 cm per day).",
+          "latex": "These grow very rapidly (2 cm per day).",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "They show fungal and algal symbiotic relationships.",
+          "latex": "They show fungal and algal symbiotic relationships.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Some of its species are eaten by reindeers.",
+          "latex": "Some of its species are eaten by reindeers.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "These are pollution indicators.",
+          "latex": "These are pollution indicators.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1996"
+    },
+    {
+      "id": "q133",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The tailed bacteriophages are",
+      "question_latex": "The tailed bacteriophages are",
+      "options": [
+        {
+          "id": "a",
+          "text": "motile on surface of bacteria",
+          "latex": "motile on surface of bacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "non-motile",
+          "latex": "non-motile",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "motile on surface of plant leaves",
+          "latex": "motile on surface of plant leaves",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "actively motile in water.",
+          "latex": "actively motile in water.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q134",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Tobacco mosaic virus (TMV) genes are",
+      "question_latex": "Tobacco mosaic virus (TMV) genes are",
+      "options": [
+        {
+          "id": "a",
+          "text": "single stranded RNA",
+          "latex": "single stranded RNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "double stranded DNA",
+          "latex": "double stranded DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "proteinaceous",
+          "latex": "proteinaceous",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "double stranded RNA.",
+          "latex": "double stranded RNA.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q135",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Organisms which are indicator of SO2 pollution of air",
+      "question_latex": "Organisms which are indicator of SO$_2$ pollution of air",
+      "options": [
+        {
+          "id": "a",
+          "text": "mosses",
+          "latex": "mosses",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "lichens",
+          "latex": "lichens",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "mushrooms",
+          "latex": "mushrooms",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "puffballs.",
+          "latex": "puffballs.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1992"
+    },
+    {
+      "id": "q136",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Lichens indicate SO2 pollution because they",
+      "question_latex": "Lichens indicate SO$_2$ pollution because they",
+      "options": [
+        {
+          "id": "a",
+          "text": "show association between algae and fungi",
+          "latex": "show association between algae and fungi",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "grow faster than others",
+          "latex": "grow faster than others",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "are sensitive to SO2",
+          "latex": "are sensitive to SO$_2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "flourish in SO2 rich environment.",
+          "latex": "flourish in SO$_2$ rich environment.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1989"
+    }
+  ]
+}

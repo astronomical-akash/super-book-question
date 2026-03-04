@@ -1,0 +1,376 @@
+{
+  "metadata": {
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "chapter_number": "03",
+    "source_book": "MTG NEET Biology",
+    "section": "3.5 Angiosperms",
+    "total_questions": 7,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-03T23:50:58.841192"
+  },
+  "questions": [
+    {
+      "id": "q114",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Pinus differs from mango in having",
+      "question_latex": "$\\textit{Pinus}$ differs from $\\textit{mango}$ in having",
+      "options": [
+        {
+          "id": "a",
+          "text": "tree habit",
+          "latex": "tree habit",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "green leaves",
+          "latex": "green leaves",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "ovules not enclosed in ovary",
+          "latex": "ovules not enclosed in ovary",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "wood.",
+          "latex": "wood.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1993"
+    },
+    {
+      "id": "q115",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Turpentine is got from",
+      "question_latex": "Turpentine is got from",
+      "options": [
+        {
+          "id": "a",
+          "text": "angiospermous wood",
+          "latex": "angiospermous wood",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "bryophytes",
+          "latex": "bryophytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "gymnospermous wood",
+          "latex": "gymnospermous wood",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "ferns.",
+          "latex": "ferns.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1992"
+    },
+    {
+      "id": "q116",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one has the largest gametophyte?",
+      "question_latex": "Which one has the largest gametophyte?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cycas",
+          "latex": "$\\textit{Cycas}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Angiosperm",
+          "latex": "Angiosperm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Selaginella",
+          "latex": "$\\textit{Selaginella}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Moss",
+          "latex": "Moss",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q117",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Zygotic meiosis is characteristic of",
+      "question_latex": "Zygotic meiosis is characteristic of",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fucus",
+          "latex": "$\\textit{Fucus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Funaria",
+          "latex": "$\\textit{Funaria}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Chlamydomonas",
+          "latex": "$\\textit{Chlamydomonas}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Marchantia.",
+          "latex": "$\\textit{Marchantia}$.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q118",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Life cycles of Ectocarpus and Fucus respectively are",
+      "question_latex": "Life cycles of $\\textit{Ectocarpus}$ and $\\textit{Fucus}$ respectively are",
+      "options": [
+        {
+          "id": "a",
+          "text": "diplontic, haplodiplontic",
+          "latex": "diplontic, haplodiplontic",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "haplodiplontic, diplontic",
+          "latex": "haplodiplontic, diplontic",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "haplodiplontic, haplontic",
+          "latex": "haplodiplontic, haplontic",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "haplontic, diplontic.",
+          "latex": "haplontic, diplontic.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q119",
+      "type": "statement_based",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Hard",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Consider the following four statements whether they are correct or wrong. A. The sporophyte in liverworts is more elaborate than that in mosses. B. Salvinia is heterosporous. C. The life-cycle in all seed-bearing plants is diplontic. D. In Pinus, male and female cones are borne on different trees. The two wrong statements together are",
+      "question_latex": "Consider the following four statements whether they are correct or wrong. A. The sporophyte in liverworts is more elaborate than that in mosses. B. $\\textit{Salvinia}$ is heterosporous. C. The life-cycle in all seed-bearing plants is diplontic. D. In $\\textit{Pinus}$, male and female cones are borne on different trees. The two wrong statements together are",
+      "statements": [
+        {
+          "id": "A",
+          "text": "The sporophyte in liverworts is more elaborate than that in mosses."
+        },
+        {
+          "id": "B",
+          "text": "Salvinia is heterosporous."
+        },
+        {
+          "id": "C",
+          "text": "The life-cycle in all seed-bearing plants is diplontic."
+        },
+        {
+          "id": "D",
+          "text": "In Pinus, male and female cones are borne on different trees."
+        }
+      ],
+      "sub_question": "The two wrong statements together are",
+      "options": [
+        {
+          "id": "a",
+          "text": "A and C",
+          "latex": "A and C",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "A and D",
+          "latex": "A and D",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "B and C",
+          "latex": "B and C",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A and B.",
+          "latex": "A and B.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2011"
+    },
+    {
+      "id": "q120",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following has haplontic life cycle?",
+      "question_latex": "Which one of the following has haplontic life cycle?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Polytrichum",
+          "latex": "$\\textit{Polytrichum}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Ustilago",
+          "latex": "$\\textit{Ustilago}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Wheat",
+          "latex": "Wheat",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Funaria",
+          "latex": "$\\textit{Funaria}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET YYYY"
+    }
+  ]
+}

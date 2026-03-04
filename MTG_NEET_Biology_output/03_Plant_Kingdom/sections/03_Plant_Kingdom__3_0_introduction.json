@@ -1,0 +1,357 @@
+{
+  "metadata": {
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "chapter_number": "03",
+    "source_book": "MTG NEET Biology",
+    "section": "3.0 Introduction",
+    "total_questions": 7,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-03T23:50:58.826000"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Phylogenetic system of classification is based on",
+      "question_latex": "Phylogenetic system of classification is based on",
+      "options": [
+        {
+          "id": "a",
+          "text": "morphological features",
+          "latex": "morphological features",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "chemical constituents",
+          "latex": "chemical constituents",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "floral characters",
+          "latex": "floral characters",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "evolutionary relationships.",
+          "latex": "evolutionary relationships.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "(2009)"
+    },
+    {
+      "id": "q2",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Phenetic classification of organisms is basedon",
+      "question_latex": "Phenetic classification of organisms is basedon",
+      "options": [
+        {
+          "id": "a",
+          "text": "observable characteristics of existing organisms",
+          "latex": "observable characteristics of existing organisms",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "the ancestral lineage of existing organisms",
+          "latex": "the ancestral lineage of existing organisms",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "dendrogram based on DNA characteristics",
+          "latex": "dendrogram based on DNA characteristics",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "sexual characteristics.",
+          "latex": "sexual characteristics.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "(2004,2003)"
+    },
+    {
+      "id": "q3",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A system of classification, in which a large number of traits are considered, is",
+      "question_latex": "A system of classification, in which a large number of traits are considered, is",
+      "options": [
+        {
+          "id": "a",
+          "text": "natural system",
+          "latex": "natural system",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "phylogenetic system",
+          "latex": "phylogenetic system",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "artificial system",
+          "latex": "artificial system",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "synthetic system.",
+          "latex": "synthetic system.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "(1999)"
+    },
+    {
+      "id": "q4",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Phylogenetic classification is one which is based on",
+      "question_latex": "Phylogenetic classification is one which is based on",
+      "options": [
+        {
+          "id": "a",
+          "text": "overall similarities",
+          "latex": "overall similarities",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "utilitarian system",
+          "latex": "utilitarian system",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "habits of plants",
+          "latex": "habits of plants",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "common evolutionary descent.",
+          "latex": "common evolutionary descent.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "(1994)"
+    },
+    {
+      "id": "q5",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "System of classification used by Linnaeus was",
+      "question_latex": "System of classification used by Linnaeus was",
+      "options": [
+        {
+          "id": "a",
+          "text": "natural system",
+          "latex": "natural system",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "artificial system",
+          "latex": "artificial system",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "phylogenetic system",
+          "latex": "phylogenetic system",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "asexual system.",
+          "latex": "asexual system.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "(1989)"
+    },
+    {
+      "id": "q6",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Artificial system of classification was first used by",
+      "question_latex": "Artificial system of classification was first used by",
+      "options": [
+        {
+          "id": "a",
+          "text": "Linnaeus",
+          "latex": "Linnaeus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "De Candolle",
+          "latex": "De Candolle",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Pliny the Edler",
+          "latex": "Pliny the Edler",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Bentham and Hooker.",
+          "latex": "Bentham and Hooker.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "(1989)"
+    },
+    {
+      "id": "q7",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Classification given by Bentham and Hooker is",
+      "question_latex": "Classification given by Bentham and Hooker is",
+      "options": [
+        {
+          "id": "a",
+          "text": "artificial",
+          "latex": "artificial",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "natural",
+          "latex": "natural",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "phylogenetic",
+          "latex": "phylogenetic",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "numerical.",
+          "latex": "numerical.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "(1988)"
+    }
+  ]
+}

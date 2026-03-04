@@ -1,0 +1,945 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Moving Charges and\nMagnetism",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          183.69140625,
+          80.60302734375
+        ],
+        [
+          518.9328063241106,
+          80.60302734375
+        ],
+        [
+          518.9328063241106,
+          176.72119140625
+        ],
+        [
+          183.69140625,
+          176.72119140625
+        ]
+      ]
+    },
+    {
+      "title": "4.2 Magnetic Force",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          47.312252964426875,
+          225.537109375
+        ],
+        [
+          153.20158102766797,
+          225.537109375
+        ],
+        [
+          153.20158102766797,
+          240.673828125
+        ],
+        [
+          47.312252964426875,
+          240.673828125
+        ]
+      ]
+    },
+    {
+      "title": "4.3 Motion in a Magnetic Field",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          47.312252964426875,
+          308.7890625
+        ],
+        [
+          211.77865612648222,
+          308.7890625
+        ],
+        [
+          211.77865612648222,
+          321.10358180058086
+        ],
+        [
+          47.312252964426875,
+          320.8984375
+        ]
+      ]
+    },
+    {
+      "title": "4.4 Motion in Combined Electric and Magnetic Fields",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          42.861328125,
+          64.3310546875
+        ],
+        [
+          279.990234375,
+          64.3310546875
+        ],
+        [
+          279.990234375,
+          92.27976766698936
+        ],
+        [
+          42.861328125,
+          92.27976766698936
+        ]
+      ]
+    },
+    {
+      "title": "4.5 Magnetic Field due to a Current Element,\nBiot-Savart Law",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          295.576171875,
+          246.728515625
+        ],
+        [
+          529.4466403162055,
+          246.728515625
+        ],
+        [
+          529.4466403162055,
+          274.5885769603098
+        ],
+        [
+          295.576171875,
+          274.5885769603098
+        ]
+      ]
+    },
+    {
+      "title": "4.6 Magnetic Field on the Axis of a Circular \nCurrent Loop",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          296.1328125,
+          440.10009765625
+        ],
+        [
+          528.695652173913,
+          440.10009765625
+        ],
+        [
+          528.695652173913,
+          468.15101645692164
+        ],
+        [
+          296.1328125,
+          468.15101645692164
+        ]
+      ]
+    },
+    {
+      "title": "4.7 Ampere's Circuital Law",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          295.01953125,
+          291.3818359375
+        ],
+        [
+          439.74609375,
+          291.3818359375
+        ],
+        [
+          439.74609375,
+          305.0048828125
+        ],
+        [
+          295.01953125,
+          305.0048828125
+        ]
+      ]
+    },
+    {
+      "title": "4.8 The Solenoid and the Toroid",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          296.689453125,
+          66.22314453125
+        ],
+        [
+          464.8616600790514,
+          66.22314453125
+        ],
+        [
+          464.8616600790514,
+          79.08935546875
+        ],
+        [
+          296.689453125,
+          79.08935546875
+        ]
+      ]
+    },
+    {
+      "title": "4.9 Force between Two Parallel Currents, the\nAmpere",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          295.576171875,
+          305.38330078125
+        ],
+        [
+          528.695652173913,
+          305.38330078125
+        ],
+        [
+          528.695652173913,
+          333.38623046875
+        ],
+        [
+          295.576171875,
+          333.38623046875
+        ]
+      ]
+    },
+    {
+      "title": "4.10 Torque on Current Loop, Magnetic Dipole",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          41.19140625,
+          304.62646484375
+        ],
+        [
+          279.3675889328063,
+          304.62646484375
+        ],
+        [
+          279.3675889328063,
+          319.00634765625
+        ],
+        [
+          41.19140625,
+          319.00634765625
+        ]
+      ]
+    },
+    {
+      "title": "4.11 The Moving Coil Galvanometer",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          42.055335968379445,
+          118.44482421875
+        ],
+        [
+          232.119140625,
+          118.44482421875
+        ],
+        [
+          232.119140625,
+          132.82470703125
+        ],
+        [
+          42.055335968379445,
+          132.82470703125
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          255.2197265625,
+          591.9409486931269
+        ],
+        [
+          313.1620553359684,
+          591.9409486931269
+        ],
+        [
+          313.1620553359684,
+          603.955078125
+        ],
+        [
+          255.2197265625,
+          603.955078125
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          192.59765625,
+          71.52099609375
+        ],
+        [
+          374.74308300395256,
+          71.52099609375
+        ],
+        [
+          374.74308300395256,
+          90.44189453125
+        ],
+        [
+          192.59765625,
+          90.44189453125
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          211.859375,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          211.859375,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          126
+        ],
+        [
+          "Line",
+          78
+        ],
+        [
+          "ListItem",
+          41
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          209
+        ],
+        [
+          "Span",
+          171
+        ],
+        [
+          "ListItem",
+          71
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          187
+        ],
+        [
+          "Line",
+          166
+        ],
+        [
+          "ListItem",
+          53
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          144
+        ],
+        [
+          "Line",
+          103
+        ],
+        [
+          "ListItem",
+          11
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "Equation",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          148
+        ],
+        [
+          "Line",
+          102
+        ],
+        [
+          "ListItem",
+          61
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          214
+        ],
+        [
+          "Line",
+          121
+        ],
+        [
+          "ListItem",
+          61
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          329
+        ],
+        [
+          "Line",
+          262
+        ],
+        [
+          "ListItem",
+          67
+        ],
+        [
+          "PageHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          188
+        ],
+        [
+          "Line",
+          131
+        ],
+        [
+          "Text",
+          23
+        ],
+        [
+          "ListItem",
+          20
+        ],
+        [
+          "Equation",
+          9
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          100
+        ],
+        [
+          "Span",
+          87
+        ],
+        [
+          "Equation",
+          22
+        ],
+        [
+          "Text",
+          19
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          90
+        ],
+        [
+          "Line",
+          73
+        ],
+        [
+          "Text",
+          25
+        ],
+        [
+          "Equation",
+          21
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          159
+        ],
+        [
+          "Line",
+          104
+        ],
+        [
+          "Text",
+          20
+        ],
+        [
+          "Equation",
+          16
+        ],
+        [
+          "ListItem",
+          9
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          141
+        ],
+        [
+          "Line",
+          75
+        ],
+        [
+          "Text",
+          30
+        ],
+        [
+          "Equation",
+          14
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          94
+        ],
+        [
+          "Line",
+          81
+        ],
+        [
+          "Text",
+          27
+        ],
+        [
+          "Equation",
+          27
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 13,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\19_Moving_Charges_andMagnetism"
+}

@@ -1,0 +1,642 @@
+{
+  "table_of_contents": [
+    {
+      "title": "The Solid State 1",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          90.05700492858887,
+          94.0473575592041
+        ],
+        [
+          473.5835933685303,
+          94.0473575592041
+        ],
+        [
+          473.5835933685303,
+          150.04949378967285
+        ],
+        [
+          90.05700492858887,
+          150.04949378967285
+        ]
+      ]
+    },
+    {
+      "title": "1.2 Amorphous and Crystalline Solids",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          45.64453125,
+          226.67236328125
+        ],
+        [
+          243.80859375,
+          226.67236328125
+        ],
+        [
+          243.80859375,
+          241.36101722717285
+        ],
+        [
+          45.64453125,
+          241.36101722717285
+        ]
+      ]
+    },
+    {
+      "title": "1.3 Classification of Crystalline Solids",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.41796875,
+          564.97802734375
+        ],
+        [
+          244.94632530212402,
+          564.97802734375
+        ],
+        [
+          244.94632530212402,
+          581.1840152740479
+        ],
+        [
+          43.41796875,
+          581.1840152740479
+        ]
+      ]
+    },
+    {
+      "title": "1.4 Crystal Lattice and Unit Cells",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          298.916015625,
+          226.2939453125
+        ],
+        [
+          471.474609375,
+          226.2939453125
+        ],
+        [
+          471.474609375,
+          241.36101722717285
+        ],
+        [
+          298.916015625,
+          241.36101722717285
+        ]
+      ]
+    },
+    {
+      "title": "1.5 Number of Atoms in a Unit Cell",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          296.689453125,
+          306.89697265625
+        ],
+        [
+          482.607421875,
+          306.89697265625
+        ],
+        [
+          482.607421875,
+          322.90899085998535
+        ],
+        [
+          296.689453125,
+          322.90899085998535
+        ]
+      ]
+    },
+    {
+      "title": "1.6 Closed Packed Structures",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          294.462890625,
+          634.60693359375
+        ],
+        [
+          451.4130001068115,
+          634.60693359375
+        ],
+        [
+          451.4130001068115,
+          648.98681640625
+        ],
+        [
+          294.462890625,
+          648.98681640625
+        ]
+      ]
+    },
+    {
+      "title": "1.7 Packing Efficiency",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          296.9677734375,
+          191.10107421875
+        ],
+        [
+          415.5322265625,
+          191.10107421875
+        ],
+        [
+          415.5322265625,
+          205.6600284576416
+        ],
+        [
+          296.9677734375,
+          205.6600284576416
+        ]
+      ]
+    },
+    {
+      "title": "1.8 Calculations Involving Unit Cell Dimensions",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          45.087890625,
+          510.107421875
+        ],
+        [
+          278.6166007905138,
+          510.107421875
+        ],
+        [
+          278.6166007905138,
+          525.244140625
+        ],
+        [
+          45.087890625,
+          525.244140625
+        ]
+      ]
+    },
+    {
+      "title": "1.9 Imperfections in Solids",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          296.6403162055336,
+          321.6552734375
+        ],
+        [
+          441.5810276679842,
+          321.6552734375
+        ],
+        [
+          441.5810276679842,
+          335.2783203125
+        ],
+        [
+          296.6403162055336,
+          335.2783203125
+        ]
+      ]
+    },
+    {
+      "title": "1.10 Electrical Properties",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          42.055335968379445,
+          162.34130859375
+        ],
+        [
+          177.2900390625,
+          162.34130859375
+        ],
+        [
+          177.2900390625,
+          176.72119140625
+        ],
+        [
+          42.055335968379445,
+          176.72119140625
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          252.9931640625,
+          381.4453125
+        ],
+        [
+          312.4110671936759,
+          381.4453125
+        ],
+        [
+          312.4110671936759,
+          391.6263310745402
+        ],
+        [
+          252.9931640625,
+          391.6263310745402
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          195.25691699604744,
+          507.1636011616651
+        ],
+        [
+          373.99209486166006,
+          507.1636011616651
+        ],
+        [
+          373.99209486166006,
+          527.13623046875
+        ],
+        [
+          195.25691699604744,
+          527.13623046875
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          400
+        ],
+        [
+          "Line",
+          73
+        ],
+        [
+          "ListItem",
+          67
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "SectionHeader",
+          6
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          581
+        ],
+        [
+          "Line",
+          112
+        ],
+        [
+          "ListItem",
+          100
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          158
+        ],
+        [
+          "Line",
+          115
+        ],
+        [
+          "ListItem",
+          63
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          168
+        ],
+        [
+          "Line",
+          157
+        ],
+        [
+          "ListItem",
+          43
+        ],
+        [
+          "Text",
+          15
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          140
+        ],
+        [
+          "Line",
+          103
+        ],
+        [
+          "Text",
+          25
+        ],
+        [
+          "Equation",
+          5
+        ],
+        [
+          "Picture",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          98
+        ],
+        [
+          "Line",
+          60
+        ],
+        [
+          "Text",
+          27
+        ],
+        [
+          "Equation",
+          21
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          82
+        ],
+        [
+          "Span",
+          81
+        ],
+        [
+          "ListItem",
+          9
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\15_The_Solid_State"
+}

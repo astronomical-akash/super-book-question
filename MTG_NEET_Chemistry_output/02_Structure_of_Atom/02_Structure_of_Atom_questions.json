@@ -1,0 +1,3444 @@
+{
+  "metadata": {
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "chapter_number": "02",
+    "source_book": "MTG NEET Chemistry",
+    "total_questions": 69,
+    "schema_version": "2.0",
+    "features": [
+      "latex_support",
+      "image_support",
+      "polymorphic_types"
+    ],
+    "extracted_at": "2026-03-04T10:24:21.810778"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The number of protons, neutrons and electrons in 175_71Lu, respectively, are",
+      "question_latex": "The number of protons, neutrons and electrons in $^{175}_{71}$Lu, respectively, are",
+      "options": [
+        {
+          "id": "a",
+          "text": "71, 104 and 71",
+          "latex": "71, 104 and 71",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "104, 71 and 71",
+          "latex": "104, 71 and 71",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "71, 71 and 104",
+          "latex": "71, 71 and 104",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "175, 104 and 71",
+          "latex": "175, 104 and 71",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2020"
+    },
+    {
+      "id": "q2",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Be2+ is isoelectronic with which of the following ions?",
+      "question_latex": "$Be^{2+}$ is isoelectronic with which of the following ions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H+",
+          "latex": "H+",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Li+",
+          "latex": "Li+",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Na+",
+          "latex": "Na+",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Mg2+",
+          "latex": "$Mg^{2+}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    },
+    {
+      "id": "q3",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Isoelectronic species are",
+      "question_latex": "Isoelectronic species are",
+      "options": [
+        {
+          "id": "a",
+          "text": "CO, CN-, NO+, C2^2-",
+          "latex": "CO, $CN^{-}$ , $NO^{+}$ , $C_{2}^{2-}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "CO-, CN, NO, C2-",
+          "latex": "CO-, CN, NO, C$_{2}$-",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "CO+, CN+, NO-, C2",
+          "latex": "CO+, CN+, NO-, C$_{2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "CO, CN, NO, C2",
+          "latex": "CO, CN, NO, C2",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2000"
+    },
+    {
+      "id": "q4",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The ion that is isoelectronic with CO is",
+      "question_latex": "The ion that is isoelectronic with CO is",
+      "options": [
+        {
+          "id": "a",
+          "text": "CN-",
+          "latex": "CN-",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "N2+",
+          "latex": "$N_2^+$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "O2-",
+          "latex": "$O^{2-}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "N2-",
+          "latex": "$N_2^-$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1997"
+    },
+    {
+      "id": "q5",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following is not isoelectronic with O2-",
+      "question_latex": "Which one of the following is not isoelectronic with $\\Omega^{2-}$",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tl+",
+          "latex": "Tl+",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Na+",
+          "latex": "Na$^{+}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "N3-",
+          "latex": "$N^{3-}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "F-",
+          "latex": "F-",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q6",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following series of transitions in the spectrum of hydrogen atom falls in visible region?",
+      "question_latex": "Which of the following series of transitions in the spectrum of hydrogen atom falls in visible region?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Brackett series",
+          "latex": "Brackett series",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Lyman series",
+          "latex": "Lyman series",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Balmer series",
+          "latex": "Balmer series",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Paschen series",
+          "latex": "Paschen series",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2019"
+    },
+    {
+      "id": "q7",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Calculate the energy in joule corresponding to light of wavelength 45 nm. (Planck's constant, h = 6.63 x 10^-34 J s, speed of light, c = 3 x 10^8 m s^-1)",
+      "question_latex": "Calculate the energy in joule corresponding to light of wavelength 45 nm. (Planck's constant, $h = 6.63 \\times 10^{-34}$ J s, speed of light, $c = 3 \\times 10^8 \\text{ m s}^{-1}$)",
+      "options": [
+        {
+          "id": "a",
+          "text": "6.67 x 10^15",
+          "latex": "$6.67 \\times 10^{15}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "6.67 x 10^11",
+          "latex": "$6.67 \\times 10^{11}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "4.42 x 10^-15",
+          "latex": "$4.42 \\times 10^{-15}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "4.42 x 10^-18",
+          "latex": "$4.42 \\times 10^{-18}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    },
+    {
+      "id": "q8",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The value of Planck's constant is 6.63 x 10^-34 Js. The speed of light is 3 x 10^17 nm s^-1. Which value is closest to the wavelength in nanometer of a quantum of light with frequency of 6 x 10^15 s^-1?",
+      "question_latex": "The value of Planck's constant is $6.63 \\times 10^{-34}$ Js. The speed of light is $3 \\times 10^{17}$ nm s$^{-1}$. Which value is closest to the wavelength in nanometer of a quantum of light with frequency of $6 \\times 10^{15}$ s$^{-1}$?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50",
+          "latex": "50",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "10",
+          "latex": "10",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "25",
+          "latex": "25",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2013"
+    },
+    {
+      "id": "q9",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "According to law of photochemical equivalence the energy absorbed (in ergs/mole) is given as (h = 6.62 x 10^-27 ergs, c = 3 x 10^10 cm s^-1, NA = 6.02 x 10^23 mol^-1)",
+      "question_latex": "According to law of photochemical equivalence the energy absorbed (in ergs/mole) is given as ($h = 6.62 \\times 10^{-27} \\text{ ergs}$, $c = 3 \\times 10^{10} \\text{ cm s}^{-1}$, $N_A = 6.02 \\times 10^{23} \\text{ mol}^{-1}$)",
+      "options": [
+        {
+          "id": "a",
+          "text": "$\\frac{1.196 \\times 10^8}{\\lambda}$",
+          "latex": "$\\frac{1.196 \\times 10^8}{\\lambda}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{2.859 \\times 10^5}{\\lambda}$",
+          "latex": "$\\frac{2.859 \\times 10^5}{\\lambda}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{2.859 \\times 10^{16}}{\\lambda}$",
+          "latex": "$\\frac{2.859 \\times 10^{16}}{\\lambda}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{1.196 \\times 10^{16}}{\\lambda}$",
+          "latex": "$\\frac{1.196 \\times 10^{16}}{\\lambda}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Karnataka NEET 2013"
+    },
+    {
+      "id": "q10",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The energies E1 and E2 of two radiations are 25 eV and 50 eV respectively. The relation between their wavelengths i.e., lambda1 and lambda2 will be",
+      "question_latex": "The energies $E_1$ and $E_2$ of two radiations are 25 eV and 50 eV respectively. The relation between their wavelengths $\\textit{i.e.}$, $\\lambda_1$ and $\\lambda_2$ will be",
+      "options": [
+        {
+          "id": "a",
+          "text": "lambda1 = lambda2",
+          "latex": "$\\lambda_1 = \\lambda_2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "lambda1 = 2lambda2",
+          "latex": "$\\lambda_1 = 2\\lambda_2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "lambda1 = 4lambda2",
+          "latex": "$\\lambda_1 = 4\\lambda_2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "lambda1 = 1/2lambda2",
+          "latex": "$\\lambda_1 = \\frac{1}{2}\\lambda_2$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2011"
+    },
+    {
+      "id": "q11",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The value of Planck's constant is 6.63 x 10^-34 J s. The velocity of light is 3.0 x 10^8 m s^-1. Which value is closest to the wavelength in nanometers of a quantum of light with frequency of 8 x 10^15 s^-1 ?",
+      "question_latex": "The value of Planck's constant is $6.63 \\times 10^{-34}$ J s. The velocity of light is $3.0 \\times 10^8$ m s$^{-1}$. Which value is closest to the wavelength in nanometers of a quantum of light with frequency of $8 \\times 10^{15} \\text{ s}^{-1}$ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 x 10^-25",
+          "latex": "$2 \\times 10^{-25}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "5 x 10^-18",
+          "latex": "$5 \\times 10^{-18}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "4 x 10^1",
+          "latex": "$4 \\times 10^{1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "3 x 10^7",
+          "latex": "$3 \\times 10^7$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q12",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "For given energy, E = 3.03 x 10^-19 joules corresponding wavelength is (h = 6.626 x 10^-34 J sec, c = 3 x 10^8 m/sec)",
+      "question_latex": "For given energy, $E = 3.03 \\times 10^{-19}$ joules corresponding wavelength is ($h = 6.626 \\times 10^{-34} \\text{ J sec}$, $c = 3 \\times 10^8 \\text{ m/sec}$)",
+      "options": [
+        {
+          "id": "a",
+          "text": "65.6 nm",
+          "latex": "65.6 nm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "6.56 nm",
+          "latex": "6.56 nm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "3.4 nm",
+          "latex": "3.4 nm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "656 nm",
+          "latex": "656 nm",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2000"
+    },
+    {
+      "id": "q13",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "What will be the longest wavelength line in Balmer series of spectrum?",
+      "question_latex": "What will be the longest wavelength line in Balmer series of spectrum?",
+      "options": [
+        {
+          "id": "a",
+          "text": "546 nm",
+          "latex": "546 nm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "656 nm",
+          "latex": "656 nm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "566 nm",
+          "latex": "566 nm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "556 nm",
+          "latex": "556 nm",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1996"
+    },
+    {
+      "id": "q14",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Based on equation E = -2.178 x 10^-18 J (Z^2/n^2) certain conclusions are written. Which of them is",
+      "question_latex": "Based on equation $E = -2.178 \times 10^{-18} \\text{ J} \\left( \\frac{Z^2}{n^2} \\right)$ certain conclusions are written. Which of them is",
+      "options": [
+        {
+          "id": "a",
+          "text": "Equation can be used to calculate the change in energy when the electron changes orbit.",
+          "latex": "Equation can be used to calculate the change in energy when the electron changes orbit.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "For n = 1, the electron has a more negative energy than it does for n = 6 which means that the electron is more loosely bound in the smallest allowed orbit.",
+          "latex": "For n = 1, the electron has a more negative energy than it does for n = 6 which means that the electron is more loosely bound in the smallest allowed orbit.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "The negative sign in equation simply means that the energy of electron bound to the nucleus is lower than it would be if the electrons were at the infinite distance from the nucleus.",
+          "latex": "The negative sign in equation simply means that the energy of electron bound to the nucleus is lower than it would be if the electrons were at the infinite distance from the nucleus.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Larger the value of n, the larger is the orbit radius.",
+          "latex": "Larger the value of n, the larger is the orbit radius.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2013"
+    },
+    {
+      "id": "q15",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "According to the Bohr theory, which of the following transitions in the hydrogen atom will give rise to the least energetic photon?",
+      "question_latex": "According to the Bohr theory, which of the following transitions in the hydrogen atom will give rise to the least energetic photon?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n = 6 to n = 1",
+          "latex": "n = 6 \\text{ to } n = 1",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "n = 5 to n = 4",
+          "latex": "n = 5 \\text{ to } n = 4",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "n = 6 to n = 5",
+          "latex": "n = 6 \\text{ to } n = 5",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "n = 5 to n = 3",
+          "latex": "n = 5 \\text{ to } n = 3",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2011"
+    },
+    {
+      "id": "q16",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The energy of second Bohr orbit of the hydrogen atom is -328 kJ mol^-1; hence the energy of fourth Bohr orbit would be",
+      "question_latex": "The energy of second Bohr orbit of the hydrogen atom is $-328 \\text{ kJ mol}^{-1}$; hence the energy of fourth Bohr orbit would be",
+      "options": [
+        {
+          "id": "a",
+          "text": "-41 kJ mol^-1",
+          "latex": "$-41 \\text{ kJ mol}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "-82 kJ mol^-1",
+          "latex": "$-82 \\text{ kJ mol}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "-164 kJ mol^-1",
+          "latex": "$-164 \\text{ kJ mol}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "-1312 kJ mol^-1",
+          "latex": "$-1312 \\text{ kJ mol}^{-1}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2005"
+    },
+    {
+      "id": "q17",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The frequency of radiation emitted when the electron falls from n = 4 to n = 1 in a hydrogen atom will be (Given ionization energy of H = 2.18 x 10^-18 J atom^-1 and h = 6.626 x 10^-34 J s",
+      "question_latex": "The frequency of radiation emitted when the electron falls from n = 4 to n = 1 in a hydrogen atom will be (Given ionization energy of H = $2.18 \\times 10^{-18} \\text{ J atom}^{-1}$ and $h = 6.626 \\times 10^{-34} \\text{ J s}$)",
+      "options": [
+        {
+          "id": "a",
+          "text": "1.54 x 10^15 s^-1",
+          "latex": "$1.54 \\times 10^{15} \\,\\mathrm{s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "1.03 x 10^15 s^-1",
+          "latex": "$1.03 \\times 10^{15} \\,\\mathrm{s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "3.08 x 10^15 s^-1",
+          "latex": "$3.08 \\times 10^{15} \\,\\mathrm{s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "2.00 x 10^15 s^-1",
+          "latex": "$2.00 \\times 10^{15} \\,\\mathrm{s}^{-1}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2004"
+    },
+    {
+      "id": "q18",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In hydrogen atom, energy of first excited state is −3.4 eV. Then find out K.E. of same orbit of hydrogen atom.",
+      "question_latex": "In hydrogen atom, energy of first excited state is $-3.4 \\text{ eV}$. Then find out $\\textit{K.E.}$ of same orbit of hydrogen atom.",
+      "options": [
+        {
+          "id": "a",
+          "text": "+3.4 eV",
+          "latex": "$+3.4 \\text{ eV}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "+6.8 eV",
+          "latex": "$+6.8 \\text{ eV}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "-13.6 eV",
+          "latex": "$-13.6 \\text{ eV}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "+13.6 eV",
+          "latex": "$+13.6 \\text{ eV}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2002"
+    },
+    {
+      "id": "q19",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Who modified Bohr's theory by introducing elliptical orbits for electron path?",
+      "question_latex": "Who modified Bohr's theory by introducing elliptical orbits for electron path?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rutherford",
+          "latex": "Rutherford",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Thomson",
+          "latex": "Thomson",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Hund",
+          "latex": "Hund",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Sommerfeld",
+          "latex": "Sommerfeld",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q20",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The Bohr orbit radius for the hydrogen atom (n = 1) is approximately 0.530 Å. The radius for the first excited state (n = 2) orbit is (in Å)",
+      "question_latex": "The Bohr orbit radius for the hydrogen atom (n = 1) is approximately $0.530 \\text{ Å}$. The radius for the first excited state (n = 2) orbit is (in Å)",
+      "options": [
+        {
+          "id": "a",
+          "text": "4.77",
+          "latex": "4.77",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "1.06",
+          "latex": "1.06",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "0.13",
+          "latex": "0.13",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "2.12",
+          "latex": "2.12",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    },
+    {
+      "id": "q21",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In a Bohr's model of an atom, when an electron jumps from n = 1 to n = 3, how much energy will be emitted or absorbed?",
+      "question_latex": "In a Bohr's model of an atom, when an electron jumps from n = 1 to n = 3, how much energy will be emitted or absorbed?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2.389 x 10^-12 ergs",
+          "latex": "$2.389 \\times 10^{-12} \\text{ ergs}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "0.239 x 10^-10 ergs",
+          "latex": "$0.239 \\times 10^{-10} \\text{ ergs}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "2.15 x 10^-11 ergs",
+          "latex": "$2.15 \\times 10^{-11} \\text{ ergs}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "0.1936 x 10^-10 ergs",
+          "latex": "$0.1936 \\times 10^{-10} \\text{ ergs}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q22",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The radius of hydrogen atom in the ground state is 0.53 Å. The radius of Li^2+ ion (atomic number = 3) in a similar state is",
+      "question_latex": "The radius of hydrogen atom in the ground state is $0.53 \\text{ Å}$. The radius of $Li^{2+}$ ion (atomic number = 3) in a similar state is",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.53 Å",
+          "latex": "$0.53 \\text{ Å}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "1.06 Å",
+          "latex": "$1.06 \\text{ Å}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "0.17 Å",
+          "latex": "$0.17 \\text{ Å}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "0.265 Å",
+          "latex": "$0.265 \\text{ Å}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q23",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The energy of an electron in the n^th Bohr orbit of hydrogen atom is",
+      "question_latex": "The energy of an electron in the $n^{th}$ Bohr orbit of hydrogen atom is",
+      "options": [
+        {
+          "id": "a",
+          "text": "13.6/v^4 eV",
+          "latex": "$\\frac{13.6}{v^4}$ eV",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "13.6/v^3 eV",
+          "latex": "$\\frac{13.6}{v^3}$ eV",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "13.6/2 eV",
+          "latex": "$\\frac{13.6}{2}$ eV",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "13.6/8 eV",
+          "latex": "$\\frac{13.6}{8}$ eV",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1992"
+    },
+    {
+      "id": "q24",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The spectrum of He is expected to be similar to that",
+      "question_latex": "The spectrum of He is expected to be similar to that",
+      "options": [
+        {
+          "id": "a",
+          "text": "H",
+          "latex": "H",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Li+",
+          "latex": "Li+",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Na",
+          "latex": "Na",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "He+",
+          "latex": "He+",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1988"
+    },
+    {
+      "id": "q25",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "If r is the radius of the first orbit, the radius of n^th orbit of H-atom is given by",
+      "question_latex": "If r is the radius of the first orbit, the radius of $n^{th}$ orbit of H-atom is given by",
+      "options": [
+        {
+          "id": "a",
+          "text": "rn^2",
+          "latex": "$rn^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "rn",
+          "latex": "$rn$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "r/n",
+          "latex": "$r/n$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "r^2n^2",
+          "latex": "$r^2n^2$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1988"
+    },
+    {
+      "id": "q26",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In hydrogen atom, the de Broglie wavelength of an electron in the second Bohr orbit is [Given that Bohr radius, a0 = 52.9 pm ]",
+      "question_latex": "In hydrogen atom, the de Broglie wavelength of an electron in the second Bohr orbit is [Given that Bohr radius, $a_0 = 52.9 \\text{ pm}$ ]",
+      "options": [
+        {
+          "id": "a",
+          "text": "211.6 pm",
+          "latex": "211.6 pm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$211.6 \\, \\pi \\, pm$",
+          "latex": "$211.6 \\, \\pi \\, pm$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$52.9 \\, \\pi \\, pm$",
+          "latex": "$52.9 \\, \\pi \\, pm$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "105.8 pm",
+          "latex": "105.8 pm",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Odisha NEET 2019"
+    },
+    {
+      "id": "q27",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A 0.66 kg ball is moving with a speed of 100 m/s. The associated wavelength will be (h = 6.6 x 10^-34 J s)",
+      "question_latex": "A 0.66 kg ball is moving with a speed of 100 m/s. The associated wavelength will be $(h = 6.6 \\times 10^{-34} \\text{ J s})$",
+      "options": [
+        {
+          "id": "a",
+          "text": "$6.6 \\times 10^{-32} \\text{ m}$",
+          "latex": "$6.6 \\times 10^{-32} \\text{ m}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$6.6 \\times 10^{-34}$ m",
+          "latex": "$6.6 \\times 10^{-34}$ m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$1.0 \\times 10^{-35} \\text{ m}$",
+          "latex": "$1.0 \\times 10^{-35} \\text{ m}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "$1.0 \\times 10^{-32}$ m",
+          "latex": "$1.0 \\times 10^{-32}$ m",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2010"
+    },
+    {
+      "id": "q28",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "If uncertainty in position and momentum are equal, then uncertainty in velocity is",
+      "question_latex": "If uncertainty in position and momentum are equal, then uncertainty in velocity is",
+      "options": [
+        {
+          "id": "a",
+          "text": "$\\frac{1}{m}\\sqrt{\\frac{h}{\\pi}}$",
+          "latex": "$\\frac{1}{m}\\sqrt{\\frac{h}{\\pi}}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$\\sqrt{\\frac{h}{\\pi}}$",
+          "latex": "$\\sqrt{\\frac{h}{\\pi}}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{1}{2m}\\sqrt{\\frac{h}{\\pi}}$",
+          "latex": "$\\frac{1}{2m}\\sqrt{\\frac{h}{\\pi}}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "$\\sqrt{\\frac{h}{2\\pi}}$",
+          "latex": "$\\sqrt{\\frac{h}{2\\pi}}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q29",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The measurement of the electron position is associated with an uncertainty in momentum, which is equal to 1 x 10^-18 g cm s^-1. The uncertainty in electron velocity is (mass of an electron is 9 x 10^-28 g)",
+      "question_latex": "The measurement of the electron position is associated with an uncertainty in momentum, which is equal to $1 \\times 10^{-18}$ g cm s$^{-1}$. The uncertainty in electron velocity is (mass of an electron is $9 \\times 10^{-28} \\text{ g}$)",
+      "options": [
+        {
+          "id": "a",
+          "text": "$1 \\times 10^5 \\text{ cm s}^{-1}$",
+          "latex": "$1 \\times 10^5 \\text{ cm s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$1 \\times 10^{11} \\text{ cm s}^{-1}$",
+          "latex": "$1 \\times 10^{11} \\text{ cm s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$1 \\times 10^9 \\text{ cm s}^{-1}$",
+          "latex": "$1 \\times 10^9 \\text{ cm s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "$1 \\times 10^6 \\text{ cm s}^{-1}$",
+          "latex": "$1 \\times 10^6 \\text{ cm s}^{-1}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q30",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Given: The mass of electron is 9.11 x 10^-31 kg, Planck constant is 6.626 x 10^-34 J s, the uncertainty involved in the measurement of velocity within a distance of 0.1 Å is",
+      "question_latex": "Given: The mass of electron is $9.11 \\times 10^{-31}$ kg, Planck constant is $6.626 \\times 10^{-34}$ J s, the uncertainty involved in the measurement of velocity within a distance of 0.1 Å is",
+      "options": [
+        {
+          "id": "a",
+          "text": "$5.79 \\times 10^5 \\text{ m s}^{-1}$",
+          "latex": "$5.79 \\times 10^5 \\text{ m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$5.79 \\times 10^6 \\text{ m s}^{-1}$",
+          "latex": "$5.79 \\times 10^6 \\text{ m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$5.79 \\times 10^7 \\text{ m s}^{-1}$",
+          "latex": "$5.79 \\times 10^7 \\text{ m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "$5.79 \\times 10^8 \\text{ m s}^{-1}$",
+          "latex": "$5.79 \\times 10^8 \\text{ m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q31",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The uncertainty in momentum of an electron is 1 x 10^-5 kg m/s. The uncertainty in its position will be (h = 6.62 x 10^-34 kg m^2/s)",
+      "question_latex": "The uncertainty in momentum of an electron is $1 \\times 10^{-5}$ kg m/s. The uncertainty in its position will be $(h = 6.62 \\times 10^{-34} \\text{ kg m}^2/\\text{s})$",
+      "options": [
+        {
+          "id": "a",
+          "text": "$5.27 \\times 10^{-30}$ m",
+          "latex": "$5.27 \\times 10^{-30}$ m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$1.05 \\times 10^{-26}$ m",
+          "latex": "$1.05 \\times 10^{-26}$ m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$1.05 \\times 10^{-28}$ m",
+          "latex": "$1.05 \\times 10^{-28}$ m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "$5.25 \\times 10^{-28}$ m",
+          "latex": "$5.25 \\times 10^{-28}$ m",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1999"
+    },
+    {
+      "id": "q32",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The de Broglie wavelength of a particle with mass 1 g and velocity 100 m/s is",
+      "question_latex": "The de Broglie wavelength of a particle with mass 1 g and velocity 100 m/s is",
+      "options": [
+        {
+          "id": "a",
+          "text": "$6.63 \\times 10^{-35}$ m",
+          "latex": "$6.63 \\times 10^{-35}$ m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$6.63 \\times 10^{-34}$ m",
+          "latex": "$6.63 \\times 10^{-34}$ m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$6.63 \\times 10^{-33}$ m",
+          "latex": "$6.63 \\times 10^{-33}$ m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "$6.65 \\times 10^{-35}$ m",
+          "latex": "$6.65 \\times 10^{-35}$ m",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1999"
+    },
+    {
+      "id": "q33",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The position of both, an electron and a helium atom is known within 1.0 nm. Further the momentum of the electron is known within 5.0 x 10^-26 kg m s^-1. The minimum uncertainty in the measurement of the momentum of the helium atom is",
+      "question_latex": "The position of both, an electron and a helium atom is known within 1.0 nm. Further the momentum of the electron is known within $5.0 \\times 10^{-26}$ kg m s$^{-1}$. The minimum uncertainty in the measurement of the momentum of the helium atom is",
+      "options": [
+        {
+          "id": "a",
+          "text": "$8.0 \\times 10^{-26} \\text{ kg m s}^{-1}$",
+          "latex": "$8.0 \\times 10^{-26} \\text{ kg m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "$80 \\text{ kg m s}^{-1}$",
+          "latex": "$80 \\text{ kg m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "$50 \\text{ kg m s}^{-1}$",
+          "latex": "$50 \\text{ kg m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "$5.0 \\times 10^{-26} \\text{ kg m s}^{-1}$",
+          "latex": "$5.0 \\times 10^{-26} \\text{ kg m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    },
+    {
+      "id": "q34",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Uncertainty in position of electron an (Mass = 9.1 x 10^-28 g) moving with a velocity of 3 x 10^4 cm/s accurate upto 0.001% will be (Use h/(4π) in uncertainty expression where h = 6.626 x 10^-27 erg second)",
+      "question_latex": "Uncertainty in position of electron an (Mass = $9.1 \\times 10^{-28}$ g) moving with a velocity of $3 \\times 10^4$ cm/s accurate upto 0.001% will be (Use $h/(4\\pi)$ in uncertainty expression where $h = 6.626 \\times 10^{-27} \\text{ erg second}$)",
+      "options": [
+        {
+          "id": "a",
+          "text": "5.76 cm",
+          "latex": "5.76 cm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "7.68 cm",
+          "latex": "7.68 cm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "1.93 cm",
+          "latex": "1.93 cm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "3.84 cm",
+          "latex": "3.84 cm",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q35",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following statements do not form a part of Bohr's model of hydrogen atom?",
+      "question_latex": "Which of the following statements do not form a part of Bohr's model of hydrogen atom?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Energy of the electrons in the orbits are quantized.",
+          "latex": "Energy of the electrons in the orbits are quantized.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "The electron in the orbit nearest the nucleus has the lowest energy.",
+          "latex": "The electron in the orbit nearest the nucleus has the lowest energy.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Electrons revolve in different orbits around the",
+          "latex": "Electrons revolve in different orbits around the",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "The position and velocity of the electrons in the orbit cannot be determined simultaneously.",
+          "latex": "The position and velocity of the electrons in the orbit cannot be determined simultaneously.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1989"
+    },
+    {
+      "id": "q36",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "4d, 5p, 5f and 6p orbitals are arranged in the order of decreasing energy. The correct option is",
+      "question_latex": "4$\\textit{d}$, 5$\\textit{p}$, 5$\\textit{f}$ and 6$\\textit{p}$ orbitals are arranged in the order of decreasing energy. The correct option is",
+      "options": [
+        {
+          "id": "a",
+          "text": "5f > 6p > 4d > 5p",
+          "latex": "5f > 6p > 4d > 5p",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "5f > 6p > 5p > 4d",
+          "latex": "5f > 6p > 5p > 4d",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "6p > 5f > 5p > 4d",
+          "latex": "6p > 5f > 5p > 4d",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "6p > 5f > 4d > 5p",
+          "latex": "6p > 5f > 4d > 5p",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2019"
+    },
+    {
+      "id": "q37",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Orbital having 3 angular nodes and 3 total nodes is",
+      "question_latex": "Orbital having 3 angular nodes and 3 total nodes is",
+      "options": [
+        {
+          "id": "a",
+          "text": "5p",
+          "latex": "5p",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "3d",
+          "latex": "3d",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "4f",
+          "latex": "4f",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "6d",
+          "latex": "6d",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Odisha NEET 2019"
+    },
+    {
+      "id": "q38",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one is a wrong statement?",
+      "question_latex": "Which one is a wrong statement?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Total orbital angular momentum of electron in s-orbital is equal to zero.",
+          "latex": "Total orbital angular momentum of electron in $\\textit{s}$-orbital is equal to zero.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "An orbital is designated by three quantum numbers while an electron in an atom is designated by four quantum numbers.",
+          "latex": "An orbital is designated by three quantum numbers while an electron in an atom is designated by four quantum numbers.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "The electronic configuration of N atom is ",
+          "latex": "The electronic configuration of N atom is $$\\begin{array}{c|ccccccccccccccccccccccccccccccccccc$$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "The value of m for dz^2 is zero.",
+          "latex": "The value of m for $d_{z^2}$ is zero.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2018"
+    },
+    {
+      "id": "q39",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one is the wrong statement?",
+      "question_latex": "Which one is the wrong statement?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The uncertainty principle is Delta E x Delta t >= h/(4pi)",
+          "latex": "The uncertainty principle is $\\Delta E \\times \\Delta t \\ge \\frac{h}{4\\pi}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Half filled and fully filled orbitals have greater stability due to greater exchange energy, greater symmetry and more balanced arrangement.",
+          "latex": "Half filled and fully filled orbitals have greater stability due to greater exchange energy, greater symmetry and more balanced arrangement.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "The energy of 2s-orbital is less than the energy of 2p-orbital in case of hydrogen like atoms.",
+          "latex": "The energy of 2$\\textit{s}$-orbital is less than the energy of 2$\\textit{p}$-orbital in case of hydrogen like atoms.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "de-Broglie's wavelength is given by lambda = h/mv , where m = mass of the particle, v = groupvelocity of the particle.",
+          "latex": "de-Broglie's wavelength is given by $\\lambda = \\frac{h}{mv}$ , where m = mass of the particle, v = groupvelocity of the particle.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q40",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "How many electrons can fit in the orbital for which n = 3 and l = 1?",
+      "question_latex": "How many electrons can fit in the orbital for which $n = 3$ and $l = 1$?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2",
+          "latex": "2",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "6",
+          "latex": "6",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "10",
+          "latex": "10",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "14",
+          "latex": "14",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-II 2016"
+    },
+    {
+      "id": "q41",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following pairs of d-orbitals will have electron density along the axes?",
+      "question_latex": "Which of the following pairs of $\\textit{d}$-orbitals will have electron density along the axes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "dz^2, dxz",
+          "latex": "$d_{z^2}, d_{xz}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "",
+          "latex": "",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "dz^2 , dx^2-y^2",
+          "latex": "$d_{z^2}$ , $d_{x^2-y^2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "dxy , dx^2-y^2",
+          "latex": "$d_{xy}$ , $d_{x^2-y^2}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-II 2016"
+    },
+    {
+      "id": "q42",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Two electrons occupying the same orbital are distinguished by",
+      "question_latex": "Two electrons occupying the same orbital are distinguished by",
+      "options": [
+        {
+          "id": "a",
+          "text": "azimuthal quantum number",
+          "latex": "azimuthal quantum number",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "spin quantum number",
+          "latex": "spin quantum number",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "principal quantum number",
+          "latex": "principal quantum number",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "magnetic quantum number.",
+          "latex": "magnetic quantum number.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-I 2016"
+    },
+    {
+      "id": "q43",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which is the correct order of increasing energy of the listed orbitals in the atom of titanium? (At. no. Z = 22)",
+      "question_latex": "Which is the correct order of increasing energy of the listed orbitals in the atom of titanium? (At. no. $Z = 22$)",
+      "options": [
+        {
+          "id": "a",
+          "text": "4s3s3p3d",
+          "latex": "4$\\textit{s}$3$\\textit{s}$3$\\textit{p}$3$\\textit{d}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "3s 3p 3d 4s",
+          "latex": "3$\\textit{s}$ 3$\\textit{p}$ 3$\\textit{d}$ 4$\\textit{s}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "3s3p4s3d",
+          "latex": "3$\\textit{s}$3$\\textit{p}$4$\\textit{s}$3$\\textit{d}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "3s4s3p3d",
+          "latex": "3$\\textit{s}$4$\\textit{s}$3$\\textit{p}$3$\\textit{d}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015"
+    },
+    {
+      "id": "q44",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The number of d-electrons in Fe^2+ (Z = 26) is not equal to the number of electrons in which one of the following?",
+      "question_latex": "The number of $\\textit{d}$-electrons in Fe$^{2+}$ ($Z = 26$) is not equal to the number of electrons in which one of the following?",
+      "options": [
+        {
+          "id": "a",
+          "text": "d-electrons in Fe (Z = 26)",
+          "latex": "$\\textit{d}$-electrons in Fe ($Z = 26$)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "p-electrons in Ne (Z = 10)",
+          "latex": "$\\textit{p}$-electrons in Ne ($Z = 10$)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "s-electrons in Mg (Z = 12)",
+          "latex": "$\\textit{s}$-electrons in Mg ($Z = 12$)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "p-electrons in Cl (Z=17)",
+          "latex": "$\\textit{p}$-electrons in Cl ($Z=17$)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015,Cancelled"
+    },
+    {
+      "id": "q45",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The angular momentum of electron in 'd' orbital is",
+      "question_latex": "The angular momentum of electron in '$\\textit{d}$' orbital is",
+      "options": [
+        {
+          "id": "a",
+          "text": "6",
+          "latex": "6",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "3",
+          "latex": "3",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "2",
+          "latex": "2",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "0",
+          "latex": "0",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015, Cancelled"
+    },
+    {
+      "id": "q46",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "What is the maximum number of orbitals that can be identified with the following quantum numbers? n = 3, l = 1, ml = 0",
+      "question_latex": "What is the maximum number of orbitals that can be identified with the following quantum numbers? $n = 3$, $l = 1$, $m_l = 0$",
+      "options": [
+        {
+          "id": "a",
+          "text": "1",
+          "latex": "1",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "2",
+          "latex": "2",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "3",
+          "latex": "3",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "4",
+          "latex": "4",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    },
+    {
+      "id": "q47",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "What is the maximum numbers of electrons that can be associated with the following set of quantum numbers? n = 3, l = 1 and m = -1",
+      "question_latex": "What is the maximum numbers of electrons that can be associated with the following set of quantum numbers? $$n = 3, l = 1 \\text{ and } m = -1$$",
+      "options": [
+        {
+          "id": "a",
+          "text": "4",
+          "latex": "4",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "2",
+          "latex": "2",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "10",
+          "latex": "10",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "6",
+          "latex": "6",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2013"
+    },
+    {
+      "id": "q48",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The outer electronic configuration of Gd (At. No. 64) is",
+      "question_latex": "The outer electronic configuration of Gd (At. No. 64) is",
+      "options": [
+        {
+          "id": "a",
+          "text": "4f 55d^4 6s^1",
+          "latex": "4$\\textit{f}$ 55$\\textit{d}$$^{4}$ 6$\\textit{s}$$^{1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "4f 75d^1 6s^2",
+          "latex": "4$\\textit{f}$ 75$\\textit{d}$$^{1}$ 6$\\textit{s}$$^{2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "4f 35d^5 6s^2",
+          "latex": "4$\\textit{f}$ 35$\\textit{d}$$^{5}$ 6$\\textit{s}$$^{2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "4f 45d^5 6s^1",
+          "latex": "4$\\textit{f}$ 45$\\textit{d}$$^{5}$ 6$\\textit{s}$$^{1}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Karnataka NEET 2013"
+    },
+    {
+      "id": "q49",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Maximum number of electrons in a subshell with l = 3 and n = 4 is",
+      "question_latex": "Maximum number of electrons in a subshell with $\\textit{l} = 3$ and $\\textit{n} = 4$ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "14",
+          "latex": "14",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "16",
+          "latex": "16",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "10",
+          "latex": "10",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "12",
+          "latex": "12",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2012"
+    },
+    {
+      "id": "q50",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The correct set of four quantum numbers for the valence electron of rubidium atom (Z = 37) is",
+      "question_latex": "The correct set of four quantum numbers for the valence electron of rubidium atom ($Z$ = 37) is",
+      "options": [
+        {
+          "id": "a",
+          "text": "5, 1, 1, +1/2",
+          "latex": "5, 1, 1, +1/2",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "6, 0, 0, +1/2",
+          "latex": "6, 0, 0, +1/2",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "5, 0, 0, +1/2",
+          "latex": "5, 0, 0, +1/2",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "5, 1, 0, +1/2",
+          "latex": "5, 1, 0, +1/2",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2012"
+    },
+    {
+      "id": "q51",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The orbital angular momentum of a p-electron is given as",
+      "question_latex": "The orbital angular momentum of a $p$-electron is given as",
+      "options": [
+        {
+          "id": "a",
+          "text": "h / (2π)",
+          "latex": "$h / (2\\pi)$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "sqrt(3) * h / (2π)",
+          "latex": "$\\sqrt{3} h / (2\\pi)$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "sqrt(3) * h / (2π)",
+          "latex": "$\\sqrt{3} h / (2\\pi)$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "sqrt(6) * h / (2π)",
+          "latex": "$\\sqrt{6} h / (2\\pi)$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2012"
+    },
+    {
+      "id": "q52",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The total number of atomic orbitals in fourth energy level of an atom is",
+      "question_latex": "The total number of atomic orbitals in fourth energy level of an atom is",
+      "options": [
+        {
+          "id": "a",
+          "text": "8",
+          "latex": "8",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "16",
+          "latex": "16",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "32",
+          "latex": "32",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "4",
+          "latex": "4",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2011"
+    },
+    {
+      "id": "q53",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "If n = 6, the correct sequence for filling of electrons will be",
+      "question_latex": "If $n = 6$, the correct sequence for filling of electrons will be",
+      "options": [
+        {
+          "id": "a",
+          "text": "ns → (n-2)f → (n-1)d → np",
+          "latex": "$ns \\rightarrow (n-2)f \\rightarrow (n-1)d \\rightarrow np$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "ns → (n-1)d → (n-2)f → np",
+          "latex": "$ns \\rightarrow (n-1)d \\rightarrow (n-2)f \\rightarrow np$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "ns → (n-2)f → np → (n-1)d",
+          "latex": "$ns \\rightarrow (n-2)f \\rightarrow np \\rightarrow (n-1)d$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "ns → np → (n-1)d → (n-2)f",
+          "latex": "$ns \\rightarrow np \\rightarrow (n-1)d \\rightarrow (n-2)f$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2011"
+    },
+    {
+      "id": "q54",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Maximum number of electrons in a subshell of an atom is determined by the following",
+      "question_latex": "Maximum number of electrons in a subshell of an atom is determined by the following",
+      "options": [
+        {
+          "id": "a",
+          "text": "2l + 1",
+          "latex": "$2l + 1$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "4l - 2",
+          "latex": "$4l - 2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "2n^2",
+          "latex": "$2n^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "4l + 2",
+          "latex": "$4l + 2$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q55",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following is not permissible arrangement of electrons in an atom?",
+      "question_latex": "Which of the following is not permissible arrangement of electrons in an atom?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n = 5, l = 3, m = 0, s = +1/2",
+          "latex": "$n = 5, l = 3, m = 0, s = +1/2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "n = 3, l = 2, m = –3, s = –1/2",
+          "latex": "$n = 3, l = 2, m = -3, s = -1/2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "n = 3, l = 2, m = –2, s = –1/2",
+          "latex": "$n = 3, l = 2, m = -2, s = -1/2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "n = 4, l = 0, m = 0, s = -1/2",
+          "latex": "$n = 4, l = 0, m = 0, s = -1/2$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q56",
+      "type": "statement_based",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Consider the following sets of quantum numbers: Which of the following sets of quantum number is not possible?",
+      "question_latex": "Consider the following sets of quantum numbers: Which of the following sets of quantum number is not possible?",
+      "statements": [
+        {
+          "id": "i",
+          "text": "n=0, l=0, m=0, s=+1/2",
+          "latex": "$n=0, l=0, m=0, s=+1/2$"
+        },
+        {
+          "id": "ii",
+          "text": "n=1, l=0, m=0, s=-1/2",
+          "latex": "$n=1, l=0, m=0, s=-1/2$"
+        },
+        {
+          "id": "iii",
+          "text": "n=1, l=1, m=1, s=+1/2",
+          "latex": "$n=1, l=1, m=1, s=+1/2$"
+        },
+        {
+          "id": "iv",
+          "text": "n=2, l=1, m=0, s=-1/2",
+          "latex": "$n=2, l=1, m=0, s=-1/2$"
+        },
+        {
+          "id": "v",
+          "text": "n=3, l=2, m=3, s=+1/2",
+          "latex": "$n=3, l=2, m=3, s=+1/2$"
+        }
+      ],
+      "sub_question": "Which of the following sets of quantum number is not possible?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(i), (ii), (iii) and (iv)",
+          "latex": "(i), (ii), (iii) and (iv)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(ii), (iv) and (v)",
+          "latex": "(ii), (iv) and (v)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(i) and (iii)",
+          "latex": "(i) and (iii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(ii), (iii) and (iv)",
+          "latex": "(ii), (iii) and (iv)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007",
+      "explanation_image": null
+    },
+    {
+      "id": "q57",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The orientation of an atomic orbital is governed by",
+      "question_latex": "The orientation of an atomic orbital is governed by",
+      "options": [
+        {
+          "id": "a",
+          "text": "principal quantum number",
+          "latex": "principal quantum number",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "azimuthal quantum number",
+          "latex": "azimuthal quantum number",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "spin quantum number",
+          "latex": "spin quantum number",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "magnetic quantum number.",
+          "latex": "magnetic quantum number.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2006"
+    },
+    {
+      "id": "q58",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The following quantum numbers are possible for how many orbitals? n = 3, l = 2, m = +2",
+      "question_latex": "The following quantum numbers are possible for how many orbitals? $n = 3, l = 2, m = +2$",
+      "options": [
+        {
+          "id": "a",
+          "text": "1",
+          "latex": "1",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "2",
+          "latex": "2",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "3",
+          "latex": "3",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "4",
+          "latex": "4",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2001"
+    },
+    {
+      "id": "q59",
+      "type": "statement_based",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "For which of the following sets of four quantum numbers, an electron will have the highest energy?",
+      "question_latex": "For which of the following sets of four quantum numbers, an electron will have the highest energy?",
+      "statements": [
+        {
+          "id": "a",
+          "text": "n=3, l=2, m=1, s=+1/2",
+          "latex": "$n=3, l=2, m=1, s=+1/2$"
+        },
+        {
+          "id": "b",
+          "text": "n=4, l=2, m=-1, s=+1/2",
+          "latex": "$n=4, l=2, m=-1, s=+1/2$"
+        },
+        {
+          "id": "c",
+          "text": "n=4, l=1, m=0, s=-1/2",
+          "latex": "$n=4, l=1, m=0, s=-1/2$"
+        },
+        {
+          "id": "d",
+          "text": "n=5, l=0, m=0, s=-1/2",
+          "latex": "$n=5, l=0, m=0, s=-1/2$"
+        }
+      ],
+      "sub_question": "For which of the following sets of four quantum numbers, an electron will have the highest energy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(a)",
+          "latex": "(a)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(b)",
+          "latex": "(b)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(c)",
+          "latex": "(c)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(d)",
+          "latex": "(d)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q60",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Electronic configuration of calcium atom can be written as",
+      "question_latex": "Electronic configuration of calcium atom can be written as",
+      "options": [
+        {
+          "id": "a",
+          "text": "[Ne]4p^2",
+          "latex": "$[Ne]4p^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "[Ar]4s^2",
+          "latex": "$[Ar]4s^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "[Ne]4s^2",
+          "latex": "$[Ne]4s^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "[Kr]4p^2",
+          "latex": "$[Kr]4p^2$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1992"
+    },
+    {
+      "id": "q61",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In a given atom no two electrons can have the same values for all the four quantum numbers. This is called",
+      "question_latex": "In a given atom no two electrons can have the same values for all the four quantum numbers. This is called",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hund's Rule",
+          "latex": "Hund's Rule",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Aufbau principle",
+          "latex": "Aufbau principle",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Uncertainty principle",
+          "latex": "Uncertainty principle",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Pauli's Exclusion principle.",
+          "latex": "Pauli's Exclusion principle.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q62",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "For azimuthal quantum number l = 3, the maximum number of electrons will be",
+      "question_latex": "For azimuthal quantum number $l = 3$, the maximum number of electrons will be",
+      "options": [
+        {
+          "id": "a",
+          "text": "2",
+          "latex": "2",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "",
+          "latex": "",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "0",
+          "latex": "0",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "14",
+          "latex": "14",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q63",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The order of filling of electrons in the orbitals of an atom will be",
+      "question_latex": "The order of filling of electrons in the orbitals of an atom will be",
+      "options": [
+        {
+          "id": "a",
+          "text": "3d, 4s, 4p, 4d, 5s",
+          "latex": "$3d, 4s, 4p, 4d, 5s$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "4s, 3d, 4p, 5s, 4d",
+          "latex": "$4s, 3d, 4p, 5s, 4d$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "5s, 4p, 3d, 4d, 5s",
+          "latex": "$5s, 4p, 3d, 4d, 5s$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "3d, 4p, 4s, 4d, 5s",
+          "latex": "$3d, 4p, 4s, 4d, 5s$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q64",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The electronic configuration of Cu (atomic number 29) is",
+      "question_latex": "The electronic configuration of Cu (atomic number $29$) is",
+      "options": [
+        {
+          "id": "a",
+          "text": "1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 3d^9",
+          "latex": "$1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 3d^9$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "1s^2 2s^2 2p^6 3s^2 3p^6 3d^10 4s^1",
+          "latex": "$1s^2 2s^2 2p^6 3s^2 3p^6 3d^{10} 4s^1$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 4p^6 5s^2 5p^1",
+          "latex": "$1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 4p^6 5s^2 5p^1$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 4p^6 3d^3",
+          "latex": "$1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 4p^6 3d^3$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q65",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The total number of electrons that can be accommodated in all the orbitals having principal quantum number 2 and azimuthal quantum number 1 are",
+      "question_latex": "The total number of electrons that can be accommodated in all the orbitals having principal quantum number $2$ and azimuthal quantum number $1$ are",
+      "options": [
+        {
+          "id": "a",
+          "text": "2",
+          "latex": "2",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "4",
+          "latex": "4",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "6",
+          "latex": "6",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "8",
+          "latex": "8",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1990"
+    },
+    {
+      "id": "q66",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "An ion has 18 electrons in the outermost shell, it is",
+      "question_latex": "An ion has $18$ electrons in the outermost shell, it is",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cu+",
+          "latex": "Cu^+",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Th^4+",
+          "latex": "Th^{4+}",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Cs+",
+          "latex": "Cs^+",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "K+",
+          "latex": "K^+",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1990"
+    },
+    {
+      "id": "q67",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Number of unpaired electrons in N^2+ is/are",
+      "question_latex": "Number of unpaired electrons in $N^{2+}$ is/are",
+      "options": [
+        {
+          "id": "a",
+          "text": "2",
+          "latex": "2",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "0",
+          "latex": "0",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "1",
+          "latex": "1",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "3",
+          "latex": "3",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1989"
+    },
+    {
+      "id": "q68",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The maximum number of electrons in a subshell is given by the expression",
+      "question_latex": "The maximum number of electrons in a subshell is given by the expression",
+      "options": [
+        {
+          "id": "a",
+          "text": "4l 2",
+          "latex": "$4l^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "4l + 2",
+          "latex": "$4l + 2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "2l + 2",
+          "latex": "$2l + 2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "2n^2",
+          "latex": "$2n^2$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1989"
+    },
+    {
+      "id": "q69",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The number of spherical nodes in 3p orbitals are/is",
+      "question_latex": "The number of spherical nodes in $3\\textit{p}$ orbitals are/is",
+      "options": [
+        {
+          "id": "a",
+          "text": "one",
+          "latex": "one",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "three",
+          "latex": "three",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "none",
+          "latex": "none",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "two",
+          "latex": "two",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1988"
+    }
+  ]
+}

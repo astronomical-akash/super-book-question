@@ -1,0 +1,1002 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Work, Energy and\nPower",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          207.626953125,
+          82.87353515625
+        ],
+        [
+          495.6521739130435,
+          82.87353515625
+        ],
+        [
+          495.6521739130435,
+          166.88232421875
+        ],
+        [
+          207.626953125,
+          166.88232421875
+        ]
+      ]
+    },
+    {
+      "title": "6.1 Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          46.201171875,
+          226.2939453125
+        ],
+        [
+          140.43478260869566,
+          226.2939453125
+        ],
+        [
+          140.43478260869566,
+          239.9169921875
+        ],
+        [
+          46.201171875,
+          239.9169921875
+        ]
+      ]
+    },
+    {
+      "title": "6.2 Notions of Work and Kinetic Energy: The\nWork-Energy Theorem",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          293.6363636363636,
+          284.5703125
+        ],
+        [
+          528.695652173913,
+          284.5703125
+        ],
+        [
+          528.695652173913,
+          314.84375
+        ],
+        [
+          293.6363636363636,
+          314.84375
+        ]
+      ]
+    },
+    {
+      "title": "6.3 Work",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          293.6279296875,
+          646.337890625
+        ],
+        [
+          353.7154150197628,
+          646.337890625
+        ],
+        [
+          353.7154150197628,
+          661.474609375
+        ],
+        [
+          293.6279296875,
+          661.474609375
+        ]
+      ]
+    },
+    {
+      "title": "6.4 Kinetic Energy",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          43.6962890625,
+          389.39208984375
+        ],
+        [
+          150.19762845849803,
+          389.39208984375
+        ],
+        [
+          150.19762845849803,
+          403.77197265625
+        ],
+        [
+          43.6962890625,
+          403.77197265625
+        ]
+      ]
+    },
+    {
+      "title": "6.5 Work done by a Variable Force",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          45.087890625,
+          280.029296875
+        ],
+        [
+          227.5494071146245,
+          280.029296875
+        ],
+        [
+          227.5494071146245,
+          296.3455953533398
+        ],
+        [
+          45.087890625,
+          295.166015625
+        ]
+      ]
+    },
+    {
+      "title": "(1994, 1992)",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          444.755859375,
+          154.01611328125
+        ],
+        [
+          528.695652173913,
+          154.01611328125
+        ],
+        [
+          528.695652173913,
+          165.36865234375
+        ],
+        [
+          444.755859375,
+          165.36865234375
+        ]
+      ]
+    },
+    {
+      "title": "6.7 The Concept of Potential Energy",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          294.462890625,
+          175.20751953125
+        ],
+        [
+          486.64031620553357,
+          175.20751953125
+        ],
+        [
+          486.64031620553357,
+          189.58740234375
+        ],
+        [
+          294.462890625,
+          189.58740234375
+        ]
+      ]
+    },
+    {
+      "title": "6.8 The Conservation of Mechanical Energy",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          296.1328125,
+          510.48583984375
+        ],
+        [
+          523.4387351778656,
+          510.48583984375
+        ],
+        [
+          523.4387351778656,
+          524.86572265625
+        ],
+        [
+          296.1328125,
+          524.86572265625
+        ]
+      ]
+    },
+    {
+      "title": "6.9 The Potential Energy of a Spring",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          44.53125,
+          510.107421875
+        ],
+        [
+          236.86224937438965,
+          510.107421875
+        ],
+        [
+          236.86224937438965,
+          525.244140625
+        ],
+        [
+          44.53125,
+          525.244140625
+        ]
+      ]
+    },
+    {
+      "title": "6.10 Various Forms of Energy : The Law of \nConservation of Energy",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          292.236328125,
+          547.94921875
+        ],
+        [
+          530.6433162689209,
+          547.94921875
+        ],
+        [
+          530.6433162689209,
+          579.7850131988525
+        ],
+        [
+          292.236328125,
+          579.7850131988525
+        ]
+      ]
+    },
+    {
+      "title": "6.11 Power",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          41.30434782608695,
+          65.46630859375
+        ],
+        [
+          110.771484375,
+          65.46630859375
+        ],
+        [
+          110.771484375,
+          78.33251953125
+        ],
+        [
+          41.30434782608695,
+          78.33251953125
+        ]
+      ]
+    },
+    {
+      "title": "6.12 Collisions",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          292.5146484375,
+          356.84814453125
+        ],
+        [
+          376.99604743083006,
+          356.84814453125
+        ],
+        [
+          376.99604743083006,
+          370.61955469506296
+        ],
+        [
+          292.5146484375,
+          369.71435546875
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          255.2197265625,
+          68.115234375
+        ],
+        [
+          312.5537109375,
+          68.115234375
+        ],
+        [
+          312.5537109375,
+          78.02516940948694
+        ],
+        [
+          255.2197265625,
+          78.02516940948694
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          194.50592885375494,
+          234.619140625
+        ],
+        [
+          373.99209486166006,
+          233.32526621490805
+        ],
+        [
+          374.74308300395256,
+          252.783203125
+        ],
+        [
+          195.25691699604744,
+          254.33204259438529
+        ]
+      ]
+    },
+    {
+      "title": "14. (a)",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          40.9130859375,
+          574.06005859375
+        ],
+        [
+          74.34782608695652,
+          574.06005859375
+        ],
+        [
+          74.34782608695652,
+          585.9390125847048
+        ],
+        [
+          40.9130859375,
+          585.9390125847048
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          211.859375,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          211.859375,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          137
+        ],
+        [
+          "Line",
+          93
+        ],
+        [
+          "ListItem",
+          53
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          215
+        ],
+        [
+          "Line",
+          125
+        ],
+        [
+          "ListItem",
+          90
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          200
+        ],
+        [
+          "Line",
+          111
+        ],
+        [
+          "ListItem",
+          73
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          639
+        ],
+        [
+          "Line",
+          106
+        ],
+        [
+          "ListItem",
+          70
+        ],
+        [
+          "ListGroup",
+          10
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          197
+        ],
+        [
+          "Line",
+          122
+        ],
+        [
+          "ListItem",
+          76
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          206
+        ],
+        [
+          "Line",
+          105
+        ],
+        [
+          "ListItem",
+          50
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "TableCell",
+          180
+        ],
+        [
+          "Line",
+          65
+        ],
+        [
+          "Span",
+          44
+        ],
+        [
+          "Equation",
+          13
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          88
+        ],
+        [
+          "Line",
+          71
+        ],
+        [
+          "Text",
+          25
+        ],
+        [
+          "Equation",
+          19
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          97
+        ],
+        [
+          "Span",
+          91
+        ],
+        [
+          "Text",
+          27
+        ],
+        [
+          "Equation",
+          25
+        ],
+        [
+          "PageHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          95
+        ],
+        [
+          "Span",
+          78
+        ],
+        [
+          "Equation",
+          28
+        ],
+        [
+          "Text",
+          24
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          77
+        ],
+        [
+          "Line",
+          74
+        ],
+        [
+          "Equation",
+          32
+        ],
+        [
+          "Text",
+          32
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          119
+        ],
+        [
+          "Span",
+          101
+        ],
+        [
+          "Text",
+          32
+        ],
+        [
+          "Equation",
+          20
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          98
+        ],
+        [
+          "Span",
+          64
+        ],
+        [
+          "Text",
+          27
+        ],
+        [
+          "Equation",
+          26
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 13,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\06_Work__Energy_andPower"
+}

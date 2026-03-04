@@ -1,0 +1,663 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Electric Charges and\nFields",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          188.49802371541503,
+          88.17138671875
+        ],
+        [
+          517.4308300395256,
+          88.17138671875
+        ],
+        [
+          517.4308300395256,
+          172.18017578125
+        ],
+        [
+          188.49802371541503,
+          172.18017578125
+        ]
+      ]
+    },
+    {
+      "title": "1.6 Coulomb's Law",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          46.201171875,
+          226.67236328125
+        ],
+        [
+          151.699604743083,
+          226.67236328125
+        ],
+        [
+          151.699604743083,
+          239.53857421875
+        ],
+        [
+          46.201171875,
+          239.53857421875
+        ]
+      ]
+    },
+    {
+      "title": "1.7 Forces between Multiple Charges",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          293.349609375,
+          509.41432720232336
+        ],
+        [
+          493.399209486166,
+          510.48583984375
+        ],
+        [
+          493.399209486166,
+          524.86572265625
+        ],
+        [
+          293.349609375,
+          524.86572265625
+        ]
+      ]
+    },
+    {
+      "title": "1.8 Electric Field",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          292.79296875,
+          673.96240234375
+        ],
+        [
+          389.7628458498024,
+          673.96240234375
+        ],
+        [
+          389.7628458498024,
+          688.34228515625
+        ],
+        [
+          292.79296875,
+          688.34228515625
+        ]
+      ]
+    },
+    {
+      "title": "1.9 Electric Field Lines",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          43.1396484375,
+          371.22802734375
+        ],
+        [
+          168.97233201581028,
+          371.22802734375
+        ],
+        [
+          168.97233201581028,
+          385.60791015625
+        ],
+        [
+          43.1396484375,
+          385.60791015625
+        ]
+      ]
+    },
+    {
+      "title": "1.10 Electric Flux",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          41.19140625,
+          558.92333984375
+        ],
+        [
+          137.4308300395257,
+          558.92333984375
+        ],
+        [
+          137.4308300395257,
+          573.30322265625
+        ],
+        [
+          41.19140625,
+          573.30322265625
+        ]
+      ]
+    },
+    {
+      "title": "1.11 Electric Dipole",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          292.8853754940711,
+          186.181640625
+        ],
+        [
+          398.77470355731225,
+          186.181640625
+        ],
+        [
+          398.77470355731225,
+          200.31461761858665
+        ],
+        [
+          292.8853754940711,
+          199.8046875
+        ]
+      ]
+    },
+    {
+      "title": "1.12 Dipole in a Uniform External Field",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          291.3833992094862,
+          455.99365234375
+        ],
+        [
+          495.6521739130435,
+          455.99365234375
+        ],
+        [
+          495.6521739130435,
+          470.37353515625
+        ],
+        [
+          291.3833992094862,
+          470.37353515625
+        ]
+      ]
+    },
+    {
+      "title": "1.13 Continuous Charge Distribution",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          292.79296875,
+          619.091796875
+        ],
+        [
+          484.3873517786561,
+          619.091796875
+        ],
+        [
+          484.3873517786561,
+          634.228515625
+        ],
+        [
+          292.79296875,
+          634.228515625
+        ]
+      ]
+    },
+    {
+      "title": "1.14 Gauss's Law",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          42.5830078125,
+          293.27392578125
+        ],
+        [
+          136.6798418972332,
+          293.27392578125
+        ],
+        [
+          136.6798418972332,
+          306.14013671875
+        ],
+        [
+          42.5830078125,
+          306.8489835430784
+        ]
+      ]
+    },
+    {
+      "title": "1.15 Applications of Gauss's Law",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          292.236328125,
+          262.6220703125
+        ],
+        [
+          464.794921875,
+          262.6220703125
+        ],
+        [
+          464.794921875,
+          276.2451171875
+        ],
+        [
+          292.236328125,
+          276.2451171875
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          255.7763671875,
+          658.447265625
+        ],
+        [
+          312.4110671936759,
+          658.447265625
+        ],
+        [
+          312.4110671936759,
+          667.7153920619555
+        ],
+        [
+          255.7763671875,
+          667.7153920619555
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          193.7109375,
+          70.76416015625
+        ],
+        [
+          374.74308300395256,
+          70.76416015625
+        ],
+        [
+          374.74308300395256,
+          89.68505859375
+        ],
+        [
+          193.7109375,
+          89.68505859375
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          145
+        ],
+        [
+          "Line",
+          72
+        ],
+        [
+          "ListItem",
+          27
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          223
+        ],
+        [
+          "Line",
+          114
+        ],
+        [
+          "ListItem",
+          60
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "PageHeader",
+          4
+        ],
+        [
+          "Picture",
+          3
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          235
+        ],
+        [
+          "Line",
+          137
+        ],
+        [
+          "ListItem",
+          45
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          85
+        ],
+        [
+          "Span",
+          68
+        ],
+        [
+          "Text",
+          19
+        ],
+        [
+          "Equation",
+          15
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          3
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          90
+        ],
+        [
+          "Line",
+          65
+        ],
+        [
+          "Text",
+          20
+        ],
+        [
+          "Equation",
+          19
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          106
+        ],
+        [
+          "Line",
+          64
+        ],
+        [
+          "Text",
+          35
+        ],
+        [
+          "Equation",
+          10
+        ],
+        [
+          "Picture",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\16_Electric_Charges_andFields"
+}

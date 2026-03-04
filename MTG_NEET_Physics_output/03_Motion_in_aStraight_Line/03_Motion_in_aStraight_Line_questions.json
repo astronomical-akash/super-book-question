@@ -1,0 +1,2384 @@
+{
+  "metadata": {
+    "subject": "Physics",
+    "chapter": "Motion in aStraight Line",
+    "chapter_number": "03",
+    "source_book": "MTG NEET Physics",
+    "total_questions": 48,
+    "schema_version": "2.0",
+    "features": [
+      "latex_support",
+      "image_support",
+      "polymorphic_types"
+    ],
+    "extracted_at": "2026-03-04T09:22:08.940694"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A particle covers half of its total distance with speed v1 and the rest half distance with speed v2. Its average speed during the complete journey is",
+      "question_latex": "A particle covers half of its total distance with speed $v_1$ and the rest half distance with speed $v_2$. Its average speed during the complete journey is",
+      "options": [
+        {
+          "id": "a",
+          "text": "(v1 + v2)/2",
+          "latex": "$\\frac{v_1 + v_2}{2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "v1 v2 / (v1 + v2)",
+          "latex": "$\\frac{v_1 v_2}{v_1 + v_2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "2v1 v2 / (v1 + v2)",
+          "latex": "$\\frac{2v_1 v_2}{v_1 + v_2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "v1^2 v2^2 / (v1^2 + v2^2)",
+          "latex": "$\\frac{v_1^2 v_2^2}{v_1^2 + v_2^2}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2011"
+    },
+    {
+      "id": "q2",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A car moves from X to Y with a uniform speed vu and returns to X with a uniform speed vd. The average speed for this round trip is",
+      "question_latex": "A car moves from X to Y with a uniform speed $v_u$ and returns to X with a uniform speed $v_d$. The average speed for this round trip is",
+      "options": [
+        {
+          "id": "a",
+          "text": "sqrt(vu vd)",
+          "latex": "$\\sqrt{v_u v_d}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "vd vu / (vd + vu)",
+          "latex": "$\\frac{v_d v_u}{v_d + v_u}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(vu + vd)/2",
+          "latex": "$\\frac{v_u + v_d}{2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "2vd vu / (vd + vu)",
+          "latex": "$\\frac{2v_d v_u}{v_d + v_u}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q3",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A car runs at a constant speed on a circular track of radius 100 m, taking 62.8 seconds for every circular lap. The average velocity and average speed for each circular lap respectively is",
+      "question_latex": "A car runs at a constant speed on a circular track of radius 100 m, taking 62.8 seconds for every circular lap. The average velocity and average speed for each circular lap respectively is",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 m/s, 0",
+          "latex": "10 m/s, 0",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "0, 0",
+          "latex": "0, 0",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "0, 10 m/s",
+          "latex": "0, 10 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "10 m/s, 10 m/s.",
+          "latex": "10 m/s, 10 m/s.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2006"
+    },
+    {
+      "id": "q4",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A car moves a distance of 200 m. It covers the first half of the distance at speed 40 km/h and the second half of distance at speed v. The average speed is 48 km/h. The value of nu is",
+      "question_latex": "A car moves a distance of 200 m. It covers the first half of the distance at speed 40 km/h and the second half of distance at speed $v$. The average speed is 48 km/h. The value of $v$ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "56 km/h",
+          "latex": "56 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "60 km/h",
+          "latex": "60 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "50 km/h",
+          "latex": "50 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "48 km/h.",
+          "latex": "48 km/h.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007",
+      "explanation_image": null
+    },
+    {
+      "id": "q5",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A bus travelling the first one-third distance at a speed of 10 km/h, the next one-third at 20 km/h and at last one-third at 60 km/h. The average speed of the bus is",
+      "question_latex": "A bus travelling the first one-third distance at a speed of 10 km/h, the next one-third at 20 km/h and at last one-third at 60 km/h. The average speed of the bus is",
+      "options": [
+        {
+          "id": "a",
+          "text": "9 km/h",
+          "latex": "9 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "16 km/h",
+          "latex": "16 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "18 km/h",
+          "latex": "18 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "48 km/h.",
+          "latex": "48 km/h.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991",
+      "explanation_image": null
+    },
+    {
+      "id": "q6",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A car covers the first half of the distance between two places at 40 km/h and another half at 60 km/h. The average speed of the car is",
+      "question_latex": "A car covers the first half of the distance between two places at 40 km/h and another half at 60 km/h. The average speed of the car is",
+      "options": [
+        {
+          "id": "a",
+          "text": "40 km/h",
+          "latex": "40 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "48 km/h",
+          "latex": "48 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "50 km/h",
+          "latex": "50 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "60 km/h.",
+          "latex": "60 km/h.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1990"
+    },
+    {
+      "id": "q7",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Two cars P and Q start from a point at the same time in a straight line and their positions are represented by xP(t) = (at + bt^2) and xO(t) = (ft - t^2). At what time do the cars have the same velocity?",
+      "question_latex": "Two cars P and Q start from a point at the same time in a straight line and their positions are represented by $x_P(t) = (at + bt^2)$ and $x_Q(t) = (ft - t^2)$. At what time do the cars have the same velocity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(a-f)/(1+b)",
+          "latex": "$\\frac{a-f}{1+b}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(a+f)/(2(b-1))",
+          "latex": "$\\frac{a+f}{2(b-1)}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(a+f)/(2(1+b))",
+          "latex": "$\\frac{a+f}{2(1+b)}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(f-a)/(2(1+b))",
+          "latex": "$\\frac{f-a}{2(1+b)}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-II 2016"
+    },
+    {
+      "id": "q8",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "If the velocity of a particle is v = At + Bt^2, where A and B are constants, then the distance travelled by it between 1 s and 2 s is",
+      "question_latex": "If the velocity of a particle is $v = At + Bt^2$, where A and B are constants, then the distance travelled by it between 1 s and 2 s is",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3/2)A + (7/3)B",
+          "latex": "$\\frac{3}{2}A + \\frac{7}{3}B$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "A/2 + B/3",
+          "latex": "$\\frac{A}{2} + \\frac{B}{3}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(3/2)A + 4B",
+          "latex": "$\\frac{3}{2}A + 4B$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "3A + 7B",
+          "latex": "$3A + 7B$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-I 2016"
+    },
+    {
+      "id": "q9",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The displacement 'x' (in meter) of a particle of mass 'm' (in kg) moving in one dimension under the action of a force, is related to time t (in sec) by t = sqrt(x) + 3. The displacement of the particle when its velocity is zero, will be",
+      "question_latex": "The displacement 'x' (in meter) of a particle of mass 'm' (in kg) moving in one dimension under the action of a force, is related to time t (in sec) by $t = \\sqrt{x} + 3$. The displacement of the particle when its velocity is zero, will be",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 m",
+          "latex": "4 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "0 m (zero)",
+          "latex": "0 m (zero)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "6 m",
+          "latex": "6 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "2 m",
+          "latex": "2 m",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Karnataka NEET 2013"
+    },
+    {
+      "id": "q10",
+      "type": "diagram_based",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_0_Figure_54.jpeg",
+        "alt_text": "distance-time curve"
+      },
+      "question_text": "A particle shows distance-time curve as given in this figure. The maximum instantaneous velocity of the particle is around the point",
+      "question_latex": "A particle shows distance-time curve as given in this figure. The maximum instantaneous velocity of the particle is around the point",
+      "options": [
+        {
+          "id": "a",
+          "text": "D",
+          "latex": "D",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "A",
+          "latex": "A",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "B",
+          "latex": "B",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "C",
+          "latex": "C",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q11",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The position x of a particle with respect to time t along x-axis is given by x = 9t^2 - t^3 where x is in metres and t in seconds. What will be the position of this particle when it achieves maximum speed along the +x direction?",
+      "question_latex": "The position x of a particle with respect to time t along x-axis is given by $x = 9t^2 - t^3$ where x is in metres and $t$ in seconds. What will be the position of this particle when it achieves maximum speed along the +x direction?",
+      "options": [
+        {
+          "id": "a",
+          "text": "54 m",
+          "latex": "54 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "81 m",
+          "latex": "81 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "24 m",
+          "latex": "24 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "32 m.",
+          "latex": "32 m.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007"
+    },
+    {
+      "id": "q12",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A particle moves along a straight line OX. At a time t (in seconds) the distance x (in metres) of the particle from O is given by x = 40 + 12t - t^3. How long would the particle travel before coming to rest?",
+      "question_latex": "A particle moves along a straight line OX. At a time $t$ (in seconds) the distance $x$ (in metres) of the particle from O is given by $x = 40 + 12t - t^3$. How long would the particle travel before coming to rest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16 m",
+          "latex": "16 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "24 m",
+          "latex": "24 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "40 m",
+          "latex": "40 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "56 m",
+          "latex": "56 m",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2006"
+    },
+    {
+      "id": "q13",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The displacement x of a particle varies with time tas x = ae^(-alpha t) + be^(beta t), where a, b, alpha and beta are positive constants. The velocity of the particle will",
+      "question_latex": "The displacement x of a particle varies with time t as $x = ae^{-\\alpha t} + be^{\\beta t}$, where a, b, $\\alpha$ and $\\beta$ are positive constants. The velocity of the particle will",
+      "options": [
+        {
+          "id": "a",
+          "text": "be independent of beta",
+          "latex": "be independent of $\\beta$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "drop to zero when alpha = beta",
+          "latex": "drop to zero when $\\alpha = \\beta$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "go on decreasing with time",
+          "latex": "go on decreasing with time",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "go on increasing with time.",
+          "latex": "go on increasing with time.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2005"
+    },
+    {
+      "id": "q14",
+      "type": "diagram_based",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_1_Figure_14.jpeg",
+        "alt_text": "displacement-time graph"
+      },
+      "question_text": "The displacement-time graph of a moving particle is shown below. The instantaneous velocity of the particle is negative at the point",
+      "question_latex": "The displacement-time graph of a moving particle is shown below. The instantaneous velocity of the particle is negative at the point",
+      "options": [
+        {
+          "id": "a",
+          "text": "E",
+          "latex": "E",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "B",
+          "latex": "B",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "C",
+          "latex": "C",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "D",
+          "latex": "D",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q15",
+      "type": "diagram_based",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_1_Figure_21.jpeg",
+        "alt_text": "Graph showing different types of motion curves"
+      },
+      "question_text": "Which of the following curve does not represent motion in one dimension?",
+      "question_latex": "Which of the following curve does not represent motion in one dimension?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Curve (a)",
+          "latex": "Curve (a)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Curve (b)",
+          "latex": "Curve (b)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Curve (c)",
+          "latex": "Curve (c)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Curve (d)",
+          "latex": "Curve (d)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q16",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A particle of unit mass undergoes one-dimensional motion such that its velocity varies according to v(x) = β x⁻²ⁿ , where β and n are constants and x is the position of the particle. The acceleration of the particle as a function of x, is given by",
+      "question_latex": "A particle of unit mass undergoes one-dimensional motion such that its velocity varies according to $v(x) = \\beta x^{-2n}$ , where $\\beta$ and n are constants and x is the position of the particle. The acceleration of the particle as a function of x, is given by",
+      "options": [
+        {
+          "id": "a",
+          "text": "-2β² x⁻²ⁿ⁺¹",
+          "latex": "$-2\\beta^2 x^{-2n+1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "-2nβ² e⁻⁴ⁿ⁺¹",
+          "latex": "$-2n\\beta^2 e^{-4n+1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "-2nβ² x⁻²ⁿ⁻¹",
+          "latex": "$-2n\\beta^2 x^{-2n-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "-2nβ² x⁻⁴ⁿ⁻¹",
+          "latex": "$-2n\\beta^2 x^{-4n-1}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015 Cancelled"
+    },
+    {
+      "id": "q17",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The motion of a particle along a straight line is described by equation x = 8 + 12t - t³ where x is in metre and t in second. The retardation of the particle when its velocity becomes zero is",
+      "question_latex": "The motion of a particle along a straight line is described by equation $x = 8 + 12t - t^3$ where x is in metre and $t$ in second. The retardation of the particle when its velocity becomes zero is",
+      "options": [
+        {
+          "id": "a",
+          "text": "24 m s⁻²",
+          "latex": "$24 \\text{ m s}^{-2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "zero",
+          "latex": "zero",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "6 m s⁻²",
+          "latex": "$6 \\text{ m s}^{-2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "12 m s⁻²",
+          "latex": "$12 \\text{ m s}^{-2}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q18",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A particle moves a distance x in time t according to equation x = (t + 5)⁻¹. The acceleration of particle is proportional to",
+      "question_latex": "A particle moves a distance x in time t according to equation $x = (t + 5)^{-1}$. The acceleration of particle is proportional to",
+      "options": [
+        {
+          "id": "a",
+          "text": "(velocity)³/²",
+          "latex": "$(velocity)^{3/2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(distance)²",
+          "latex": "$(distance)^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(distance)⁻²",
+          "latex": "$(distance)^{-2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(velocity)²/³",
+          "latex": "$(velocity)^{2/3}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q19",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A particle moving along x-axis has acceleration f, at time t, given by f = f₀ ( 1 - t/T ) , where f₀ and T are constants. The particle at t = 0 has zero velocity. In the time interval between t = 0 and the instant when f = 0, the particle's velocity (vx) is",
+      "question_latex": "A particle moving along x-axis has acceleration f, at time t, given by $f = f_0 \\left( 1 - \\frac{t}{T} \\right)$ , where $f_0$ and T are constants. The particle at t = 0 has zero velocity. In the time interval between t = 0 and the instant when f = 0, the particle's velocity $(v_x)$ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1/2)f₀T²",
+          "latex": "$\\frac{1}{2}f_0T^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(1/2)f₀T",
+          "latex": "$\\frac{1}{2} f_0 T$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "f₀T",
+          "latex": "$f_0 T$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "None of these",
+          "latex": "None of these",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007"
+    },
+    {
+      "id": "q20",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Motion of a particle is given by equation s = (3t³ + 7t² + 14t + 8) m. The value of acceleration of the particle at t = 1 sec is",
+      "question_latex": "Motion of a particle is given by equation $s = (3t^3 + 7t^2 + 14t + 8)$ m. The value of acceleration of the particle at t = 1 sec is",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 m/s²",
+          "latex": "$10 \\text{ m/s}^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "32 m/s²",
+          "latex": "$32 \\text{ m/s}^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "23 m/s²",
+          "latex": "$23 \\text{ m/s}^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "16 m/s²",
+          "latex": "$16 \\text{ m/s}^2$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2000"
+    },
+    {
+      "id": "q21",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The position x of a particle varies with time, (t) as x = at² - bt³. The acceleration will be zero at time t is equal to",
+      "question_latex": "The position x of a particle varies with time, (t) as $x = at^2 - bt^3$. The acceleration will be zero at time t is equal to",
+      "options": [
+        {
+          "id": "a",
+          "text": "a/3b",
+          "latex": "$\\frac{a}{3b}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "zero",
+          "latex": "zero",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "2a/3b",
+          "latex": "$\\frac{2a}{3b}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "a/b",
+          "latex": "$\\frac{a}{b}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q22",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The acceleration of a particle is increasing linearly with time t as bt. The particle starts from origin with an initial velocity v₀. The distance travelled by the particle in time t will be",
+      "question_latex": "The acceleration of a particle is increasing linearly with time t as bt. The particle starts from origin with an initial velocity $v_0$. The distance travelled by the particle in time $t$ will be",
+      "options": [
+        {
+          "id": "a",
+          "text": "v₀t + (1/3)bt²",
+          "latex": "$v_0 t + \\frac{1}{3}bt^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "v₀t + (1/2)bt²",
+          "latex": "$v_0 t + \\frac{1}{2}bt^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "v₀t + (1/6)bt³",
+          "latex": "$v_0 t + \\frac{1}{6} b t^3$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "v₀t + (1/3)bt³",
+          "latex": "$v_0 t + \\frac{1}{3} b t^3$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q23",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A particle moves along a straight line such that its displacement at any time t is given by s = (t³ - 6t² + 3t + 4) metres. The velocity when the acceleration is zero is",
+      "question_latex": "A particle moves along a straight line such that its displacement at any time t is given by $s = (t^3 - 6t^2 + 3t + 4)$ metres. The velocity when the acceleration is zero is",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 m/s",
+          "latex": "3 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "42 m/s",
+          "latex": "42 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "-9 m/s",
+          "latex": "-9 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "-15 m/s",
+          "latex": "-15 m/s",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q24",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A ball is thrown vertically downward with a velocity of 20 m/s from the top of a tower. It hits the ground after some time with a velocity of 80 m/s. The height of the tower is (g = 10 m/s²)",
+      "question_latex": "A ball is thrown vertically downward with a velocity of 20 m/s from the top of a tower. It hits the ground after some time with a velocity of 80 m/s. The height of the tower is ($g = 10 \\text{ m/s}^2$)",
+      "options": [
+        {
+          "id": "a",
+          "text": "360 m",
+          "latex": "360 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "340 m",
+          "latex": "340 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "320 m",
+          "latex": "320 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "300 m",
+          "latex": "300 m",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2020"
+    },
+    {
+      "id": "q25",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A stone falls freely under gravity. It covers distances h₁ , h₂ and h₃ in the first 5 seconds, the next 5 seconds and the next 5 seconds respectively. The relation between h₁ , h₂ and h₃ is",
+      "question_latex": "A stone falls freely under gravity. It covers distances $h_1$ , $h_2$ and $h_3$ in the first 5 seconds, the next 5 seconds and the next 5 seconds respectively. The relation between $h_1$ , $h_2$ and $h_3$ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "h₂ = 3h₁ and h₃ = 3h₂",
+          "latex": "$h_2 = 3h_1$ and $h_3 = 3h_2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "h₁ = h₂ = h₃",
+          "latex": "$h_1 = h_2 = h_3$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "h₁ = 2h₂ = 3h₃",
+          "latex": "$h_1 = 2h_2 = 3h_3$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "h₁ = h₂/3 = h₃/5",
+          "latex": "$h_1 = \\frac{h_2}{3} = \\frac{h_3}{5}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q26",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A boy standing at the top of a tower of 20 m height drops a stone. Assuming g = 10 m s⁻² , the velocity with which it hits the ground is",
+      "question_latex": "A boy standing at the top of a tower of 20 m height drops a stone. Assuming $g = 10 \\text{ m s}^{-2}$ , the velocity with which it hits the ground is",
+      "options": [
+        {
+          "id": "a",
+          "text": "10.0 m/s",
+          "latex": "10.0 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "20.0 m/s",
+          "latex": "20.0 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "40.0 m/s",
+          "latex": "40.0 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "5.0 m/s",
+          "latex": "5.0 m/s",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2011"
+    },
+    {
+      "id": "q27",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A ball is dropped from a high rise platform at t = 0 starting from rest. After 6 seconds another ball is thrown downwards from the same platform with a speed v. The two balls meet at t = 18 s. What is the value of v ? (Take g = 10 m/s^2 )",
+      "question_latex": "A ball is dropped from a high rise platform at t = 0 starting from rest. After 6 seconds another ball is thrown downwards from the same platform with a speed v. The two balls meet at t = 18 s. What is the value of $\\nu$ ? (Take $g = 10 \\text{ m/s}^2$ )",
+      "options": [
+        {
+          "id": "a",
+          "text": "75 m/s",
+          "latex": "75 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "55 m/s",
+          "latex": "55 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "40 m/s",
+          "latex": "40 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "60 m/s",
+          "latex": "60 m/s",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2010"
+    },
+    {
+      "id": "q28",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A particle starts its motion from rest under the action of a constant force. If the distance covered in first 10 seconds is S1 and that covered in the first 20 seconds is S2, then",
+      "question_latex": "A particle starts its motion from rest under the action of a constant force. If the distance covered in first 10 seconds is $S_1$ and that covered in the first 20 seconds is $S_2$, then",
+      "options": [
+        {
+          "id": "a",
+          "text": "S2 = 3S1",
+          "latex": "$S_2 = 3S_1$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "S2 = 4S1",
+          "latex": "$S_2 = 4S_1$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "S2 = S1",
+          "latex": "$S_2 = S_1$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "S2 = 2S1",
+          "latex": "$S_2 = 2S_1$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q29",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A particle moves in a straight line with a constant acceleration. It changes its velocity from 10 m s-1 to 20 m s-1 while passing through a distance 135 m in tsecond. The value of t is",
+      "question_latex": "A particle moves in a straight line with a constant acceleration. It changes its velocity from 10 m s$^{-1}$ to 20 m s$^{-1}$ while passing through a distance 135 m in tsecond. The value of $\\textit{t}$ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "12",
+          "latex": "12",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "9",
+          "latex": "9",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "10",
+          "latex": "10",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "1.8",
+          "latex": "1.8",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q30",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The distance travelled by a particle starting from rest and moving with an acceleration 4/3 m s-2, in the third second is",
+      "question_latex": "The distance travelled by a particle starting from rest and moving with an acceleration $\\frac{4}{3}$ m s$^{-2}$, in the third second is",
+      "options": [
+        {
+          "id": "a",
+          "text": "10/3 m",
+          "latex": "$\\frac{10}{3}$ m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "19/3 m",
+          "latex": "$\\frac{19}{3}$ m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "6 m",
+          "latex": "6 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "4 m",
+          "latex": "4 m",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q31",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Two bodies A (of mass 1 kg) and B (of mass 3 kg) are dropped from heights of 16 m and 25 m, respectively. The ratio of the time taken by them to reach the ground is",
+      "question_latex": "Two bodies A (of mass 1 kg) and B (of mass 3 kg) are dropped from heights of 16 m and 25 m, respectively. The ratio of the time taken by them to reach the ground is",
+      "options": [
+        {
+          "id": "a",
+          "text": "4/5",
+          "latex": "4/5",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "5/4",
+          "latex": "5/4",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "12/5",
+          "latex": "12/5",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "5/12",
+          "latex": "5/12",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2006"
+    },
+    {
+      "id": "q32",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A ball is thrown vertically upward. It has a speed of 10 m/sec when it has reached one half of its maximum height. How high does the ball rise? (Take g = 10 m/s^2 )",
+      "question_latex": "A ball is thrown vertically upward. It has a speed of 10 m/sec when it has reached one half of its maximum height. How high does the ball rise? (Take $g = 10 \\text{ m/s}^2$ )",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 m",
+          "latex": "10 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "5 m",
+          "latex": "5 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "15 m",
+          "latex": "15 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "20 m",
+          "latex": "20 m",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2005"
+    },
+    {
+      "id": "q33",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A man throws balls with the same speed vertically upwards one after the other at an interval of 2 seconds. What should be the speed of the throw so that more than two balls are in the sky at any time? (Given g = 9.8 m/s^2 )",
+      "question_latex": "A man throws balls with the same speed vertically upwards one after the other at an interval of 2 seconds. What should be the speed of the throw so that more than two balls are in the sky at any time? (Given $g = 9.8 \\text{ m/s}^2$ )",
+      "options": [
+        {
+          "id": "a",
+          "text": "more than 19.6 m/s",
+          "latex": "more than 19.6 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "at least 9.8 m/s",
+          "latex": "at least 9.8 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "any speed less than 19.6 m/s",
+          "latex": "any speed less than 19.6 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "only with speed 19.6 m/s",
+          "latex": "only with speed 19.6 m/s",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q34",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "If a ball is thrown vertically upwards with speed u, the distance covered during the last t seconds of its ascent is",
+      "question_latex": "If a ball is thrown vertically upwards with speed u, the distance covered during the last t seconds of its ascent is",
+      "options": [
+        {
+          "id": "a",
+          "text": "ut",
+          "latex": "ut",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "1/2gt^2",
+          "latex": "$\\frac{1}{2}gt^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "ut 1/2gt^2",
+          "latex": "$ut \\frac{1}{2}gt^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(u + gt)t",
+          "latex": "(u + gt)t",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q35",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A particle is thrown vertically upward. Its velocity at half of the height is 10 m/s, then the maximum height attained by it (g = 10 m/s^2)",
+      "question_latex": "A particle is thrown vertically upward. Its velocity at half of the height is 10 m/s, then the maximum height attained by it $(g = 10 \\text{ m/s}^2)$",
+      "options": [
+        {
+          "id": "a",
+          "text": "8 m",
+          "latex": "8 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "20 m",
+          "latex": "20 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "10 m",
+          "latex": "10 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "16 m.",
+          "latex": "16 m.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2001"
+    },
+    {
+      "id": "q36",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A car moving with a speed of 40 km/h can be stopped by applying brakes after atleast 2 m. If the same car is moving with a speed of 80 km/h, what is the minimum stopping distance?",
+      "question_latex": "A car moving with a speed of 40 km/h can be stopped by applying brakes after atleast 2 m. If the same car is moving with a speed of 80 km/h, what is the minimum stopping distance?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 m",
+          "latex": "4 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "6 m",
+          "latex": "6 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "8 m",
+          "latex": "8 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "2 m",
+          "latex": "2 m",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    },
+    {
+      "id": "q37",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "If a car at rest accelerates uniformly to a speed of 144 km/h in 20 s, it covers a distance of",
+      "question_latex": "If a car at rest accelerates uniformly to a speed of 144 km/h in 20 s, it covers a distance of",
+      "options": [
+        {
+          "id": "a",
+          "text": "1440 cm",
+          "latex": "1440 cm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "2980 cm",
+          "latex": "2980 cm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "20 m",
+          "latex": "20 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "400 m",
+          "latex": "400 m",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1997"
+    },
+    {
+      "id": "q38",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A body dropped from a height h with initial velocity zero, strikes the ground with a velocity 3 m/s. Another body of same mass dropped from the same height h with an initial velocity of 4 m/s. The final velocity of second mass, with which it strikes the ground is",
+      "question_latex": "A body dropped from a height $\\textit{h}$ with initial velocity zero, strikes the ground with a velocity 3 m/s. Another body of same mass dropped from the same height h with an initial velocity of 4 m/s. The final velocity of second mass, with which it strikes the ground is",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 m/s",
+          "latex": "5 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "12 m/s",
+          "latex": "12 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "3 m/s",
+          "latex": "3 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "4 m/s.",
+          "latex": "4 m/s.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1996"
+    },
+    {
+      "id": "q39",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The water drop falls at regular intervals from a tap 5 m above the ground. The third drop is leaving the tap at instant the first drop touches the ground. How far above the ground is the second drop at that instant?",
+      "question_latex": "The water drop falls at regular intervals from a tap 5 m above the ground. The third drop is leaving the tap at instant the first drop touches the ground. How far above the ground is the second drop at that instant?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3.75 m",
+          "latex": "3.75 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "4.00 m",
+          "latex": "4.00 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "1.25 m",
+          "latex": "1.25 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "2.50 m.",
+          "latex": "2.50 m.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q40",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A car accelerates from rest at a constant rate α for some time after which it decelerates at a constant rate β and comes to rest. If total time elapsed is t, then maximum velocity acquired by car will be",
+      "question_latex": "A car accelerates from rest at a constant rate $\\alpha$ for some time after which it decelerates at a constant rate $\\beta$ and comes to rest. If total time elapsed is t, then maximum velocity acquired by car will be",
+      "options": [
+        {
+          "id": "a",
+          "text": "(α^2 β^2)t / αβ",
+          "latex": "$\\frac{(\\alpha^2 \\beta^2)t}{\\alpha\\beta}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(α^2 + β^2)t / αβ",
+          "latex": "$\\frac{(\\alpha^2 + \\beta^2)t}{\\alpha\\beta}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(α+β)t / αβ",
+          "latex": "$\\frac{(\\alpha+\\beta)t}{\\alpha\\beta}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "αβt / (α+β)",
+          "latex": "$\\frac{\\alpha\\beta t}{\\alpha+\\beta}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q41",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The velocity of train increases uniformly from 20 km/h to 60 km/h in 4 hours. The distance travelled by the train during this period is",
+      "question_latex": "The velocity of train increases uniformly from 20 km/h to 60 km/h in 4 hours. The distance travelled by the train during this period is",
+      "options": [
+        {
+          "id": "a",
+          "text": "160 km",
+          "latex": "160 km",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "180 km",
+          "latex": "180 km",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "100 km",
+          "latex": "100 km",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "120 km",
+          "latex": "120 km",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q42",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A body starts from rest, what is the ratio of the distance travelled by the body during the 4th and 3rd second?",
+      "question_latex": "A body starts from rest, what is the ratio of the distance travelled by the body during the 4th and 3rd second?",
+      "options": [
+        {
+          "id": "a",
+          "text": "",
+          "latex": "",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "",
+          "latex": "",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "",
+          "latex": "",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "",
+          "latex": "",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1993"
+    },
+    {
+      "id": "q43",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A body dropped from top of a tower fall through 40 m during the last two seconds of its fall. The height of tower is (g = 10 m/s^2)",
+      "question_latex": "A body dropped from top of a tower fall through 40 m during the last two seconds of its fall. The height of tower is $(g = 10 \\text{ m/s}^2)$",
+      "options": [
+        {
+          "id": "a",
+          "text": "60 m",
+          "latex": "60 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "45 m",
+          "latex": "45 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "80 m",
+          "latex": "80 m",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "50 m",
+          "latex": "50 m",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q44",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "What will be the ratio of the distance moved by a freely falling body from rest in 4th and 5th seconds of journey?",
+      "question_latex": "What will be the ratio of the distance moved by a freely falling body from rest in 4th and 5th seconds of journey?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4:5",
+          "latex": "4:5",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "7:9",
+          "latex": "7:9",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "16:25",
+          "latex": "16:25",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "1:1.",
+          "latex": "1:1.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1989"
+    },
+    {
+      "id": "q45",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A car is moving along a straight road with a uniform acceleration. It passes through two points P and Q separated by a distance with velocity 30 km/h and 40 km/h respectively. The velocity of the car midway between P and O is",
+      "question_latex": "A car is moving along a straight road with a uniform acceleration. It passes through two points P and Q separated by a distance with velocity 30 km/h and 40 km/h respectively. The velocity of the car midway between P and O is",
+      "options": [
+        {
+          "id": "a",
+          "text": "33.3 km/h",
+          "latex": "33.3 km/h",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "20√2 km/h",
+          "latex": "$20\\sqrt{2} \\text{ km/h}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "25√2 km/h",
+          "latex": "$25\\sqrt{2} \\text{ km/h}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "35 km/h.",
+          "latex": "35 km/h.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1988"
+    },
+    {
+      "id": "q46",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Preeti reached the metro station and found that the escalator was not working. She walked up the stationary escalator in time t1. On other days, if she remains stationary on the moving escalator, then the escalator takes her up in time t2. The time taken by her to walk up on the moving escalator will be",
+      "question_latex": "Preeti reached the metro station and found that the escalator was not working. She walked up the stationary escalator in time $t_1$. On other days, if she remains stationary on the moving escalator, then the escalator takes her up in time $t_2$. The time taken by her to walk up on the moving escalator will be",
+      "options": [
+        {
+          "id": "a",
+          "text": "t1 t2 / (t2 t1)",
+          "latex": "$\\frac{t_1 t_2}{t_2 t_1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "t1 t2 / (t2 + t1)",
+          "latex": "$\\frac{t_1 t_2}{t_2 + t_1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "t1 t2",
+          "latex": "$t_1 t_2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(t1 + t2) / 2",
+          "latex": "$\\frac{t_1 + t_2}{2}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q47",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A bus is moving with a speed of 10 m s^-1 on a straight road. A scooterist wishes to overtake the bus in 100 s. If the bus is at a distance of 1 km from the scooterist, with what speed should the scooterist chase the bus?",
+      "question_latex": "A bus is moving with a speed of $10 \\text{ m s}^{-1}$ on a straight road. A scooterist wishes to overtake the bus in 100 s. If the bus is at a distance of 1 km from the scooterist, with what speed should the scooterist chase the bus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "40 m s^-1",
+          "latex": "$40 \\text{ m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "25 m s^-1",
+          "latex": "$25 \\text{ m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "10 m s^-1",
+          "latex": "$10 \\text{ m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "20 m s^-1",
+          "latex": "$20 \\text{ m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q48",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A train of 150 metre length is going towards north direction at a speed of 10 m/s. A parrot flies at the speed of 5 m/s towards south direction parallel to the railways track. The time taken by the parrot to cross the train is",
+      "question_latex": "A train of 150 metre length is going towards north direction at a speed of 10 m/s. A parrot flies at the speed of 5 m/s towards south direction parallel to the railways track. The time taken by the parrot to cross the train is",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 s",
+          "latex": "12 s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "8 s",
+          "latex": "8 s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "15 s",
+          "latex": "15 s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "10 s",
+          "latex": "10 s",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    }
+  ]
+}

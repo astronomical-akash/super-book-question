@@ -1,0 +1,1876 @@
+{
+  "metadata": {
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "chapter_number": "28",
+    "source_book": "MTG NEET Chemistry",
+    "section": "14.6 Hormones",
+    "total_questions": 38,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T09:54:37.344595"
+  },
+  "questions": [
+    {
+      "id": "q14",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The helical structure of protein is stabilised by",
+      "question_latex": "The helical structure of protein is stabilised by",
+      "options": [
+        {
+          "id": "a",
+          "text": "dipeptide bonds",
+          "latex": "dipeptide bonds",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "hydrogen bonds",
+          "latex": "hydrogen bonds",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "ether bonds",
+          "latex": "ether bonds",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "peptide bonds.",
+          "latex": "peptide bonds.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2004"
+    },
+    {
+      "id": "q15",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which is not true statement?",
+      "question_latex": "Which is not true statement?",
+      "options": [
+        {
+          "id": "a",
+          "text": "α-Carbon of α-amino acid is asymmetric.",
+          "latex": "$\\alpha$-Carbon of $\\alpha$-amino acid is asymmetric.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "All proteins are found in L-form.",
+          "latex": "All proteins are found in $\\textit{L}$-form.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Human body can synthesise all proteins they need.",
+          "latex": "Human body can synthesise all proteins they need.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "At pH = 7 both amino and carboxylic groups exist in ionised form.",
+          "latex": "At pH = 7 both amino and carboxylic groups exist in ionised form.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2002"
+    },
+    {
+      "id": "q16",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "-C -NH - (peptide bond). Which statement is incorrect about peptide bond?",
+      "question_latex": "$-\\ddot{C} - \\ddot{N}H - (peptide bond).$ Which statement is incorrect about peptide bond?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C N bond length in proteins is longer than usual bond length of N - C bond.",
+          "latex": "C N bond length in proteins is longer than usual bond length of N - C bond.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Spectroscopic analysis shows planar structure of - C - NH - group.",
+          "latex": "Spectroscopic analysis shows planar structure of - C - NH - group.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "C N bond length in proteins is smaller than usual bond length of C – N bond.",
+          "latex": "C N bond length in proteins is smaller than usual bond length of C – N bond.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "None of the above.",
+          "latex": "None of the above.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2001"
+    },
+    {
+      "id": "q17",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which is the correct statement?",
+      "question_latex": "Which is the correct statement?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Starch is a polymer of α-glucose.",
+          "latex": "Starch is a polymer of $\\alpha$-glucose.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Amylose is a component of cellulose.",
+          "latex": "Amylose is a component of cellulose.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Proteins are composed of only one type of amino acid.",
+          "latex": "Proteins are composed of only one type of amino acid.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "In cyclic structure of fructose, there are four carbons and one oxygen atom.",
+          "latex": "In cyclic structure of fructose, there are four carbons and one oxygen atom.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2001"
+    },
+    {
+      "id": "q18",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Haemoglobin is",
+      "question_latex": "Haemoglobin is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a vitamin",
+          "latex": "a vitamin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "a carbohydrate",
+          "latex": "a carbohydrate",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "an enzyme",
+          "latex": "an enzyme",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "a globular protein.",
+          "latex": "a globular protein.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q19",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The secondary structure of a protein refers to",
+      "question_latex": "The secondary structure of a protein refers to",
+      "options": [
+        {
+          "id": "a",
+          "text": "regular folding patterns of continuous portions of the polypeptide chain",
+          "latex": "regular folding patterns of continuous portions of the polypeptide chain",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "three-dimensional structure, specially the bond between amino acid residues that are distant from each other in the polypeptide chain",
+          "latex": "three-dimensional structure, specially the bond between amino acid residues that are distant from each other in the polypeptide chain",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "mainly denatured proteins and structures of prosthetic groups",
+          "latex": "mainly denatured proteins and structures of prosthetic groups",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "linear sequence of amino acid residues in the polypeptide chain.",
+          "latex": "linear sequence of amino acid residues in the polypeptide chain.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q20",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "During the process of digestion, the proteins present in food materials are hydrolysed to amino acids. The two enzymes involved in the process are respectively",
+      "question_latex": "During the process of digestion, the proteins present in food materials are hydrolysed to amino acids. The two enzymes involved in the process are respectively",
+      "options": [
+        {
+          "id": "a",
+          "text": "invertase and zymase",
+          "latex": "invertase and zymase",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "amylase and maltase",
+          "latex": "amylase and maltase",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "diastase and lipase",
+          "latex": "diastase and lipase",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "pepsin and trypsin.",
+          "latex": "pepsin and trypsin.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2006"
+    },
+    {
+      "id": "q21",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Enzymes are made up of",
+      "question_latex": "Enzymes are made up of",
+      "options": [
+        {
+          "id": "a",
+          "text": "edible proteins",
+          "latex": "edible proteins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "proteins with specific structure",
+          "latex": "proteins with specific structure",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "nitrogen containing carbohydrates",
+          "latex": "nitrogen containing carbohydrates",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "carbohydrates.",
+          "latex": "carbohydrates.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2002"
+    },
+    {
+      "id": "q22",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following is correct?",
+      "question_latex": "Which of the following is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cycloheptane is an aromatic compound.",
+          "latex": "Cycloheptane is an aromatic compound.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Diastase is an enzyme.",
+          "latex": "Diastase is an enzyme.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Acetophenone is an ether.",
+          "latex": "Acetophenone is an ether.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "All of these.",
+          "latex": "All of these.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2001"
+    },
+    {
+      "id": "q23",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The function of enzymes in the living system is to",
+      "question_latex": "The function of enzymes in the living system is to",
+      "options": [
+        {
+          "id": "a",
+          "text": "catalyse biochemical reactions",
+          "latex": "catalyse biochemical reactions",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "provide energy",
+          "latex": "provide energy",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "transport oxygen",
+          "latex": "transport oxygen",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "provide immunity.",
+          "latex": "provide immunity.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1997"
+    },
+    {
+      "id": "q24",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following statements about enzymes is true?",
+      "question_latex": "Which of the following statements about enzymes is true?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Enzymes catalyse chemical reactions by increasing the activation energy.",
+          "latex": "Enzymes catalyse chemical reactions by increasing the activation energy.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Enzymes are highly specific both in binding chiral substrates and in catalysing their reactions.",
+          "latex": "Enzymes are highly specific both in binding chiral substrates and in catalysing their reactions.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Enzymes lack in nucleophilic groups.",
+          "latex": "Enzymes lack in nucleophilic groups.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Pepsin is proteolytic enzyme.",
+          "latex": "Pepsin is proteolytic enzyme.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q25",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Enzymes generally",
+      "question_latex": "Enzymes generally",
+      "options": [
+        {
+          "id": "a",
+          "text": "decrease the rate of a chemical reaction",
+          "latex": "decrease the rate of a chemical reaction",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "increase the rate of a chemical reaction",
+          "latex": "increase the rate of a chemical reaction",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "both (a) and (b)",
+          "latex": "both (a) and (b)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "none of these.",
+          "latex": "none of these.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1993"
+    },
+    {
+      "id": "q26",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Deficiency of vitamin B1 causes the disease",
+      "question_latex": "Deficiency of vitamin B1 causes the disease",
+      "options": [
+        {
+          "id": "a",
+          "text": "convulsions",
+          "latex": "convulsions",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "beri-beri",
+          "latex": "beri-beri",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "cheilosis",
+          "latex": "cheilosis",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "sterility.",
+          "latex": "sterility.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2012"
+    },
+    {
+      "id": "q27",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following is not a fat soluble vitamin?",
+      "question_latex": "Which of the following is not a fat soluble vitamin?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vitamin B complex",
+          "latex": "Vitamin B complex",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Vitamin D",
+          "latex": "Vitamin D",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Vitamin E",
+          "latex": "Vitamin E",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Vitamin A",
+          "latex": "Vitamin A",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2011"
+    },
+    {
+      "id": "q28",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following vitamins is water soluble?",
+      "question_latex": "Which of the following vitamins is water soluble?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vitamin E",
+          "latex": "Vitamin E",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Vitamin K",
+          "latex": "Vitamin K",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Vitamin A",
+          "latex": "Vitamin A",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Vitamin B",
+          "latex": "Vitamin B",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007"
+    },
+    {
+      "id": "q29",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The human body does not produce",
+      "question_latex": "The human body does not produce",
+      "options": [
+        {
+          "id": "a",
+          "text": "enzymes",
+          "latex": "enzymes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "DNA",
+          "latex": "DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "vitamins",
+          "latex": "vitamins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "hormones.",
+          "latex": "hormones.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2006"
+    },
+    {
+      "id": "q30",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Vitamin B12 contains",
+      "question_latex": "Vitamin B12 contains",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fe (II)",
+          "latex": "$Fe(II)$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Co (III)",
+          "latex": "$Co(III)$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Zn (II)",
+          "latex": "$Zn(II)$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Ca (II)",
+          "latex": "$Ca(II)$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q31",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The central dogma of molecular genetics states that the genetic information flows from",
+      "question_latex": "The central dogma of molecular genetics states that the genetic information flows from",
+      "options": [
+        {
+          "id": "a",
+          "text": "Amino acids → Proteins → DNA",
+          "latex": "Amino acids $\\rightarrow$ Proteins $\\rightarrow$ DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "DNA → Carbohydrates → Proteins",
+          "latex": "DNA $\\rightarrow$ Carbohydrates $\\rightarrow$ Proteins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "DNA → RNA → Proteins",
+          "latex": "DNA $\\rightarrow$ RNA $\\rightarrow$ Proteins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "DNA → RNA → Carbohydrates",
+          "latex": "DNA $\\rightarrow$ RNA $\\rightarrow$ Carbohydrates",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-II 2016"
+    },
+    {
+      "id": "q32",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The correct statement regarding RNA and DNA, respectively is",
+      "question_latex": "The correct statement regarding RNA and DNA, respectively is",
+      "options": [
+        {
+          "id": "a",
+          "text": "the sugar component in RNA is a arabinose and the sugar component in DNA is ribose",
+          "latex": "the sugar component in RNA is a arabinose and the sugar component in DNA is ribose",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "the sugar component in RNA is 2′-deoxyribose and the sugar component in DNA is arabinose",
+          "latex": "the sugar component in RNA is 2'-deoxyribose and the sugar component in DNA is arabinose",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "the sugar component in RNA is arabinose and the sugar component in DNA is 2′-deoxyribose",
+          "latex": "the sugar component in RNA is arabinose and the sugar component in DNA is 2'-deoxyribose",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "the sugar component in RNA is ribose and the sugar component in DNA is 2′-deoxyribose.",
+          "latex": "the sugar component in RNA is ribose and the sugar component in DNA is 2'-deoxyribose.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-I 2016"
+    },
+    {
+      "id": "q33",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In DNA, the linkages between different nitrogenous bases are",
+      "question_latex": "In DNA, the linkages between different nitrogenous bases are",
+      "options": [
+        {
+          "id": "a",
+          "text": "phosphate linkage",
+          "latex": "phosphate linkage",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "H-bonding",
+          "latex": "H-bonding",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "glycosidic linkage",
+          "latex": "glycosidic linkage",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "peptide linkage.",
+          "latex": "peptide linkage.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Karnataka NEET 2013"
+    },
+    {
+      "id": "q34",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The segment of DNA which acts as the instrumental manual for the synthesis of the protein is",
+      "question_latex": "The segment of DNA which acts as the instrumental manual for the synthesis of the protein is",
+      "options": [
+        {
+          "id": "a",
+          "text": "ribose",
+          "latex": "ribose",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "gene",
+          "latex": "gene",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "nucleoside",
+          "latex": "nucleoside",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "nucleotide.",
+          "latex": "nucleotide.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q35",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In DNA, the complimentary bases are",
+      "question_latex": "In DNA, the complimentary bases are",
+      "options": [
+        {
+          "id": "a",
+          "text": "adenine and guanine; thymine and cytosine",
+          "latex": "adenine and guanine; thymine and cytosine",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "uracil and adenine; cytosine and guanine",
+          "latex": "uracil and adenine; cytosine and guanine",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "adenine and thymine; guanine and cytosine",
+          "latex": "adenine and thymine; guanine and cytosine",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "adenine and thymine; guanine and uracil.",
+          "latex": "adenine and thymine; guanine and uracil.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008, 1998"
+    },
+    {
+      "id": "q36",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "RNA and DNA are chiral molecules, their chirality is due to",
+      "question_latex": "RNA and DNA are chiral molecules, their chirality is due to",
+      "options": [
+        {
+          "id": "a",
+          "text": "chiral bases",
+          "latex": "chiral bases",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "chiral phosphate ester units",
+          "latex": "chiral phosphate ester units",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "*D*-sugar component",
+          "latex": "$\\textit{D}$-sugar component",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "*L*-sugar component.",
+          "latex": "$\\textit{L}$-sugar component.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007"
+    },
+    {
+      "id": "q37",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A sequence of how many nucleotides in messenger RNA makes a codon for an amino acid?",
+      "question_latex": "A sequence of how many nucleotides in messenger RNA makes a codon for an amino acid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Three",
+          "latex": "Three",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Four",
+          "latex": "Four",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "One",
+          "latex": "One",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Two",
+          "latex": "Two",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2004"
+    },
+    {
+      "id": "q38",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Chargaff 's rule states that in an organism",
+      "question_latex": "Chargaff 's rule states that in an organism",
+      "options": [
+        {
+          "id": "a",
+          "text": "amount of adenine (A) is equal to that of thymine (T) and the amount of guanine (G) is equal to that of cytosine (C)",
+          "latex": "amount of adenine (A) is equal to that of thymine (T) and the amount of guanine (G) is equal to that of cytosine (C)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "amount of adenine (A) is equal to that of guanine (G) and the amount of thymine (T) is equal to that of cytosine (C)",
+          "latex": "amount of adenine (A) is equal to that of guanine (G) and the amount of thymine (T) is equal to that of cytosine (C)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "amount of adenine (A) is equal to that of cytosine (C) and the amount of thymine (T) is equal to that of guanine (G)",
+          "latex": "amount of adenine (A) is equal to that of cytosine (C) and the amount of thymine (T) is equal to that of guanine (G)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "amounts of all bases are equal.",
+          "latex": "amounts of all bases are equal.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q39",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following is correct about H-bonding in nucleotide?",
+      "question_latex": "Which of the following is correct about H-bonding in nucleotide?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A T, G C",
+          "latex": "A T, G C",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "A G , T C",
+          "latex": "A G , T C",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "G T, A C",
+          "latex": "G T, A C",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A A, T T",
+          "latex": "A A, T T",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2001"
+    },
+    {
+      "id": "q40",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "An example of biopolymer is",
+      "question_latex": "An example of biopolymer is",
+      "options": [
+        {
+          "id": "a",
+          "text": "teflon",
+          "latex": "teflon",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "neoprene",
+          "latex": "neoprene",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "nylon-6, 6",
+          "latex": "nylon-6, 6",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "DNA.",
+          "latex": "DNA.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q41",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The couplings between base units of DNA is through",
+      "question_latex": "The couplings between base units of DNA is through",
+      "options": [
+        {
+          "id": "a",
+          "text": "hydrogen bonding",
+          "latex": "hydrogen bonding",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "electrostatic bonding",
+          "latex": "electrostatic bonding",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "covalent bonding",
+          "latex": "covalent bonding",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "van der Waals' forces.",
+          "latex": "van der Waals' forces.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1992"
+    },
+    {
+      "id": "q42",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following statements is not correct?",
+      "question_latex": "Which of the following statements is not correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ovalbumin is a simple food reserve in eggwhite.",
+          "latex": "Ovalbumin is a simple food reserve in eggwhite.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Blood proteins thrombin and fibrinogen are involved in blood clotting.",
+          "latex": "Blood proteins thrombin and fibrinogen are involved in blood clotting.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Denaturation makes the proteins more active.",
+          "latex": "Denaturation makes the proteins more active.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Insulin maintains sugar level in the blood of a human body.",
+          "latex": "Insulin maintains sugar level in the blood of a human body.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q43",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following hormones is produced under the conditions of stress which stimulate glycogenolysis in the liver of human beings?",
+      "question_latex": "Which of the following hormones is produced under the conditions of stress which stimulate glycogenolysis in the liver of human beings?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thyroxin",
+          "latex": "Thyroxin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Insulin",
+          "latex": "Insulin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Adrenaline",
+          "latex": "Adrenaline",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Estradiol",
+          "latex": "Estradiol",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    },
+    {
+      "id": "q44",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following hormones contains iodine?",
+      "question_latex": "Which of the following hormones contains iodine?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testosterone",
+          "latex": "Testosterone",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Adrenaline",
+          "latex": "Adrenaline",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Thyroxine",
+          "latex": "Thyroxine",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Insulin",
+          "latex": "Insulin",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q45",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following is an amine hormone?",
+      "question_latex": "Which of the following is an amine hormone?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Insulin",
+          "latex": "Insulin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Progesterone",
+          "latex": "Progesterone",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Thyroxine",
+          "latex": "Thyroxine",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Oxypurin",
+          "latex": "Oxypurin",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q46",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following is a peptide hormone?",
+      "question_latex": "Which one of the following is a peptide hormone?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adrenaline",
+          "latex": "Adrenaline",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Glucagon",
+          "latex": "Glucagon",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Testosterone",
+          "latex": "Testosterone",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Thyroxine",
+          "latex": "Thyroxine",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2006"
+    },
+    {
+      "id": "q47",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The hormone that helps in the conversion of glucose to glycogen is",
+      "question_latex": "The hormone that helps in the conversion of glucose to glycogen is",
+      "options": [
+        {
+          "id": "a",
+          "text": "cortisone",
+          "latex": "cortisone",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "bile acids",
+          "latex": "bile acids",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "adrenaline",
+          "latex": "adrenaline",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "insulin.",
+          "latex": "insulin.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2004"
+    },
+    {
+      "id": "q48",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one is responsible for production of energy in biochemical reaction?",
+      "question_latex": "Which one is responsible for production of energy in biochemical reaction?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thyroxine",
+          "latex": "Thyroxine",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Adrenaline",
+          "latex": "Adrenaline",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Oestrogen",
+          "latex": "Oestrogen",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Progesterone",
+          "latex": "Progesterone",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2000"
+    },
+    {
+      "id": "q49",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The cell membranes are mainly composed of",
+      "question_latex": "The cell membranes are mainly composed of",
+      "options": [
+        {
+          "id": "a",
+          "text": "fats",
+          "latex": "fats",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "proteins",
+          "latex": "proteins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "phospholipids",
+          "latex": "phospholipids",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "carbohydrates.",
+          "latex": "carbohydrates.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2005"
+    },
+    {
+      "id": "q50",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Phospholipids are esters of glycerol with",
+      "question_latex": "Phospholipids are esters of glycerol with",
+      "options": [
+        {
+          "id": "a",
+          "text": "three carboxylic acid residues",
+          "latex": "three carboxylic acid residues",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "two carboxylic acid residues and one phosphate group",
+          "latex": "two carboxylic acid residues and one phosphate group",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "one carboxylic acid residue and two phosphate groups",
+          "latex": "one carboxylic acid residue and two phosphate groups",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "three phosphate groups.",
+          "latex": "three phosphate groups.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q51",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The number of molecules of ATP produced in the lipid metabolism of a molecule of palmitic acid is",
+      "question_latex": "The number of molecules of ATP produced in the lipid metabolism of a molecule of palmitic acid is",
+      "options": [
+        {
+          "id": "a",
+          "text": "56",
+          "latex": "56",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "36",
+          "latex": "36",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "130",
+          "latex": "130",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "86",
+          "latex": "86",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    }
+  ]
+}

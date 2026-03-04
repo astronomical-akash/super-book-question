@@ -1,0 +1,704 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Solutions 2",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          90.05700492858887,
+          94.0473575592041
+        ],
+        [
+          429.55682945251465,
+          94.0473575592041
+        ],
+        [
+          429.55682945251465,
+          150.04949378967285
+        ],
+        [
+          90.05700492858887,
+          150.04949378967285
+        ]
+      ]
+    },
+    {
+      "title": "2.2 Expressing Concentration of Solutions",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          45.087890625,
+          225.91552734375
+        ],
+        [
+          269.5943355560303,
+          225.91552734375
+        ],
+        [
+          269.5943355560303,
+          241.36101722717285
+        ],
+        [
+          45.087890625,
+          241.36101722717285
+        ]
+      ]
+    },
+    {
+      "title": "2.4 Vapour Pressure of Liquid Solutions",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          296.1328125,
+          470.751953125
+        ],
+        [
+          506.01178550720215,
+          470.751953125
+        ],
+        [
+          506.01178550720215,
+          486.2539920806885
+        ],
+        [
+          296.1328125,
+          486.2539920806885
+        ]
+      ]
+    },
+    {
+      "title": "2.5 Ideal and Non-Ideal Solutions",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          43.41796875,
+          311.81640625
+        ],
+        [
+          226.27431297302246,
+          311.81640625
+        ],
+        [
+          226.27431297302246,
+          325.3959903717041
+        ],
+        [
+          43.41796875,
+          325.3959903717041
+        ]
+      ]
+    },
+    {
+      "title": "2.6 Colligative Properties and \nDetermination of Molar Mass",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          295.01953125,
+          610.7666015625
+        ],
+        [
+          476.1209774017334,
+          610.7666015625
+        ],
+        [
+          476.1209774017334,
+          639.3980197906494
+        ],
+        [
+          295.01953125,
+          639.3980197906494
+        ]
+      ]
+    },
+    {
+      "title": "2.7 Abnormal Molar Masses",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          42.3046875,
+          661.474609375
+        ],
+        [
+          199.11830711364746,
+          661.474609375
+        ],
+        [
+          199.11830711364746,
+          676.8000049591064
+        ],
+        [
+          42.3046875,
+          676.8000049591064
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          255.2197265625,
+          199.8046875
+        ],
+        [
+          313.1620553359684,
+          199.8046875
+        ],
+        [
+          313.1620553359684,
+          210.06776379477253
+        ],
+        [
+          255.2197265625,
+          210.06776379477253
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          194.82421875,
+          333.7646484375
+        ],
+        [
+          373.99209486166006,
+          333.7646484375
+        ],
+        [
+          373.99209486166006,
+          353.4423828125
+        ],
+        [
+          194.82421875,
+          353.4423828125
+        ]
+      ]
+    },
+    {
+      "title": "14. (None):",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          39.521484375,
+          580.6873184898354
+        ],
+        [
+          97.62845849802372,
+          580.6873184898354
+        ],
+        [
+          97.62845849802372,
+          591.46728515625
+        ],
+        [
+          39.521484375,
+          591.46728515625
+        ]
+      ]
+    },
+    {
+      "title": "42. (a) : Cane Sugar",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          38.96484375,
+          384.85107421875
+        ],
+        [
+          135.8203125,
+          384.85107421875
+        ],
+        [
+          135.8203125,
+          398.37850919651504
+        ],
+        [
+          38.96484375,
+          398.37850919651504
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          388
+        ],
+        [
+          "Line",
+          78
+        ],
+        [
+          "ListItem",
+          65
+        ],
+        [
+          "Text",
+          15
+        ],
+        [
+          "ListGroup",
+          10
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          514
+        ],
+        [
+          "Line",
+          102
+        ],
+        [
+          "ListItem",
+          75
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          185
+        ],
+        [
+          "Line",
+          133
+        ],
+        [
+          "ListItem",
+          77
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          491
+        ],
+        [
+          "Line",
+          104
+        ],
+        [
+          "ListItem",
+          79
+        ],
+        [
+          "TableCell",
+          8
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Form",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          238
+        ],
+        [
+          "Span",
+          222
+        ],
+        [
+          "ListItem",
+          39
+        ],
+        [
+          "Text",
+          13
+        ],
+        [
+          "Equation",
+          9
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          107
+        ],
+        [
+          "Span",
+          81
+        ],
+        [
+          "Equation",
+          29
+        ],
+        [
+          "Text",
+          15
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          86
+        ],
+        [
+          "Line",
+          78
+        ],
+        [
+          "Equation",
+          33
+        ],
+        [
+          "Text",
+          15
+        ],
+        [
+          "ListItem",
+          11
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          108
+        ],
+        [
+          "Span",
+          106
+        ],
+        [
+          "Text",
+          28
+        ],
+        [
+          "Equation",
+          25
+        ],
+        [
+          "TableCell",
+          12
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          64
+        ],
+        [
+          "Span",
+          62
+        ],
+        [
+          "Equation",
+          10
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\16_Solutions"
+}

@@ -1,0 +1,600 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Respiration in\nPlants",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          239.35546875,
+          84.765625
+        ],
+        [
+          465.05194664001465,
+          84.765625
+        ],
+        [
+          465.05194664001465,
+          174.9865665435791
+        ],
+        [
+          239.35546875,
+          174.9865665435791
+        ]
+      ]
+    },
+    {
+      "title": "14.2 Glycolysis",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.974609375,
+          227.8076171875
+        ],
+        [
+          125.63962364196777,
+          227.8076171875
+        ],
+        [
+          125.63962364196777,
+          241.4306640625
+        ],
+        [
+          43.974609375,
+          241.4306640625
+        ]
+      ]
+    },
+    {
+      "title": "14.3 Fermentation",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          42.0263671875,
+          667.529296875
+        ],
+        [
+          143.43561363220215,
+          667.529296875
+        ],
+        [
+          143.43561363220215,
+          683.9920063018799
+        ],
+        [
+          42.0263671875,
+          683.9920063018799
+        ]
+      ]
+    },
+    {
+      "title": "14.4 Aerobic Respiration",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          293.90625,
+          661.85302734375
+        ],
+        [
+          425.19000816345215,
+          661.85302734375
+        ],
+        [
+          425.19000816345215,
+          676.23291015625
+        ],
+        [
+          293.90625,
+          676.23291015625
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          170.888671875,
+          228.18603515625
+        ],
+        [
+          272.197265625,
+          228.18603515625
+        ],
+        [
+          272.197265625,
+          241.05224609375
+        ],
+        [
+          170.888671875,
+          241.05224609375
+        ]
+      ]
+    },
+    {
+      "title": "14.5 The Respiration Balance Sheet",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          41.19140625,
+          244.07958984375
+        ],
+        [
+          230.44921875,
+          244.07958984375
+        ],
+        [
+          230.44921875,
+          258.45947265625
+        ],
+        [
+          41.19140625,
+          258.45947265625
+        ]
+      ]
+    },
+    {
+      "title": "14.6 Amphibolic Pathway",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          293.349609375,
+          537.353515625
+        ],
+        [
+          428.560827255249,
+          537.353515625
+        ],
+        [
+          428.560827255249,
+          552.490234375
+        ],
+        [
+          293.349609375,
+          552.490234375
+        ]
+      ]
+    },
+    {
+      "title": "14.7 Respiratory Quotient",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          293.6279296875,
+          66.22314453125
+        ],
+        [
+          432.2314453125,
+          66.22314453125
+        ],
+        [
+          432.2314453125,
+          80.44695472717285
+        ],
+        [
+          293.6279296875,
+          80.44695472717285
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          256.8896484375,
+          311.43798828125
+        ],
+        [
+          312.1440181732178,
+          311.43798828125
+        ],
+        [
+          312.1440181732178,
+          323.2010135650635
+        ],
+        [
+          256.8896484375,
+          323.2010135650635
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          192.59765625,
+          432.1533203125
+        ],
+        [
+          373.1297359466553,
+          432.1533203125
+        ],
+        [
+          373.1297359466553,
+          451.8310546875
+        ],
+        [
+          192.59765625,
+          451.8310546875
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          326
+        ],
+        [
+          "Line",
+          78
+        ],
+        [
+          "ListItem",
+          64
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          433
+        ],
+        [
+          "Line",
+          100
+        ],
+        [
+          "ListItem",
+          80
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          470
+        ],
+        [
+          "Line",
+          105
+        ],
+        [
+          "ListItem",
+          85
+        ],
+        [
+          "ListGroup",
+          10
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          534
+        ],
+        [
+          "Line",
+          80
+        ],
+        [
+          "ListItem",
+          52
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Text",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          133
+        ],
+        [
+          "Span",
+          111
+        ],
+        [
+          "ListItem",
+          17
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          123
+        ],
+        [
+          "Line",
+          103
+        ],
+        [
+          "ListItem",
+          14
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Equation",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          129
+        ],
+        [
+          "Span",
+          72
+        ],
+        [
+          "ListItem",
+          12
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\14_Respiration_inPlants"
+}

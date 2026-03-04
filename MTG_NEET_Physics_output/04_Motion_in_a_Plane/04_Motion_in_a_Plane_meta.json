@@ -1,0 +1,719 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Motion in a Plane",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          211.5234375,
+          128.28369140625
+        ],
+        [
+          494.901185770751,
+          128.28369140625
+        ],
+        [
+          494.901185770751,
+          159.31396484375
+        ],
+        [
+          211.5234375,
+          159.31396484375
+        ]
+      ]
+    },
+    {
+      "title": "Scalars and Vectors",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.53125,
+          241.80908203125
+        ],
+        [
+          176.4822134387352,
+          241.80908203125
+        ],
+        [
+          176.4822134387352,
+          255.8325266214908
+        ],
+        [
+          44.53125,
+          255.8325266214908
+        ]
+      ]
+    },
+    {
+      "title": "Addition and Subtraction of Vectors-\nGraphical Method",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          41.748046875,
+          304.248046875
+        ],
+        [
+          278.6166007905138,
+          304.248046875
+        ],
+        [
+          278.6166007905138,
+          334.521484375
+        ],
+        [
+          41.748046875,
+          334.521484375
+        ]
+      ]
+    },
+    {
+      "title": "Resolution of Vectors",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.53125,
+          449.93896484375
+        ],
+        [
+          186.24505928853756,
+          449.93896484375
+        ],
+        [
+          186.24505928853756,
+          465.1500484027106
+        ],
+        [
+          44.53125,
+          465.1500484027106
+        ]
+      ]
+    },
+    {
+      "title": "4.6 Vector Addition-Analytical Method",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.974609375,
+          531.298828125
+        ],
+        [
+          254.58498023715416,
+          531.298828125
+        ],
+        [
+          254.58498023715416,
+          546.435546875
+        ],
+        [
+          43.974609375,
+          546.435546875
+        ]
+      ]
+    },
+    {
+      "title": "Motion in a Plane",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          295.576171875,
+          315.6005859375
+        ],
+        [
+          418.300395256917,
+          315.6005859375
+        ],
+        [
+          418.300395256917,
+          330.8567279767667
+        ],
+        [
+          295.576171875,
+          330.8567279767667
+        ]
+      ]
+    },
+    {
+      "title": "Motion in a Plane with Constant\nAcceleration",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          42.3046875,
+          359.11865234375
+        ],
+        [
+          280.1185770750988,
+          359.11865234375
+        ],
+        [
+          280.1185770750988,
+          385.60791015625
+        ],
+        [
+          42.3046875,
+          385.60791015625
+        ]
+      ]
+    },
+    {
+      "title": "4.9 Relative Velocity in Two Dimensions",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          296.1328125,
+          65.8447265625
+        ],
+        [
+          496.5234375,
+          65.8447265625
+        ],
+        [
+          496.5234375,
+          79.4677734375
+        ],
+        [
+          296.1328125,
+          79.4677734375
+        ]
+      ]
+    },
+    {
+      "title": "4.10 Projectile Motion",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          42.055335968379445,
+          65.46630859375
+        ],
+        [
+          162.96442687747034,
+          65.46630859375
+        ],
+        [
+          162.96442687747034,
+          79.84619140625
+        ],
+        [
+          42.055335968379445,
+          79.84619140625
+        ]
+      ]
+    },
+    {
+      "title": "4.11 Uniform Circular Motion",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          292.79296875,
+          504.43115234375
+        ],
+        [
+          450.87890625,
+          504.43115234375
+        ],
+        [
+          450.87890625,
+          518.81103515625
+        ],
+        [
+          292.79296875,
+          518.81103515625
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          256.8379446640316,
+          495.1597289448209
+        ],
+        [
+          312.4110671936759,
+          495.1597289448209
+        ],
+        [
+          312.4110671936759,
+          504.9128751210068
+        ],
+        [
+          256.8379446640316,
+          504.9128751210068
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          195.380859375,
+          600.9438528557599
+        ],
+        [
+          374.619140625,
+          600.9438528557599
+        ],
+        [
+          374.619140625,
+          620.98388671875
+        ],
+        [
+          195.380859375,
+          620.98388671875
+        ]
+      ]
+    },
+    {
+      "title": "8. (b) : x = 5t - 2t^2, y = 10t",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          38.1298828125,
+          423.88673765730886
+        ],
+        [
+          162.96442687747034,
+          423.88673765730886
+        ],
+        [
+          162.96442687747034,
+          435.14036786060024
+        ],
+        [
+          38.1298828125,
+          435.14036786060024
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          211.859375,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          211.859375,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          175
+        ],
+        [
+          "Line",
+          90
+        ],
+        [
+          "ListItem",
+          56
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          6
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          205
+        ],
+        [
+          "Line",
+          124
+        ],
+        [
+          "ListItem",
+          75
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          201
+        ],
+        [
+          "Line",
+          122
+        ],
+        [
+          "ListItem",
+          68
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          245
+        ],
+        [
+          "Line",
+          141
+        ],
+        [
+          "ListItem",
+          54
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "PageHeader",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          103
+        ],
+        [
+          "Line",
+          72
+        ],
+        [
+          "Text",
+          28
+        ],
+        [
+          "Equation",
+          26
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          66
+        ],
+        [
+          "Span",
+          56
+        ],
+        [
+          "Equation",
+          35
+        ],
+        [
+          "Text",
+          18
+        ],
+        [
+          "Picture",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          74
+        ],
+        [
+          "Line",
+          64
+        ],
+        [
+          "Equation",
+          23
+        ],
+        [
+          "Text",
+          21
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          71
+        ],
+        [
+          "Span",
+          58
+        ],
+        [
+          "Equation",
+          24
+        ],
+        [
+          "Text",
+          17
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\04_Motion_in_a_Plane"
+}

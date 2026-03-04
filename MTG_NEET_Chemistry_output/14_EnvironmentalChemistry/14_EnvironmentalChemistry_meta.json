@@ -1,0 +1,335 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Environmental \nChemistry",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          229.892578125,
+          84.765625
+        ],
+        [
+          480.1285762786865,
+          84.765625
+        ],
+        [
+          480.1285762786865,
+          175.5859375
+        ],
+        [
+          229.892578125,
+          175.5859375
+        ]
+      ]
+    },
+    {
+      "title": "14.2 Atmospheric Pollution",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.41796875,
+          226.67236328125
+        ],
+        [
+          188.70230674743652,
+          226.67236328125
+        ],
+        [
+          188.70230674743652,
+          241.36101722717285
+        ],
+        [
+          43.41796875,
+          241.36101722717285
+        ]
+      ]
+    },
+    {
+      "title": "14.3 Water Pollution",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          292.79296875,
+          474.91455078125
+        ],
+        [
+          406.34765625,
+          474.91455078125
+        ],
+        [
+          406.34765625,
+          489.9119815826416
+        ],
+        [
+          292.79296875,
+          489.9119815826416
+        ]
+      ]
+    },
+    {
+      "title": "14.7 Green Chemistry",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          42.3046875,
+          97.25341796875
+        ],
+        [
+          160.99429893493652,
+          97.25341796875
+        ],
+        [
+          160.99429893493652,
+          112.7149600982666
+        ],
+        [
+          42.3046875,
+          112.7149600982666
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          255.2197265625,
+          157.04345703125
+        ],
+        [
+          312.5537109375,
+          157.04345703125
+        ],
+        [
+          312.5537109375,
+          169.62493324279785
+        ],
+        [
+          255.2197265625,
+          169.62493324279785
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          195.380859375,
+          228.564453125
+        ],
+        [
+          373.1297359466553,
+          228.564453125
+        ],
+        [
+          373.1297359466553,
+          250.67046546936035
+        ],
+        [
+          195.380859375,
+          250.67046546936035
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          275
+        ],
+        [
+          "Line",
+          75
+        ],
+        [
+          "ListItem",
+          50
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          217
+        ],
+        [
+          "Line",
+          50
+        ],
+        [
+          "ListItem",
+          17
+        ],
+        [
+          "PageHeader",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Line",
+          1
+        ],
+        [
+          "Span",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Text",
+          1
+        ],
+        [
+          "Line",
+          1
+        ],
+        [
+          "Span",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\14_EnvironmentalChemistry"
+}

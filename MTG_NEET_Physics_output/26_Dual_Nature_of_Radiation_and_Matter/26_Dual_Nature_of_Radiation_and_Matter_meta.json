@@ -1,0 +1,780 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Dual Nature of\nRadiation and Matter",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          180.3515625,
+          81.35986328125
+        ],
+        [
+          527.193675889328,
+          81.35986328125
+        ],
+        [
+          527.193675889328,
+          165.80348499515975
+        ],
+        [
+          180.3515625,
+          165.36865234375
+        ]
+      ]
+    },
+    {
+      "title": "11.1 Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          42.3046875,
+          226.67236328125
+        ],
+        [
+          138.1818181818182,
+          226.67236328125
+        ],
+        [
+          138.1818181818182,
+          240.07744433688288
+        ],
+        [
+          42.3046875,
+          239.53857421875
+        ]
+      ]
+    },
+    {
+      "title": "11.2 Electron Emission",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          292.8853754940711,
+          337.548828125
+        ],
+        [
+          414.54545454545456,
+          337.548828125
+        ],
+        [
+          414.54545454545456,
+          349.658203125
+        ],
+        [
+          292.8853754940711,
+          349.658203125
+        ]
+      ]
+    },
+    {
+      "title": "11.4 Experimental Study of Photoelectric Effect",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          291.123046875,
+          462.04833984375
+        ],
+        [
+          529.4466403162055,
+          462.04833984375
+        ],
+        [
+          529.4466403162055,
+          476.42822265625
+        ],
+        [
+          291.123046875,
+          476.42822265625
+        ]
+      ]
+    },
+    {
+      "title": "11.5 Photoelectric Effect and Wave Theory of \nLight",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          292.236328125,
+          625.146484375
+        ],
+        [
+          530.6519222259521,
+          625.146484375
+        ],
+        [
+          530.6519222259521,
+          652.392578125
+        ],
+        [
+          292.236328125,
+          652.392578125
+        ]
+      ]
+    },
+    {
+      "title": "11.6 Einstein's Photoelectric Equation : Energy\nQuantum of Radiation",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          42.3046875,
+          64.70947265625
+        ],
+        [
+          280.8695652173913,
+          64.70947265625
+        ],
+        [
+          280.8695652173913,
+          91.5295256534366
+        ],
+        [
+          42.3046875,
+          91.5295256534366
+        ]
+      ]
+    },
+    {
+      "title": "11.7 Particle Nature of Light: The Photon",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          294.3873517786561,
+          313.70849609375
+        ],
+        [
+          508.4189723320158,
+          313.70849609375
+        ],
+        [
+          508.4189723320158,
+          328.08837890625
+        ],
+        [
+          294.3873517786561,
+          328.08837890625
+        ]
+      ]
+    },
+    {
+      "title": "11.8 Wave Nature of Matter",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          41.19140625,
+          492.32177734375
+        ],
+        [
+          190.7509881422925,
+          492.32177734375
+        ],
+        [
+          190.7509881422925,
+          506.70166015625
+        ],
+        [
+          41.19140625,
+          506.70166015625
+        ]
+      ]
+    },
+    {
+      "title": "11.9 Davisson and Germer Experiment",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          292.79296875,
+          603.944820909971
+        ],
+        [
+          495.41015625,
+          603.944820909971
+        ],
+        [
+          495.41015625,
+          619.091796875
+        ],
+        [
+          292.79296875,
+          619.091796875
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          256.3330078125,
+          67.73681640625
+        ],
+        [
+          313.6669921875,
+          67.73681640625
+        ],
+        [
+          313.6669921875,
+          78.02516940948694
+        ],
+        [
+          256.3330078125,
+          78.02516940948694
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          194.50592885375494,
+          237.646484375
+        ],
+        [
+          374.74308300395256,
+          237.646484375
+        ],
+        [
+          374.74308300395256,
+          256.5827686350436
+        ],
+        [
+          194.50592885375494,
+          256.5827686350436
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          121
+        ],
+        [
+          "Line",
+          93
+        ],
+        [
+          "ListItem",
+          56
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          437
+        ],
+        [
+          "Line",
+          103
+        ],
+        [
+          "ListItem",
+          61
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          210
+        ],
+        [
+          "Line",
+          124
+        ],
+        [
+          "ListItem",
+          60
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          207
+        ],
+        [
+          "Line",
+          131
+        ],
+        [
+          "ListItem",
+          77
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "Figure",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          211
+        ],
+        [
+          "Line",
+          94
+        ],
+        [
+          "ListItem",
+          71
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "Figure",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          171
+        ],
+        [
+          "Line",
+          121
+        ],
+        [
+          "ListItem",
+          67
+        ],
+        [
+          "TableCell",
+          12
+        ],
+        [
+          "Equation",
+          9
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Form",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "TableCell",
+          180
+        ],
+        [
+          "Span",
+          84
+        ],
+        [
+          "Line",
+          69
+        ],
+        [
+          "ListItem",
+          12
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "PageHeader",
+          4
+        ],
+        [
+          "Equation",
+          4
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          87
+        ],
+        [
+          "Span",
+          84
+        ],
+        [
+          "Equation",
+          21
+        ],
+        [
+          "Text",
+          19
+        ],
+        [
+          "ListItem",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          116
+        ],
+        [
+          "Span",
+          92
+        ],
+        [
+          "Text",
+          36
+        ],
+        [
+          "Equation",
+          22
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          91
+        ],
+        [
+          "Line",
+          63
+        ],
+        [
+          "Equation",
+          25
+        ],
+        [
+          "Text",
+          22
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          101
+        ],
+        [
+          "Span",
+          92
+        ],
+        [
+          "Text",
+          31
+        ],
+        [
+          "Equation",
+          21
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          96
+        ],
+        [
+          "Line",
+          88
+        ],
+        [
+          "Equation",
+          26
+        ],
+        [
+          "Text",
+          23
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\26_Dual_Nature_of_Radiation_and_Matter"
+}

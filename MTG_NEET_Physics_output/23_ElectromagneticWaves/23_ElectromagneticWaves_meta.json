@@ -1,0 +1,436 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Electromagnetic Waves",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          219.873046875,
+          85.14404296875
+        ],
+        [
+          488.14229249011856,
+          85.14404296875
+        ],
+        [
+          488.14229249011856,
+          166.12548828125
+        ],
+        [
+          219.873046875,
+          166.12548828125
+        ]
+      ]
+    },
+    {
+      "title": "8.2 Displacement Current",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.8095703125,
+          225.537109375
+        ],
+        [
+          185.49407114624506,
+          225.537109375
+        ],
+        [
+          185.49407114624506,
+          240.673828125
+        ],
+        [
+          44.8095703125,
+          240.673828125
+        ]
+      ]
+    },
+    {
+      "title": "8.3 Electromagnetic Waves",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          47.312252964426875,
+          455.615234375
+        ],
+        [
+          192.25296442687747,
+          455.615234375
+        ],
+        [
+          192.25296442687747,
+          470.751953125
+        ],
+        [
+          47.312252964426875,
+          470.751953125
+        ]
+      ]
+    },
+    {
+      "title": "8.4 Electromagnetic Spectrum",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          293.90625,
+          664.88037109375
+        ],
+        [
+          459.60474308300394,
+          664.88037109375
+        ],
+        [
+          459.60474308300394,
+          679.26025390625
+        ],
+        [
+          293.90625,
+          679.26025390625
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          256.3330078125,
+          555.1790900290416
+        ],
+        [
+          312.4110671936759,
+          555.1790900290416
+        ],
+        [
+          312.4110671936759,
+          564.9322362052275
+        ],
+        [
+          256.3330078125,
+          564.9322362052275
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          193.154296875,
+          652.7105517909004
+        ],
+        [
+          374.74308300395256,
+          652.7105517909004
+        ],
+        [
+          374.74308300395256,
+          672.44873046875
+        ],
+        [
+          193.154296875,
+          672.44873046875
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          211.859375,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          211.859375,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          152
+        ],
+        [
+          "Span",
+          127
+        ],
+        [
+          "ListItem",
+          51
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          174
+        ],
+        [
+          "Line",
+          104
+        ],
+        [
+          "ListItem",
+          67
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          238
+        ],
+        [
+          "Span",
+          185
+        ],
+        [
+          "ListItem",
+          67
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          122
+        ],
+        [
+          "Span",
+          99
+        ],
+        [
+          "Text",
+          30
+        ],
+        [
+          "Equation",
+          22
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          97
+        ],
+        [
+          "Line",
+          91
+        ],
+        [
+          "Equation",
+          19
+        ],
+        [
+          "Text",
+          15
+        ],
+        [
+          "ListItem",
+          12
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\23_ElectromagneticWaves"
+}

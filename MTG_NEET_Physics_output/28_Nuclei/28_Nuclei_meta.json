@@ -1,0 +1,757 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Nuclei",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          301.142578125,
+          110.87646484375
+        ],
+        [
+          404.0316205533597,
+          110.87646484375
+        ],
+        [
+          404.0316205533597,
+          141.90673828125
+        ],
+        [
+          301.142578125,
+          141.90673828125
+        ]
+      ]
+    },
+    {
+      "title": "13.2 Atomic Masses and Composition of Nucleus",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          42.861328125,
+          225.91552734375
+        ],
+        [
+          276.3636363636364,
+          225.91552734375
+        ],
+        [
+          276.3636363636364,
+          240.29541015625
+        ],
+        [
+          42.861328125,
+          240.29541015625
+        ]
+      ]
+    },
+    {
+      "title": "13.3 Size of the Nucleus",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          42.5830078125,
+          676.611328125
+        ],
+        [
+          167.47035573122528,
+          676.611328125
+        ],
+        [
+          167.47035573122528,
+          691.748046875
+        ],
+        [
+          42.5830078125,
+          691.748046875
+        ]
+      ]
+    },
+    {
+      "title": "13.4 Mass-Energy and Nuclear Binding Energy",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          293.349609375,
+          667.529296875
+        ],
+        [
+          529.4466403162055,
+          667.529296875
+        ],
+        [
+          529.4466403162055,
+          682.666015625
+        ],
+        [
+          293.349609375,
+          682.666015625
+        ]
+      ]
+    },
+    {
+      "title": "13.5 Nuclear Force",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          294.3873517786561,
+          398.8525390625
+        ],
+        [
+          395.771484375,
+          398.8525390625
+        ],
+        [
+          395.771484375,
+          412.4755859375
+        ],
+        [
+          294.3873517786561,
+          412.4755859375
+        ]
+      ]
+    },
+    {
+      "title": "13.6 Radioactivity",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          293.6279296875,
+          607.7392578125
+        ],
+        [
+          392.7667984189723,
+          607.7392578125
+        ],
+        [
+          392.7667984189723,
+          621.3623046875
+        ],
+        [
+          293.6279296875,
+          621.3623046875
+        ]
+      ]
+    },
+    {
+      "title": "13.7 Nuclear Energy",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          293.0712890625,
+          332.2509765625
+        ],
+        [
+          403.2806324110672,
+          332.2509765625
+        ],
+        [
+          402.5296442687747,
+          345.8740234375
+        ],
+        [
+          293.0712890625,
+          345.8740234375
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          253.271484375,
+          360.1161665053243
+        ],
+        [
+          312.4110671936759,
+          360.1161665053243
+        ],
+        [
+          312.4110671936759,
+          371.22802734375
+        ],
+        [
+          253.271484375,
+          371.22802734375
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          195.380859375,
+          537.9235237173282
+        ],
+        [
+          374.619140625,
+          537.9235237173282
+        ],
+        [
+          374.619140625,
+          557.4298160696999
+        ],
+        [
+          195.380859375,
+          557.4298160696999
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          171
+        ],
+        [
+          "Line",
+          119
+        ],
+        [
+          "ListItem",
+          88
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          205
+        ],
+        [
+          "Span",
+          184
+        ],
+        [
+          "ListItem",
+          76
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          246
+        ],
+        [
+          "Line",
+          134
+        ],
+        [
+          "ListItem",
+          62
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "TableCell",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "Form",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          277
+        ],
+        [
+          "Line",
+          142
+        ],
+        [
+          "ListItem",
+          101
+        ],
+        [
+          "TableCell",
+          15
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "Form",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          202
+        ],
+        [
+          "Line",
+          130
+        ],
+        [
+          "ListItem",
+          96
+        ],
+        [
+          "TableCell",
+          16
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "Form",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          332
+        ],
+        [
+          "Span",
+          314
+        ],
+        [
+          "ListItem",
+          50
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          105
+        ],
+        [
+          "Span",
+          105
+        ],
+        [
+          "Equation",
+          30
+        ],
+        [
+          "Text",
+          28
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          110
+        ],
+        [
+          "Line",
+          86
+        ],
+        [
+          "Text",
+          34
+        ],
+        [
+          "Equation",
+          24
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          101
+        ],
+        [
+          "Line",
+          73
+        ],
+        [
+          "Text",
+          27
+        ],
+        [
+          "Equation",
+          24
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          103
+        ],
+        [
+          "Line",
+          98
+        ],
+        [
+          "Text",
+          26
+        ],
+        [
+          "Equation",
+          22
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          125
+        ],
+        [
+          "Span",
+          122
+        ],
+        [
+          "Text",
+          29
+        ],
+        [
+          "ListItem",
+          15
+        ],
+        [
+          "Equation",
+          14
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\28_Nuclei"
+}

@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "chapter_number": "28",
+    "source_book": "MTG NEET Chemistry",
+    "section": "14.4 Vitamins",
+    "total_questions": 5,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T09:54:37.342878"
+  },
+  "questions": [
+    {
+      "id": "q42",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following statements is not correct?",
+      "question_latex": "Which of the following statements is not correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ovalbumin is a simple food reserve in eggwhite.",
+          "latex": "Ovalbumin is a simple food reserve in eggwhite.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Blood proteins thrombin and fibrinogen are involved in blood clotting.",
+          "latex": "Blood proteins thrombin and fibrinogen are involved in blood clotting.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Denaturation makes the proteins more active.",
+          "latex": "Denaturation makes the proteins more active.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Insulin maintains sugar level in the blood of a human body.",
+          "latex": "Insulin maintains sugar level in the blood of a human body.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q43",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following hormones is produced under the conditions of stress which stimulate glycogenolysis in the liver of human beings?",
+      "question_latex": "Which of the following hormones is produced under the conditions of stress which stimulate glycogenolysis in the liver of human beings?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thyroxin",
+          "latex": "Thyroxin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Insulin",
+          "latex": "Insulin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Adrenaline",
+          "latex": "Adrenaline",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Estradiol",
+          "latex": "Estradiol",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    },
+    {
+      "id": "q44",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following hormones contains iodine?",
+      "question_latex": "Which of the following hormones contains iodine?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testosterone",
+          "latex": "Testosterone",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Adrenaline",
+          "latex": "Adrenaline",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Thyroxine",
+          "latex": "Thyroxine",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Insulin",
+          "latex": "Insulin",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q45",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following is an amine hormone?",
+      "question_latex": "Which of the following is an amine hormone?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Insulin",
+          "latex": "Insulin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Progesterone",
+          "latex": "Progesterone",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Thyroxine",
+          "latex": "Thyroxine",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Oxypurin",
+          "latex": "Oxypurin",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q46",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following is a peptide hormone?",
+      "question_latex": "Which one of the following is a peptide hormone?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adrenaline",
+          "latex": "Adrenaline",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Glucagon",
+          "latex": "Glucagon",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Testosterone",
+          "latex": "Testosterone",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Thyroxine",
+          "latex": "Thyroxine",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2006"
+    }
+  ]
+}

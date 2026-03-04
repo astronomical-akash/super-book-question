@@ -1,0 +1,417 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Mechanical\nProperties of Fluids",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          196.0079051383399,
+          82.4951171875
+        ],
+        [
+          509.9209486166008,
+          82.4951171875
+        ],
+        [
+          509.9209486166008,
+          174.8291015625
+        ],
+        [
+          196.0079051383399,
+          174.8291015625
+        ]
+      ]
+    },
+    {
+      "title": "10.2 Pressure",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.1396484375,
+          226.2939453125
+        ],
+        [
+          118.65612648221344,
+          226.2939453125
+        ],
+        [
+          118.65612648221344,
+          239.9169921875
+        ],
+        [
+          43.1396484375,
+          239.9169921875
+        ]
+      ]
+    },
+    {
+      "title": "10.3 Streamline Flow",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.1396484375,
+          564.97802734375
+        ],
+        [
+          157.70750988142294,
+          564.97802734375
+        ],
+        [
+          157.70750988142294,
+          579.35791015625
+        ],
+        [
+          43.1396484375,
+          579.35791015625
+        ]
+      ]
+    },
+    {
+      "title": "10.4 Bernoulli's Principle",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          42.3046875,
+          673.583984375
+        ],
+        [
+          174.9802371541502,
+          673.583984375
+        ],
+        [
+          174.9802371541502,
+          689.4724104549855
+        ],
+        [
+          42.3046875,
+          688.7221684414327
+        ]
+      ]
+    },
+    {
+      "title": "10.5 Viscosity",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          290.56640625,
+          564.97802734375
+        ],
+        [
+          369.4861660079051,
+          564.97802734375
+        ],
+        [
+          369.4861660079051,
+          579.35791015625
+        ],
+        [
+          290.56640625,
+          579.35791015625
+        ]
+      ]
+    },
+    {
+      "title": "10.6 Surface Tension",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          41.4697265625,
+          114.2822265625
+        ],
+        [
+          153.20158102766797,
+          114.2822265625
+        ],
+        [
+          153.20158102766797,
+          129.79186834462732
+        ],
+        [
+          41.4697265625,
+          129.4189453125
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          254.384765625,
+          480.15488867376575
+        ],
+        [
+          311.162109375,
+          480.15488867376575
+        ],
+        [
+          311.162109375,
+          491.56494140625
+        ],
+        [
+          254.384765625,
+          491.56494140625
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          195.25691699604744,
+          545.4259438528558
+        ],
+        [
+          374.74308300395256,
+          545.4259438528558
+        ],
+        [
+          374.74308300395256,
+          566.8701171875
+        ],
+        [
+          195.25691699604744,
+          566.8701171875
+        ]
+      ]
+    },
+    {
+      "title": "7. (d): Terminal velocity, v = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta}",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          38.96484375,
+          361.61665053242984
+        ],
+        [
+          226.798418972332,
+          361.61665053242984
+        ],
+        [
+          226.798418972332,
+          387.5
+        ],
+        [
+          38.96484375,
+          387.5
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          142
+        ],
+        [
+          "Line",
+          76
+        ],
+        [
+          "ListItem",
+          33
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          170
+        ],
+        [
+          "Line",
+          115
+        ],
+        [
+          "ListItem",
+          41
+        ],
+        [
+          "Text",
+          15
+        ],
+        [
+          "Equation",
+          5
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          124
+        ],
+        [
+          "Span",
+          117
+        ],
+        [
+          "Text",
+          38
+        ],
+        [
+          "Equation",
+          20
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\10_MechanicalProperties_of_Fluids"
+}

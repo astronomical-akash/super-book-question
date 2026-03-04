@@ -1,0 +1,612 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Alternating Current 7",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          90.05700492858887,
+          94.0473575592041
+        ],
+        [
+          510.74286460876465,
+          94.0473575592041
+        ],
+        [
+          510.74286460876465,
+          150.6103515625
+        ],
+        [
+          90.05700492858887,
+          150.6103515625
+        ]
+      ]
+    },
+    {
+      "title": "7.2 AC Voltage Applied to a Resistor",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.974609375,
+          227.42919921875
+        ],
+        [
+          237.09442710876465,
+          227.42919921875
+        ],
+        [
+          237.09442710876465,
+          241.80908203125
+        ],
+        [
+          43.974609375,
+          241.80908203125
+        ]
+      ]
+    },
+    {
+      "title": "7.4 AC Voltage Applied to an Inductor",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.53125,
+          564.599609375
+        ],
+        [
+          248.00360679626465,
+          564.599609375
+        ],
+        [
+          248.00360679626465,
+          579.736328125
+        ],
+        [
+          44.53125,
+          579.736328125
+        ]
+      ]
+    },
+    {
+      "title": "7.5 AC Voltage Applied to a Capacitor",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          297.24609375,
+          431.77490234375
+        ],
+        [
+          495.41015625,
+          431.77490234375
+        ],
+        [
+          495.41015625,
+          446.15478515625
+        ],
+        [
+          297.24609375,
+          446.15478515625
+        ]
+      ]
+    },
+    {
+      "title": "7.6 AC Voltage Applied to a Series LCR Circuit",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          43.41796875,
+          98.01025390625
+        ],
+        [
+          278.6166007905138,
+          98.01025390625
+        ],
+        [
+          278.6166007905138,
+          112.39013671875
+        ],
+        [
+          43.41796875,
+          112.39013671875
+        ]
+      ]
+    },
+    {
+      "title": "7.7 Power in AC Circuit: The Power Factor",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          294.462890625,
+          483.23974609375
+        ],
+        [
+          517.4308300395256,
+          483.23974609375
+        ],
+        [
+          517.4308300395256,
+          497.61962890625
+        ],
+        [
+          294.462890625,
+          497.61962890625
+        ]
+      ]
+    },
+    {
+      "title": "7.8 LC Oscillations",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          296.1328125,
+          293.27392578125
+        ],
+        [
+          399.52569169960475,
+          293.27392578125
+        ],
+        [
+          399.52569169960475,
+          307.5992255566312
+        ],
+        [
+          296.1328125,
+          307.5992255566312
+        ]
+      ]
+    },
+    {
+      "title": "7.9 Transformers",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          295.2978515625,
+          552.86865234375
+        ],
+        [
+          390.5138339920949,
+          552.86865234375
+        ],
+        [
+          390.5138339920949,
+          567.24853515625
+        ],
+        [
+          295.2978515625,
+          567.24853515625
+        ]
+      ]
+    },
+    {
+      "title": "7.A RC/RL Circuits with DC Source",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          296.689453125,
+          65.087890625
+        ],
+        [
+          474.5820064544678,
+          65.087890625
+        ],
+        [
+          474.5820064544678,
+          80.44695472717285
+        ],
+        [
+          296.689453125,
+          80.44695472717285
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          255.2197265625,
+          640.283203125
+        ],
+        [
+          311.9480037689209,
+          640.283203125
+        ],
+        [
+          311.9480037689209,
+          651.4530124664307
+        ],
+        [
+          255.2197265625,
+          651.4530124664307
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          194.82421875,
+          71.142578125
+        ],
+        [
+          374.74308300395256,
+          71.142578125
+        ],
+        [
+          374.74308300395256,
+          90.02904162633108
+        ],
+        [
+          194.82421875,
+          90.02904162633108
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          339
+        ],
+        [
+          "Line",
+          68
+        ],
+        [
+          "ListItem",
+          37
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          217
+        ],
+        [
+          "Line",
+          125
+        ],
+        [
+          "ListItem",
+          78
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          156
+        ],
+        [
+          "Line",
+          93
+        ],
+        [
+          "ListItem",
+          48
+        ],
+        [
+          "Equation",
+          10
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          565
+        ],
+        [
+          "Line",
+          82
+        ],
+        [
+          "ListItem",
+          64
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          99
+        ],
+        [
+          "Span",
+          55
+        ],
+        [
+          "Equation",
+          15
+        ],
+        [
+          "Text",
+          13
+        ],
+        [
+          "ListItem",
+          8
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          93
+        ],
+        [
+          "Line",
+          61
+        ],
+        [
+          "Equation",
+          30
+        ],
+        [
+          "Text",
+          21
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          107
+        ],
+        [
+          "Line",
+          95
+        ],
+        [
+          "Equation",
+          31
+        ],
+        [
+          "Text",
+          25
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          111
+        ],
+        [
+          "Span",
+          103
+        ],
+        [
+          "Text",
+          30
+        ],
+        [
+          "Equation",
+          17
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\22_Alternating_Current"
+}

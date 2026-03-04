@@ -1,0 +1,558 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Reproductive Health 4",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          90.05700492858887,
+          94.0473575592041
+        ],
+        [
+          519.7804012298584,
+          94.0473575592041
+        ],
+        [
+          519.7804012298584,
+          150.04949378967285
+        ],
+        [
+          90.05700492858887,
+          150.04949378967285
+        ]
+      ]
+    },
+    {
+      "title": "4.1 Reproductive Health : Problems and \nStrategies",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          45.64453125,
+          225.537109375
+        ],
+        [
+          260.4956111907959,
+          225.537109375
+        ],
+        [
+          260.4956111907959,
+          254.2659854888916
+        ],
+        [
+          45.64453125,
+          254.2659854888916
+        ]
+      ]
+    },
+    {
+      "title": "4.2 Population Stabilisation and Birth Control",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          46.7578125,
+          592.22412109375
+        ],
+        [
+          275.2687129974365,
+          592.22412109375
+        ],
+        [
+          275.2687129974365,
+          606.60400390625
+        ],
+        [
+          46.7578125,
+          606.60400390625
+        ]
+      ]
+    },
+    {
+      "title": "Method Mode of Action",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          325.3564453125,
+          117.20415687561035
+        ],
+        [
+          467.3514461517334,
+          117.20415687561035
+        ],
+        [
+          467.3514461517334,
+          127.70415687561035
+        ],
+        [
+          325.3564453125,
+          127.70415687561035
+        ]
+      ]
+    },
+    {
+      "title": "4.3 Medical Termination of Pregnancy (MTP)",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          295.576171875,
+          571.03271484375
+        ],
+        [
+          528.251953125,
+          571.03271484375
+        ],
+        [
+          528.251953125,
+          585.5380039215088
+        ],
+        [
+          295.576171875,
+          585.5380039215088
+        ]
+      ]
+    },
+    {
+      "title": "4.4 Sexually Transmitted Infections (STIs)",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          45.087890625,
+          234.99755859375
+        ],
+        [
+          261.55158042907715,
+          234.99755859375
+        ],
+        [
+          261.55158042907715,
+          251.4139347076416
+        ],
+        [
+          45.087890625,
+          251.4139347076416
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          80.4345703125,
+          440.85693359375
+        ],
+        [
+          119.9560546875,
+          440.85693359375
+        ],
+        [
+          119.9560546875,
+          449.18212890625
+        ],
+        [
+          80.4345703125,
+          449.18212890625
+        ]
+      ]
+    },
+    {
+      "title": "Column I Column II",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          77.52200126647949,
+          443.88427734375
+        ],
+        [
+          216.01700401306152,
+          443.88427734375
+        ],
+        [
+          216.01700401306152,
+          454.9551944732666
+        ],
+        [
+          77.52200126647949,
+          454.9551944732666
+        ]
+      ]
+    },
+    {
+      "title": "4.5 Infertility",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          295.01953125,
+          214.1845703125
+        ],
+        [
+          372.94921875,
+          214.1845703125
+        ],
+        [
+          372.94921875,
+          229.92595863342285
+        ],
+        [
+          295.01953125,
+          229.92595863342285
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          254.1064453125,
+          471.13037109375
+        ],
+        [
+          311.9480037689209,
+          471.13037109375
+        ],
+        [
+          311.9480037689209,
+          481.18499183654785
+        ],
+        [
+          254.1064453125,
+          481.18499183654785
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          195.8319911956787,
+          599.0864810943604
+        ],
+        [
+          374.0625,
+          599.0864810943604
+        ],
+        [
+          374.0625,
+          618.5014896392822
+        ],
+        [
+          195.8319911956787,
+          618.5014896392822
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          286
+        ],
+        [
+          "Line",
+          77
+        ],
+        [
+          "ListItem",
+          55
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          419
+        ],
+        [
+          "Line",
+          98
+        ],
+        [
+          "ListItem",
+          74
+        ],
+        [
+          "TableCell",
+          15
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          425
+        ],
+        [
+          "Line",
+          101
+        ],
+        [
+          "ListItem",
+          77
+        ],
+        [
+          "ListGroup",
+          12
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          432
+        ],
+        [
+          "Line",
+          80
+        ],
+        [
+          "ListItem",
+          41
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          308
+        ],
+        [
+          "Line",
+          104
+        ],
+        [
+          "ListItem",
+          15
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          317
+        ],
+        [
+          "Line",
+          104
+        ],
+        [
+          "ListItem",
+          19
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          155
+        ],
+        [
+          "Line",
+          49
+        ],
+        [
+          "ListItem",
+          9
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\26_Reproductive_Health"
+}

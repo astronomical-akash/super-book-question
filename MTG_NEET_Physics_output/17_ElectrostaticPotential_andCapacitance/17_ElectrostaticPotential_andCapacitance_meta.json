@@ -1,0 +1,915 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Electrostatic\nPotential and\nCapacitance",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          250.48828125,
+          60.92529296875
+        ],
+        [
+          467.8656126482213,
+          60.92529296875
+        ],
+        [
+          467.8656126482213,
+          197.91259765625
+        ],
+        [
+          250.48828125,
+          197.91259765625
+        ]
+      ]
+    },
+    {
+      "title": "2.2 Electrostatic Potential",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          45.087890625,
+          224.7802734375
+        ],
+        [
+          186.99604743083003,
+          224.7802734375
+        ],
+        [
+          186.99604743083003,
+          238.57696030977735
+        ],
+        [
+          45.087890625,
+          238.57696030977735
+        ]
+      ]
+    },
+    {
+      "title": "2.3 Potential due to a Point Charge",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.41796875,
+          363.65966796875
+        ],
+        [
+          233.55731225296444,
+          363.65966796875
+        ],
+        [
+          233.55731225296444,
+          378.12197483059055
+        ],
+        [
+          43.41796875,
+          378.12197483059055
+        ]
+      ]
+    },
+    {
+      "title": "2.4 Potential due to an Electric Dipole",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.974609375,
+          640.283203125
+        ],
+        [
+          247.82608695652175,
+          640.283203125
+        ],
+        [
+          247.82608695652175,
+          655.419921875
+        ],
+        [
+          43.974609375,
+          655.419921875
+        ]
+      ]
+    },
+    {
+      "title": "2.5 Potential due to a System of Charges",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          296.1328125,
+          256.18896484375
+        ],
+        [
+          511.42292490118575,
+          256.18896484375
+        ],
+        [
+          511.42292490118575,
+          270.56884765625
+        ],
+        [
+          296.1328125,
+          270.56884765625
+        ]
+      ]
+    },
+    {
+      "title": "2.6 Equipotential Surfaces",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          43.41796875,
+          201.318359375
+        ],
+        [
+          189.2578125,
+          201.318359375
+        ],
+        [
+          189.2578125,
+          216.455078125
+        ],
+        [
+          43.41796875,
+          216.455078125
+        ]
+      ]
+    },
+    {
+      "title": "2.7 Potential Energy of a System of Charges",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          293.349609375,
+          254.296875
+        ],
+        [
+          527.9446640316205,
+          254.296875
+        ],
+        [
+          527.9446640316205,
+          269.43359375
+        ],
+        [
+          293.349609375,
+          269.43359375
+        ]
+      ]
+    },
+    {
+      "title": "2.8 Potential Energy in an External Field",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          42.3046875,
+          224.0234375
+        ],
+        [
+          258.3399209486166,
+          224.0234375
+        ],
+        [
+          258.3399209486166,
+          239.16015625
+        ],
+        [
+          42.3046875,
+          239.16015625
+        ]
+      ]
+    },
+    {
+      "title": "2.9 Electrostatics of Conductors",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          294.462890625,
+          98.01025390625
+        ],
+        [
+          467.021484375,
+          98.01025390625
+        ],
+        [
+          467.021484375,
+          110.87646484375
+        ],
+        [
+          294.462890625,
+          110.87646484375
+        ]
+      ]
+    },
+    {
+      "title": "2.11 Capacitors and Capacitance",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          292.79296875,
+          215.6982421875
+        ],
+        [
+          464.8616600790514,
+          215.6982421875
+        ],
+        [
+          464.8616600790514,
+          229.57405614714426
+        ],
+        [
+          292.79296875,
+          229.3212890625
+        ]
+      ]
+    },
+    {
+      "title": "2.12 The Parallel Plate Capacitor",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          292.8853754940711,
+          407.38141335914815
+        ],
+        [
+          463.681640625,
+          407.55615234375
+        ],
+        [
+          463.681640625,
+          421.93603515625
+        ],
+        [
+          292.8853754940711,
+          421.93603515625
+        ]
+      ]
+    },
+    {
+      "title": "MtG NEET-AIPMT Chapterwise Topicwise Solutions Physics",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          294.3873517786561,
+          41.24755859375
+        ],
+        [
+          529.4466403162055,
+          41.24755859375
+        ],
+        [
+          529.4466403162055,
+          53.26718296224589
+        ],
+        [
+          294.3873517786561,
+          53.26718296224589
+        ]
+      ]
+    },
+    {
+      "title": "2.13 Effect of Dielectric on Capacitance",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          42.3046875,
+          65.087890625
+        ],
+        [
+          250.07905138339922,
+          65.087890625
+        ],
+        [
+          250.07905138339922,
+          80.224609375
+        ],
+        [
+          42.3046875,
+          80.224609375
+        ]
+      ]
+    },
+    {
+      "title": "2.14 Combination of Capacitors",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          41.19140625,
+          664.501953125
+        ],
+        [
+          210.27667984189722,
+          664.501953125
+        ],
+        [
+          210.27667984189722,
+          679.638671875
+        ],
+        [
+          41.19140625,
+          679.638671875
+        ]
+      ]
+    },
+    {
+      "title": "2.15 Energy Stored in a Capacitor",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          42.055335968379445,
+          65.087890625
+        ],
+        [
+          220.0395256916996,
+          65.087890625
+        ],
+        [
+          220.0395256916996,
+          80.224609375
+        ],
+        [
+          42.055335968379445,
+          80.224609375
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          255.498046875,
+          630.2032913843176
+        ],
+        [
+          312.4110671936759,
+          630.2032913843176
+        ],
+        [
+          312.4110671936759,
+          639.90478515625
+        ],
+        [
+          255.498046875,
+          639.90478515625
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          194.82421875,
+          71.52099609375
+        ],
+        [
+          374.74308300395256,
+          71.52099609375
+        ],
+        [
+          374.74308300395256,
+          90.44189453125
+        ],
+        [
+          194.82421875,
+          90.44189453125
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          133
+        ],
+        [
+          "Span",
+          106
+        ],
+        [
+          "ListItem",
+          31
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "Equation",
+          7
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          205
+        ],
+        [
+          "Line",
+          90
+        ],
+        [
+          "ListItem",
+          49
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Figure",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          226
+        ],
+        [
+          "Line",
+          120
+        ],
+        [
+          "ListItem",
+          64
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          160
+        ],
+        [
+          "Line",
+          78
+        ],
+        [
+          "ListItem",
+          36
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Figure",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          247
+        ],
+        [
+          "Line",
+          189
+        ],
+        [
+          "ListItem",
+          45
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          61
+        ],
+        [
+          "Span",
+          59
+        ],
+        [
+          "Equation",
+          20
+        ],
+        [
+          "Text",
+          18
+        ],
+        [
+          "ListItem",
+          13
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "PageHeader",
+          4
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          96
+        ],
+        [
+          "Line",
+          78
+        ],
+        [
+          "Equation",
+          33
+        ],
+        [
+          "Text",
+          26
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          121
+        ],
+        [
+          "Line",
+          81
+        ],
+        [
+          "Equation",
+          24
+        ],
+        [
+          "Text",
+          24
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          102
+        ],
+        [
+          "Line",
+          69
+        ],
+        [
+          "Text",
+          22
+        ],
+        [
+          "Equation",
+          17
+        ],
+        [
+          "Picture",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          95
+        ],
+        [
+          "Span",
+          65
+        ],
+        [
+          "Text",
+          26
+        ],
+        [
+          "Equation",
+          19
+        ],
+        [
+          "Picture",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\17_ElectrostaticPotential_andCapacitance"
+}

@@ -1,0 +1,632 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Electromagnetic\nInduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          218.203125,
+          84.38720703125
+        ],
+        [
+          487.39130434782606,
+          84.38720703125
+        ],
+        [
+          487.39130434782606,
+          166.88232421875
+        ],
+        [
+          218.203125,
+          167.30396902226525
+        ]
+      ]
+    },
+    {
+      "title": "6.3 Magnetic Flux",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.8095703125,
+          225.91552734375
+        ],
+        [
+          146.44268774703556,
+          225.91552734375
+        ],
+        [
+          146.44268774703556,
+          240.29541015625
+        ],
+        [
+          44.8095703125,
+          240.29541015625
+        ]
+      ]
+    },
+    {
+      "title": "6.4 Faraday's Law of Induction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.41796875,
+          347.00927734375
+        ],
+        [
+          208.77470355731225,
+          347.00927734375
+        ],
+        [
+          208.77470355731225,
+          361.38916015625
+        ],
+        [
+          43.41796875,
+          361.38916015625
+        ]
+      ]
+    },
+    {
+      "title": "Electromagnetic Induction",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          39.7998046875,
+          42.76123046875
+        ],
+        [
+          141.93675889328063,
+          42.76123046875
+        ],
+        [
+          141.93675889328063,
+          52.60009765625
+        ],
+        [
+          39.7998046875,
+          52.60009765625
+        ]
+      ]
+    },
+    {
+      "title": "6.5 Lenz's Law and Conservation of Energy",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          43.41796875,
+          260.3515625
+        ],
+        [
+          272.60869565217394,
+          260.3515625
+        ],
+        [
+          272.60869565217394,
+          275.48828125
+        ],
+        [
+          43.41796875,
+          275.48828125
+        ]
+      ]
+    },
+    {
+      "title": "6.6 Motional Electromotive Force",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          45.64453125,
+          613.41552734375
+        ],
+        [
+          224.54545454545453,
+          613.41552734375
+        ],
+        [
+          224.54545454545453,
+          627.79541015625
+        ],
+        [
+          45.64453125,
+          627.79541015625
+        ]
+      ]
+    },
+    {
+      "title": "6.7 Energy Consideration : A Quantitative Study",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          297.24609375,
+          469.61669921875
+        ],
+        [
+          518.1818181818181,
+          469.61669921875
+        ],
+        [
+          518.1818181818181,
+          499.13330078125
+        ],
+        [
+          297.24609375,
+          499.13330078125
+        ]
+      ]
+    },
+    {
+      "title": "6.8 Eddy Currents",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          45.087890625,
+          295.54443359375
+        ],
+        [
+          146.44268774703556,
+          295.54443359375
+        ],
+        [
+          146.44268774703556,
+          310.6001936108422
+        ],
+        [
+          45.087890625,
+          309.92431640625
+        ]
+      ]
+    },
+    {
+      "title": "6.9 Inductance",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          43.974609375,
+          461.669921875
+        ],
+        [
+          130.67193675889328,
+          461.669921875
+        ],
+        [
+          130.67193675889328,
+          476.806640625
+        ],
+        [
+          43.974609375,
+          476.806640625
+        ]
+      ]
+    },
+    {
+      "title": "6.10 AC Generator",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          292.5146484375,
+          170.2880859375
+        ],
+        [
+          393.5177865612648,
+          170.2880859375
+        ],
+        [
+          393.5177865612648,
+          183.9111328125
+        ],
+        [
+          292.5146484375,
+          183.9111328125
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          252.9931640625,
+          408.8818973862536
+        ],
+        [
+          313.1620553359684,
+          408.8818973862536
+        ],
+        [
+          313.1620553359684,
+          419.38528557599227
+        ],
+        [
+          252.9931640625,
+          419.38528557599227
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          194.50592885375494,
+          505.18798828125
+        ],
+        [
+          374.74308300395256,
+          505.18798828125
+        ],
+        [
+          374.74308300395256,
+          524.4191674733785
+        ],
+        [
+          194.50592885375494,
+          524.4191674733785
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          126
+        ],
+        [
+          "Span",
+          105
+        ],
+        [
+          "ListItem",
+          37
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          182
+        ],
+        [
+          "Span",
+          129
+        ],
+        [
+          "ListItem",
+          58
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "Figure",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Picture",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          108
+        ],
+        [
+          "Line",
+          92
+        ],
+        [
+          "ListItem",
+          54
+        ],
+        [
+          "Figure",
+          10
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          184
+        ],
+        [
+          "Line",
+          142
+        ],
+        [
+          "ListItem",
+          51
+        ],
+        [
+          "Text",
+          13
+        ],
+        [
+          "ListGroup",
+          11
+        ],
+        [
+          "Equation",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          124
+        ],
+        [
+          "Line",
+          111
+        ],
+        [
+          "Text",
+          21
+        ],
+        [
+          "Equation",
+          14
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          100
+        ],
+        [
+          "Span",
+          94
+        ],
+        [
+          "Equation",
+          23
+        ],
+        [
+          "Text",
+          20
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "Figure",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\21_Electromagnetic_Induction"
+}

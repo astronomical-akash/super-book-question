@@ -1,0 +1,978 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Human Health and \nDiseases",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          201.47800254821777,
+          82.4951171875
+        ],
+        [
+          512.9544734954834,
+          82.4951171875
+        ],
+        [
+          512.9544734954834,
+          174.9865665435791
+        ],
+        [
+          201.47800254821777,
+          174.9865665435791
+        ]
+      ]
+    },
+    {
+      "title": "8.1 Common Diseases in Humans",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          46.201171875,
+          227.05078125
+        ],
+        [
+          224.0275936126709,
+          227.05078125
+        ],
+        [
+          224.0275936126709,
+          241.1059513092041
+        ],
+        [
+          46.201171875,
+          241.1059513092041
+        ]
+      ]
+    },
+    {
+      "title": "Column-I Column-II",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          61.520002365112305,
+          337.548828125
+        ],
+        [
+          231.0634822845459,
+          337.548828125
+        ],
+        [
+          231.0634822845459,
+          348.52019691467285
+        ],
+        [
+          61.520002365112305,
+          348.52019691467285
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          180.908203125,
+          334.89990234375
+        ],
+        [
+          228.779296875,
+          334.89990234375
+        ],
+        [
+          228.779296875,
+          343.22509765625
+        ],
+        [
+          180.908203125,
+          343.22509765625
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          329.8095703125,
+          262.24365234375
+        ],
+        [
+          369.3310546875,
+          262.24365234375
+        ],
+        [
+          369.3310546875,
+          270.56884765625
+        ],
+        [
+          329.8095703125,
+          270.56884765625
+        ]
+      ]
+    },
+    {
+      "title": "Column I Column II",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          328.45697593688965,
+          265.3552188873291
+        ],
+        [
+          479.8330135345459,
+          265.3552188873291
+        ],
+        [
+          479.8330135345459,
+          276.62353515625
+        ],
+        [
+          328.45697593688965,
+          276.62353515625
+        ]
+      ]
+    },
+    {
+      "title": "8.2 Immunity",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          295.2978515625,
+          624.6309909820557
+        ],
+        [
+          372.7380123138428,
+          624.6309909820557
+        ],
+        [
+          372.7380123138428,
+          640.283203125
+        ],
+        [
+          295.2978515625,
+          640.283203125
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          238.2421875,
+          303.86962890625
+        ],
+        [
+          278.3203125,
+          303.86962890625
+        ],
+        [
+          278.3203125,
+          313.70849609375
+        ],
+        [
+          238.2421875,
+          313.70849609375
+        ]
+      ]
+    },
+    {
+      "title": "8.3 AIDS",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          43.41796875,
+          324.30419921875
+        ],
+        [
+          99.08203125,
+          324.30419921875
+        ],
+        [
+          99.08203125,
+          339.5219974517822
+        ],
+        [
+          43.41796875,
+          339.5219974517822
+        ]
+      ]
+    },
+    {
+      "title": "8.4 Cancer",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          296.1328125,
+          211.9140625
+        ],
+        [
+          359.6099910736084,
+          211.9140625
+        ],
+        [
+          359.6099910736084,
+          224.8649845123291
+        ],
+        [
+          296.1328125,
+          224.8649845123291
+        ]
+      ]
+    },
+    {
+      "title": "8.5 Drugs and Alcohol Abuse",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          43.974609375,
+          179.74853515625
+        ],
+        [
+          200.947265625,
+          179.74853515625
+        ],
+        [
+          200.947265625,
+          194.1509952545166
+        ],
+        [
+          43.974609375,
+          194.1509952545166
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          256.0546875,
+          191.85791015625
+        ],
+        [
+          311.9480037689209,
+          191.85791015625
+        ],
+        [
+          311.9480037689209,
+          202.79094886779785
+        ],
+        [
+          256.0546875,
+          202.79094886779785
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          194.82421875,
+          384.2364444732666
+        ],
+        [
+          373.1297359466553,
+          384.2364444732666
+        ],
+        [
+          373.1297359466553,
+          403.6514530181885
+        ],
+        [
+          194.82421875,
+          403.6514530181885
+        ]
+      ]
+    },
+    {
+      "title": "33. (a)",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          40.9130859375,
+          516.54052734375
+        ],
+        [
+          73.64999961853027,
+          516.54052734375
+        ],
+        [
+          73.64999961853027,
+          528.2212162017822
+        ],
+        [
+          40.9130859375,
+          528.2212162017822
+        ]
+      ]
+    },
+    {
+      "title": "35. (a)",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          41.19140625,
+          643.68896484375
+        ],
+        [
+          73.64989280700684,
+          643.68896484375
+        ],
+        [
+          73.64989280700684,
+          655.6102085113525
+        ],
+        [
+          41.19140625,
+          655.6102085113525
+        ]
+      ]
+    },
+    {
+      "title": "44. (b)",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          40.9130859375,
+          167.2607421875
+        ],
+        [
+          74.36400413513184,
+          167.2607421875
+        ],
+        [
+          74.36400413513184,
+          178.83916664123535
+        ],
+        [
+          40.9130859375,
+          178.83916664123535
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          211.859375,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          211.859375,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          424
+        ],
+        [
+          "Line",
+          85
+        ],
+        [
+          "ListItem",
+          76
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "SectionHeader",
+          6
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          476
+        ],
+        [
+          "Line",
+          105
+        ],
+        [
+          "TableCell",
+          72
+        ],
+        [
+          "ListItem",
+          62
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Table",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          535
+        ],
+        [
+          "Line",
+          102
+        ],
+        [
+          "ListItem",
+          20
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          471
+        ],
+        [
+          "Line",
+          106
+        ],
+        [
+          "ListItem",
+          94
+        ],
+        [
+          "ListGroup",
+          14
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          439
+        ],
+        [
+          "Line",
+          104
+        ],
+        [
+          "ListItem",
+          85
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          405
+        ],
+        [
+          "Line",
+          96
+        ],
+        [
+          "ListItem",
+          68
+        ],
+        [
+          "TableCell",
+          48
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          706
+        ],
+        [
+          "TableCell",
+          220
+        ],
+        [
+          "Line",
+          79
+        ],
+        [
+          "ListItem",
+          34
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          339
+        ],
+        [
+          "Line",
+          105
+        ],
+        [
+          "ListItem",
+          18
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          344
+        ],
+        [
+          "Line",
+          107
+        ],
+        [
+          "ListItem",
+          15
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          300
+        ],
+        [
+          "Line",
+          104
+        ],
+        [
+          "ListItem",
+          13
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          120
+        ],
+        [
+          "Line",
+          108
+        ],
+        [
+          "ListItem",
+          17
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          303
+        ],
+        [
+          "Line",
+          105
+        ],
+        [
+          "ListItem",
+          18
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          287
+        ],
+        [
+          "Line",
+          106
+        ],
+        [
+          "ListItem",
+          14
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 13,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\30_Human_Health_andDiseases"
+}

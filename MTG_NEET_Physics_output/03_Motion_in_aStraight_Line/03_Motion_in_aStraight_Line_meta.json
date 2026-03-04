@@ -1,0 +1,615 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Motion in a\nStraight Line",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          248.818359375,
+          102.9296875
+        ],
+        [
+          456.600790513834,
+          102.9296875
+        ],
+        [
+          456.600790513834,
+          192.236328125
+        ],
+        [
+          248.818359375,
+          192.236328125
+        ]
+      ]
+    },
+    {
+      "title": "3.3 Average Velocity and Average Speed",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.41796875,
+          243.32275390625
+        ],
+        [
+          258.3399209486166,
+          243.32275390625
+        ],
+        [
+          258.3399209486166,
+          259.21630859375
+        ],
+        [
+          43.41796875,
+          259.21630859375
+        ]
+      ]
+    },
+    {
+      "title": "3.4 Instantaneous Velocity and Speed",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          294.462890625,
+          274.35302734375
+        ],
+        [
+          494.901185770751,
+          274.35302734375
+        ],
+        [
+          494.901185770751,
+          289.593417231365
+        ],
+        [
+          294.462890625,
+          288.8431752178122
+        ]
+      ]
+    },
+    {
+      "title": "3.5 Acceleration",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          44.53125,
+          568.00537109375
+        ],
+        [
+          138.1818181818182,
+          568.00537109375
+        ],
+        [
+          138.1818181818182,
+          582.38525390625
+        ],
+        [
+          44.53125,
+          582.38525390625
+        ]
+      ]
+    },
+    {
+      "title": "3.6 Kinematic Equations for\nUniformly",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          296.6403162055336,
+          611.14501953125
+        ],
+        [
+          528.695652173913,
+          611.14501953125
+        ],
+        [
+          528.695652173913,
+          630.06591796875
+        ],
+        [
+          296.6403162055336,
+          630.06591796875
+        ]
+      ]
+    },
+    {
+      "title": "(1988)",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          242.138671875,
+          366.1181026137464
+        ],
+        [
+          280.8695652173913,
+          366.1181026137464
+        ],
+        [
+          280.8695652173913,
+          377.28271484375
+        ],
+        [
+          242.138671875,
+          377.28271484375
+        ]
+      ]
+    },
+    {
+      "title": "3.7 Relative Velocity",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          295.2978515625,
+          65.46630859375
+        ],
+        [
+          408.5375494071146,
+          65.46630859375
+        ],
+        [
+          408.5375494071146,
+          78.7754114230397
+        ],
+        [
+          295.2978515625,
+          78.7754114230397
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          253.5498046875,
+          397.3388671875
+        ],
+        [
+          312.4110671936759,
+          397.3388671875
+        ],
+        [
+          312.4110671936759,
+          407.9345703125
+        ],
+        [
+          253.5498046875,
+          407.9345703125
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          194.82421875,
+          507.45849609375
+        ],
+        [
+          375.17578125,
+          507.45849609375
+        ],
+        [
+          375.17578125,
+          527.89306640625
+        ],
+        [
+          194.82421875,
+          527.89306640625
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          211.859375,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          211.859375,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          134
+        ],
+        [
+          "Line",
+          83
+        ],
+        [
+          "ListItem",
+          53
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          220
+        ],
+        [
+          "Line",
+          108
+        ],
+        [
+          "ListItem",
+          53
+        ],
+        [
+          "Text",
+          16
+        ],
+        [
+          "PageHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          191
+        ],
+        [
+          "Line",
+          122
+        ],
+        [
+          "ListItem",
+          71
+        ],
+        [
+          "TableCell",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Form",
+          1
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          181
+        ],
+        [
+          "Line",
+          125
+        ],
+        [
+          "ListItem",
+          40
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Equation",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          74
+        ],
+        [
+          "Span",
+          67
+        ],
+        [
+          "Equation",
+          32
+        ],
+        [
+          "Text",
+          27
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          117
+        ],
+        [
+          "Line",
+          83
+        ],
+        [
+          "Equation",
+          30
+        ],
+        [
+          "Text",
+          29
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          100
+        ],
+        [
+          "Span",
+          85
+        ],
+        [
+          "Text",
+          29
+        ],
+        [
+          "Equation",
+          27
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Picture",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          132
+        ],
+        [
+          "Line",
+          114
+        ],
+        [
+          "Text",
+          35
+        ],
+        [
+          "Equation",
+          23
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\03_Motion_in_aStraight_Line"
+}

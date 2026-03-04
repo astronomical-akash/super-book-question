@@ -1,0 +1,994 @@
+{
+  "metadata": {
+    "subject": "Biology",
+    "chapter": "BiologicalClassification",
+    "chapter_number": "02",
+    "source_book": "MTG NEET Biology",
+    "section": "2.2 Kingdom Protista",
+    "total_questions": 20,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T08:53:13.700592"
+  },
+  "questions": [
+    {
+      "id": "q56",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following organisms are known as chief producers in the oceans?",
+      "question_latex": "Which of the following organisms are known as chief producers in the oceans?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dinoflagellates",
+          "latex": "Dinoflagellates",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Diatoms",
+          "latex": "Diatoms",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Cyanobacteria",
+          "latex": "Cyanobacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Euglenoids",
+          "latex": "Euglenoids",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2018"
+    },
+    {
+      "id": "q57",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Ciliates differ from all other protozoans in",
+      "question_latex": "Ciliates differ from all other protozoans in",
+      "options": [
+        {
+          "id": "a",
+          "text": "using flagella for locomotion",
+          "latex": "using flagella for locomotion",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "having a contractile vacuole for removing excess water",
+          "latex": "having a contractile vacuole for removing excess water",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "using pseudopodia for capturing prey",
+          "latex": "using pseudopodia for capturing prey",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "having two types of nuclei.",
+          "latex": "having two types of nuclei.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2018"
+    },
+    {
+      "id": "q58",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Select the wrong statement.",
+      "question_latex": "Select the wrong statement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The walls of diatoms are easily destructible.",
+          "latex": "The walls of diatoms are easily destructible.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "'Diatomaceous earth' is formed by the cell walls of diatoms.",
+          "latex": "'Diatomaceous earth' is formed by the cell walls of diatoms.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Diatoms are chief producers in the oceans.",
+          "latex": "Diatoms are chief producers in the oceans.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Diatoms are microscopic and float passively in water.",
+          "latex": "Diatoms are microscopic and float passively in water.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-II 2016"
+    },
+    {
+      "id": "q59",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Chrysophytes, Euglenoids, Dinoflagellates and Slime moulds are included in the Kingdom",
+      "question_latex": "Chrysophytes, Euglenoids, Dinoflagellates and Slime moulds are included in the Kingdom",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fungi",
+          "latex": "Fungi",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Animalia",
+          "latex": "Animalia",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Monera",
+          "latex": "Monera",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Protista.",
+          "latex": "Protista.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-I 2016"
+    },
+    {
+      "id": "q60",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In which group of organisms the cell walls form two thin overlapping shells which fit together?",
+      "question_latex": "In which group of organisms the cell walls form two thin overlapping shells which fit together?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Paramecium caudatum",
+          "latex": "$\\textit{Paramecium caudatum}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Escherichia coli",
+          "latex": "$\\textit{Escherichia coli}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Euglena viridis",
+          "latex": "$\\textit{Euglena viridis}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Amoeba proteus",
+          "latex": "$\\textit{Amoeba proteus}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2011"
+    },
+    {
+      "id": "q61",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following is a slime mould?",
+      "question_latex": "Which one of the following is a slime mould?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Physarum",
+          "latex": "$\\textit{Physarum}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Thiobacillus",
+          "latex": "$\\textit{Thiobacillus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Anabaena",
+          "latex": "$\\textit{Anabaena}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Rhizopus",
+          "latex": "$\\textit{Rhizopus}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007"
+    },
+    {
+      "id": "q62",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Auxospores and hormogonia are formed, respectively, by",
+      "question_latex": "Auxospores and hormogonia are formed, respectively, by",
+      "options": [
+        {
+          "id": "a",
+          "text": "some diatoms and several cyanobacteria",
+          "latex": "some diatoms and several cyanobacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "some cyanobacteria and many diatoms",
+          "latex": "some cyanobacteria and many diatoms",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "several cyanobacteria and several diatoms",
+          "latex": "several cyanobacteria and several diatoms",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "several diatoms and a few cyanobacteria.",
+          "latex": "several diatoms and a few cyanobacteria.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2005"
+    },
+    {
+      "id": "q63",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "When a fresh-water protozoan possessing a contractile vacuole, is placed in a glass containing marine water, the vacuole will",
+      "question_latex": "When a fresh-water protozoan possessing a contractile vacuole, is placed in a glass containing marine water, the vacuole will",
+      "options": [
+        {
+          "id": "a",
+          "text": "increase in number",
+          "latex": "increase in number",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "disappear",
+          "latex": "disappear",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "increase in size",
+          "latex": "increase in size",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "decrease in size.",
+          "latex": "decrease in size.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2004"
+    },
+    {
+      "id": "q64",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The chief advantage of encystment of an Amoeba is",
+      "question_latex": "The chief advantage of encystment of an $\\textit{Amoeba}$ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "the ability to survive during adverse physical conditions",
+          "latex": "the ability to survive during adverse physical conditions",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "the ability to live for sometime without ingesting food",
+          "latex": "the ability to live for sometime without ingesting food",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "protection from parasites and predators",
+          "latex": "protection from parasites and predators",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "the chance to get rid of accumulated waste products.",
+          "latex": "the chance to get rid of accumulated waste products.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q65",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In which of the following animals dimorphic nucleus is found?",
+      "question_latex": "In which of the following animals dimorphic nucleus is found?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Amoeba proteus",
+          "latex": "$\\textit{Amoeba proteus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Trypanosoma gambiense",
+          "latex": "$\\textit{Trypanosoma gambiense}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Plasmodium vivax",
+          "latex": "$\\textit{Plasmodium vivax}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Paramecium caudatum",
+          "latex": "$\\textit{Paramecium caudatum}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2002"
+    },
+    {
+      "id": "q66",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In protozoa like Amoeba and Paramecium, the organ for osmoregulation is",
+      "question_latex": "In protozoa like $\\textit{Amoeba}$ and $\\textit{Paramecium}$, the organ for osmoregulation is",
+      "options": [
+        {
+          "id": "a",
+          "text": "contractile vacuole",
+          "latex": "contractile vacuole",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "mitochondria",
+          "latex": "mitochondria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "nucleus",
+          "latex": "nucleus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "food vacuole.",
+          "latex": "food vacuole.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2002"
+    },
+    {
+      "id": "q67",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following organisms possesses characteristics of a plant and an animal?",
+      "question_latex": "Which of the following organisms possesses characteristics of a plant and an animal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Euglena",
+          "latex": "$\\textit{Euglena}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Paramecium",
+          "latex": "$\\textit{Paramecium}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Bacteria",
+          "latex": "Bacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Mycoplasma",
+          "latex": "Mycoplasma",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q68",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The function of contractile vacuole, in protozoa, is",
+      "question_latex": "The function of contractile vacuole, in protozoa, is",
+      "options": [
+        {
+          "id": "a",
+          "text": "osmoregulation",
+          "latex": "osmoregulation",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "reproduction",
+          "latex": "reproduction",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "locomotion",
+          "latex": "locomotion",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "digestion of food.",
+          "latex": "digestion of food.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q69",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The protists have",
+      "question_latex": "The protists have",
+      "options": [
+        {
+          "id": "a",
+          "text": "only free nucleic acid aggregates",
+          "latex": "only free nucleic acid aggregates",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "membrane bound nucleoproteins lying embedded in the cytoplasm",
+          "latex": "membrane bound nucleoproteins lying embedded in the cytoplasm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "gene containing nucleoproteins condensed together in loose mass",
+          "latex": "gene containing nucleoproteins condensed together in loose mass",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "nucleoprotein in direct contact with the rest of the cell substance.",
+          "latex": "nucleoprotein in direct contact with the rest of the cell substance.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q70",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In Amoeba and Paramecium osmoregulation occurs through",
+      "question_latex": "In $\\textit{Amoeba}$ and $\\textit{Paramecium}$ osmoregulation occurs through",
+      "options": [
+        {
+          "id": "a",
+          "text": "pseudopodia",
+          "latex": "pseudopodia",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "nucleus",
+          "latex": "nucleus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "contractile vacuole",
+          "latex": "contractile vacuole",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "general surface.",
+          "latex": "general surface.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q71",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Plasmodium, the malarial parasite, belongs to class",
+      "question_latex": "$\\textit{Plasmodium}$, the malarial parasite, belongs to class",
+      "options": [
+        {
+          "id": "a",
+          "text": "sarcodina",
+          "latex": "sarcodina",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "ciliata",
+          "latex": "ciliata",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "sporozoa",
+          "latex": "sporozoa",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "dinophyceae.",
+          "latex": "dinophyceae.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1990"
+    },
+    {
+      "id": "q72",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which is true about Trypanosoma?",
+      "question_latex": "Which is true about $\\textit{Trypanosoma}$?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Polymorphic",
+          "latex": "Polymorphic",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Monogenetic",
+          "latex": "Monogenetic",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Facultative parasite",
+          "latex": "Facultative parasite",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Non-pathogenic",
+          "latex": "Non-pathogenic",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1990"
+    },
+    {
+      "id": "q73",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Genetic information in Paramecium is contained in",
+      "question_latex": "Genetic information in $\\textit{Paramecium}$ is contained in",
+      "options": [
+        {
+          "id": "a",
+          "text": "micronucleus",
+          "latex": "micronucleus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "macronucleus",
+          "latex": "macronucleus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "both micronucleus and macronucleus",
+          "latex": "both micronucleus and macronucleus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "mitochondria.",
+          "latex": "mitochondria.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1990"
+    },
+    {
+      "id": "q74",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Trypanosoma belongs to Class",
+      "question_latex": "$\\textit{Trypanosoma}$ belongs to Class",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sarcodina",
+          "latex": "Sarcodina",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Zooflagellata",
+          "latex": "Zooflagellata",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Ciliata",
+          "latex": "Ciliata",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Sporozoa.",
+          "latex": "Sporozoa.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1989"
+    },
+    {
+      "id": "q75",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following statements is incorrect?",
+      "question_latex": "Which of the following statements is incorrect?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yeasts have filamentous bodies with long thread like hyphae.",
+          "latex": "Yeasts have filamentous bodies with long thread like hyphae.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Morels and truffles are edible delicacies.",
+          "latex": "Morels and truffles are edible delicacies.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Claviceps is a source of many alkaloids and LSD.",
+          "latex": "$\\textit{Claviceps}$ is a source of many alkaloids and LSD.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Conidia are produced exogenously and ascospores endogenously.",
+          "latex": "Conidia are produced exogenously and ascospores endogenously.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2019"
+    }
+  ]
+}

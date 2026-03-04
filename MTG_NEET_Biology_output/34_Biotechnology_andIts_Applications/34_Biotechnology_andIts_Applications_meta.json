@@ -1,0 +1,492 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Biotechnology and \nIts Applications",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          200.390625,
+          83.251953125
+        ],
+        [
+          514.0011653900146,
+          83.251953125
+        ],
+        [
+          514.0011653900146,
+          175.5859375
+        ],
+        [
+          200.390625,
+          175.5859375
+        ]
+      ]
+    },
+    {
+      "title": "12.1 Biotechnological Applications in \nAgriculture",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          42.3046875,
+          227.05078125
+        ],
+        [
+          241.87039756774902,
+          227.05078125
+        ],
+        [
+          241.87039756774902,
+          254.296875
+        ],
+        [
+          42.3046875,
+          254.296875
+        ]
+      ]
+    },
+    {
+      "title": "12.2 Biotechnological Applications in \nMedicine",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          41.19140625,
+          189.208984375
+        ],
+        [
+          241.87039756774902,
+          189.208984375
+        ],
+        [
+          241.87039756774902,
+          217.1099796295166
+        ],
+        [
+          41.19140625,
+          217.1099796295166
+        ]
+      ]
+    },
+    {
+      "title": "Column-I Column-II",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          73.4765625,
+          247.4853515625
+        ],
+        [
+          231.05849266052246,
+          247.4853515625
+        ],
+        [
+          231.05849266052246,
+          259.05718421936035
+        ],
+        [
+          73.4765625,
+          259.05718421936035
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          181.46484375,
+          247.10693359375
+        ],
+        [
+          230.44921875,
+          247.10693359375
+        ],
+        [
+          230.44921875,
+          255.43212890625
+        ],
+        [
+          181.46484375,
+          255.43212890625
+        ]
+      ]
+    },
+    {
+      "title": "12.3 Transgenic Animals",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          43.41796875,
+          63.95263671875
+        ],
+        [
+          173.671875,
+          63.95263671875
+        ],
+        [
+          173.671875,
+          80.0729923248291
+        ],
+        [
+          43.41796875,
+          80.0729923248291
+        ]
+      ]
+    },
+    {
+      "title": "12.4 Ethical Issues",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          294.1845703125,
+          195.263671875
+        ],
+        [
+          396.0498046875,
+          195.263671875
+        ],
+        [
+          396.0498046875,
+          208.50701332092285
+        ],
+        [
+          294.1845703125,
+          208.50701332092285
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          252.4365234375,
+          618.6989994049072
+        ],
+        [
+          311.9480037689209,
+          618.6989994049072
+        ],
+        [
+          311.9480037689209,
+          628.6989994049072
+        ],
+        [
+          252.4365234375,
+          628.6989994049072
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          193.7109375,
+          71.83953285217285
+        ],
+        [
+          373.2547359466553,
+          71.83953285217285
+        ],
+        [
+          373.2547359466553,
+          91.2545108795166
+        ],
+        [
+          193.7109375,
+          91.2545108795166
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          351
+        ],
+        [
+          "Line",
+          79
+        ],
+        [
+          "ListItem",
+          65
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          386
+        ],
+        [
+          "Line",
+          99
+        ],
+        [
+          "ListItem",
+          69
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "PageHeader",
+          4
+        ],
+        [
+          "Text",
+          4
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          463
+        ],
+        [
+          "Line",
+          100
+        ],
+        [
+          "ListItem",
+          87
+        ],
+        [
+          "ListGroup",
+          10
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          521
+        ],
+        [
+          "Line",
+          86
+        ],
+        [
+          "ListItem",
+          62
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          343
+        ],
+        [
+          "Line",
+          108
+        ],
+        [
+          "ListItem",
+          19
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          328
+        ],
+        [
+          "Line",
+          117
+        ],
+        [
+          "ListItem",
+          18
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          300
+        ],
+        [
+          "Line",
+          117
+        ],
+        [
+          "ListItem",
+          17
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\34_Biotechnology_andIts_Applications"
+}

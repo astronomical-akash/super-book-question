@@ -1,0 +1,988 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Cell- The Unit of Life 8",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          90.05700492858887,
+          94.0473575592041
+        ],
+        [
+          514.3540706634521,
+          94.0473575592041
+        ],
+        [
+          514.3540706634521,
+          156.54546546936035
+        ],
+        [
+          90.05700492858887,
+          156.54546546936035
+        ]
+      ]
+    },
+    {
+      "title": "8.1 What is a Cell?",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          45.087890625,
+          226.67236328125
+        ],
+        [
+          148.6916103363037,
+          226.67236328125
+        ],
+        [
+          148.6916103363037,
+          241.35601234436035
+        ],
+        [
+          45.087890625,
+          241.35601234436035
+        ]
+      ]
+    },
+    {
+      "title": "8.2 Cell Theory",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.974609375,
+          688.720703125
+        ],
+        [
+          130.88361167907715,
+          688.720703125
+        ],
+        [
+          130.88361167907715,
+          703.9740085601807
+        ],
+        [
+          43.974609375,
+          703.9740085601807
+        ]
+      ]
+    },
+    {
+      "title": "8.3 An Overview of Cell",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          293.90625,
+          501.7822265625
+        ],
+        [
+          424.5419979095459,
+          501.7822265625
+        ],
+        [
+          424.5419979095459,
+          516.7219791412354
+        ],
+        [
+          293.90625,
+          516.7219791412354
+        ]
+      ]
+    },
+    {
+      "title": "8.4 Prokaryotic Cells",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          293.90625,
+          628.173828125
+        ],
+        [
+          412.866003036499,
+          628.173828125
+        ],
+        [
+          412.866003036499,
+          643.310546875
+        ],
+        [
+          293.90625,
+          643.310546875
+        ]
+      ]
+    },
+    {
+      "title": "8.5 Eukaryotic Cells",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          296.9677734375,
+          109.36279296875
+        ],
+        [
+          406.6259765625,
+          109.36279296875
+        ],
+        [
+          406.6259765625,
+          122.22900390625
+        ],
+        [
+          296.9677734375,
+          122.22900390625
+        ]
+      ]
+    },
+    {
+      "title": "Column-I Column-II",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          326.4697265625,
+          578.8932285308838
+        ],
+        [
+          466.9754390716553,
+          578.8932285308838
+        ],
+        [
+          466.9754390716553,
+          589.3932285308838
+        ],
+        [
+          326.4697265625,
+          589.3932285308838
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          416.0888671875,
+          580.11474609375
+        ],
+        [
+          470.0830078125,
+          580.11474609375
+        ],
+        [
+          470.0830078125,
+          588.43994140625
+        ],
+        [
+          416.0888671875,
+          588.43994140625
+        ]
+      ]
+    },
+    {
+      "title": "Column I Column II",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          321.73828125,
+          205.48095703125
+        ],
+        [
+          452.107458114624,
+          205.48095703125
+        ],
+        [
+          452.107458114624,
+          216.21819496154785
+        ],
+        [
+          321.73828125,
+          216.21819496154785
+        ]
+      ]
+    },
+    {
+      "title": "Components :",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          311.162109375,
+          161.58447265625
+        ],
+        [
+          370.7419185638428,
+          161.58447265625
+        ],
+        [
+          370.7419185638428,
+          173.3470401763916
+        ],
+        [
+          311.162109375,
+          173.3470401763916
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          195.8319911956787,
+          71.83953285217285
+        ],
+        [
+          374.0625,
+          71.83953285217285
+        ],
+        [
+          374.0625,
+          91.2545108795166
+        ],
+        [
+          195.8319911956787,
+          91.2545108795166
+        ]
+      ]
+    },
+    {
+      "title": "Angstrom = 0.0001mm",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          109.1015625,
+          634.60693359375
+        ],
+        [
+          209.296875,
+          634.60693359375
+        ],
+        [
+          209.296875,
+          645.6170749664307
+        ],
+        [
+          109.1015625,
+          645.6170749664307
+        ]
+      ]
+    },
+    {
+      "title": "77. (a)",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          41.19140625,
+          428.74755859375
+        ],
+        [
+          73.64989280700684,
+          428.74755859375
+        ],
+        [
+          73.64989280700684,
+          439.845178604126
+        ],
+        [
+          41.19140625,
+          439.845178604126
+        ]
+      ]
+    },
+    {
+      "title": "79. (b)",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          40.9130859375,
+          604.33349609375
+        ],
+        [
+          74.3638973236084,
+          604.33349609375
+        ],
+        [
+          74.3638973236084,
+          615.6682224273682
+        ],
+        [
+          40.9130859375,
+          615.6682224273682
+        ]
+      ]
+    },
+    {
+      "title": "122.(b)",
+      "heading_level": null,
+      "page_id": 14,
+      "polygon": [
+        [
+          40.634765625,
+          193.37158203125
+        ],
+        [
+          74.36400413513184,
+          193.37158203125
+        ],
+        [
+          74.36400413513184,
+          205.2982120513916
+        ],
+        [
+          40.634765625,
+          205.2982120513916
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          294
+        ],
+        [
+          "Line",
+          81
+        ],
+        [
+          "ListItem",
+          48
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          448
+        ],
+        [
+          "Line",
+          107
+        ],
+        [
+          "ListItem",
+          91
+        ],
+        [
+          "ListGroup",
+          10
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          485
+        ],
+        [
+          "Line",
+          110
+        ],
+        [
+          "ListItem",
+          99
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "ListGroup",
+          10
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          456
+        ],
+        [
+          "Line",
+          110
+        ],
+        [
+          "ListItem",
+          87
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          422
+        ],
+        [
+          "Line",
+          99
+        ],
+        [
+          "ListItem",
+          66
+        ],
+        [
+          "TableCell",
+          25
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          455
+        ],
+        [
+          "Line",
+          109
+        ],
+        [
+          "ListItem",
+          87
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Text",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          493
+        ],
+        [
+          "Line",
+          107
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "ListItem",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          888
+        ],
+        [
+          "Line",
+          87
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "ListItem",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          319
+        ],
+        [
+          "Line",
+          105
+        ],
+        [
+          "ListItem",
+          16
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          325
+        ],
+        [
+          "Line",
+          110
+        ],
+        [
+          "ListItem",
+          16
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          342
+        ],
+        [
+          "Line",
+          111
+        ],
+        [
+          "ListItem",
+          20
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          338
+        ],
+        [
+          "Line",
+          109
+        ],
+        [
+          "ListItem",
+          18
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          346
+        ],
+        [
+          "Line",
+          108
+        ],
+        [
+          "ListItem",
+          20
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 13,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          347
+        ],
+        [
+          "Line",
+          111
+        ],
+        [
+          "ListItem",
+          24
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Text",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 14,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          114
+        ],
+        [
+          "Line",
+          37
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 15,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\08_Cell-_The_Unit_of_Life"
+}

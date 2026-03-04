@@ -1,0 +1,2378 @@
+{
+  "metadata": {
+    "subject": "Biology",
+    "chapter": "BiologicalClassification",
+    "chapter_number": "02",
+    "source_book": "MTG NEET Biology",
+    "section": "2.1 Kingdom Monera",
+    "total_questions": 47,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T08:53:13.693403"
+  },
+  "questions": [
+    {
+      "id": "q9",
+      "type": "match_the_following",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Match the organisms in column-I with habitats in column-II. Select the correct answer from the options given below.",
+      "question_latex": "Match the organisms in column-I with habitats in column-II. Select the correct answer from the options given below.",
+      "columns": {
+        "list_1": [
+          {
+            "id": "A",
+            "text": "Halophiles"
+          },
+          {
+            "id": "B",
+            "text": "Thermoacidophiles"
+          },
+          {
+            "id": "C",
+            "text": "Methanogens"
+          },
+          {
+            "id": "D",
+            "text": "Cyanobacteria"
+          }
+        ],
+        "list_2": [
+          {
+            "id": "i",
+            "text": "Hot springs"
+          },
+          {
+            "id": "ii",
+            "text": "Aquatic environment"
+          },
+          {
+            "id": "iii",
+            "text": "Guts of ruminants"
+          },
+          {
+            "id": "iv",
+            "text": "Salty area"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "A-(iv), B-(i), C-(iii), D-(ii)",
+          "latex": "A-(iv), B-(i), C-(iii), D-(ii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "A-(i), B-(ii), C-(iii), D-(iv)",
+          "latex": "A-(i), B-(ii), C-(iii), D-(iv)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "A-(iii), B-(iv), C-(ii), D-(i)",
+          "latex": "A-(iii), B-(iv), C-(ii), D-(i)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A-(ii), B-(iv), C-(iii), D-(i)",
+          "latex": "A-(ii), B-(iv), C-(iii), D-(i)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Odisha NEET 2019"
+    },
+    {
+      "id": "q10",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following are found in extreme saline conditions?",
+      "question_latex": "Which of the following are found in extreme saline conditions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eubacteria",
+          "latex": "Eubacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Cyanobacteria",
+          "latex": "Cyanobacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Mycobacteria",
+          "latex": "Mycobacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Archaebacteria",
+          "latex": "Archaebacteria",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q11",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which among the following are the smallest living cells, known without a definite cell wall, pathogenic to plants as well as animals and can survive without oxygen?",
+      "question_latex": "Which among the following are the smallest living cells, known without a definite cell wall, pathogenic to plants as well as animals and can survive without oxygen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pseudomonas",
+          "latex": "$\\textit{Pseudomonas}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Mycoplasma",
+          "latex": "Mycoplasma",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Nostoc",
+          "latex": "$\\textit{Nostoc}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Bacillus",
+          "latex": "$\\textit{Bacillus}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q12",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following components provides sticky character to the bacterial cell?",
+      "question_latex": "Which of the following components provides sticky character to the bacterial cell?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nuclear membrane",
+          "latex": "Nuclear membrane",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Plasma membrane",
+          "latex": "Plasma membrane",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Glycocalyx",
+          "latex": "Glycocalyx",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Cell wall",
+          "latex": "Cell wall",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q13",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "DNA replication in bacteria occurs",
+      "question_latex": "DNA replication in bacteria occurs",
+      "options": [
+        {
+          "id": "a",
+          "text": "within nucleolus",
+          "latex": "within nucleolus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "prior to fission",
+          "latex": "prior to fission",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "just before transcription",
+          "latex": "just before transcription",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "during S phase.",
+          "latex": "during S phase.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q14",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Methanogens belong to",
+      "question_latex": "Methanogens belong to",
+      "options": [
+        {
+          "id": "a",
+          "text": "eubacteria",
+          "latex": "eubacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "archaebacteria",
+          "latex": "archaebacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "dinoflagellates",
+          "latex": "dinoflagellates",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "slime moulds.",
+          "latex": "slime moulds.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-II 2016"
+    },
+    {
+      "id": "q15",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The primitive prokaryotes responsible for the production of biogas from the dung of ruminant animals, include the",
+      "question_latex": "The primitive prokaryotes responsible for the production of biogas from the dung of ruminant animals, include the",
+      "options": [
+        {
+          "id": "a",
+          "text": "methanogens",
+          "latex": "methanogens",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "eubacteria",
+          "latex": "eubacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "halophiles",
+          "latex": "halophiles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "thermoacidophiles.",
+          "latex": "thermoacidophiles.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-I 2016"
+    },
+    {
+      "id": "q16",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Archaebacteria differ from eubacteria in",
+      "question_latex": "Archaebacteria differ from eubacteria in",
+      "options": [
+        {
+          "id": "a",
+          "text": "cell membrane structure",
+          "latex": "cell membrane structure",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "mode of nutrition",
+          "latex": "mode of nutrition",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "cell shape",
+          "latex": "cell shape",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "mode of reproduction.",
+          "latex": "mode of reproduction.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    },
+    {
+      "id": "q17",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following are likely to be present in deep sea water?",
+      "question_latex": "Which of the following are likely to be present in deep sea water?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Blue-green algae",
+          "latex": "Blue-green algae",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Saprophytic fungi",
+          "latex": "Saprophytic fungi",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Archaebacteria",
+          "latex": "Archaebacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Eubacteria",
+          "latex": "Eubacteria",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2013"
+    },
+    {
+      "id": "q18",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Pigment containing membranous extensions in some cyanobacteria are",
+      "question_latex": "Pigment containing membranous extensions in some cyanobacteria are",
+      "options": [
+        {
+          "id": "a",
+          "text": "pneumatophores",
+          "latex": "pneumatophores",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "chromatophores",
+          "latex": "chromatophores",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "heterocysts",
+          "latex": "heterocysts",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "basal bodies.",
+          "latex": "basal bodies.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2013"
+    },
+    {
+      "id": "q19",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The cyanobacteria are also referred to as",
+      "question_latex": "The cyanobacteria are also referred to as",
+      "options": [
+        {
+          "id": "a",
+          "text": "protists",
+          "latex": "protists",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "golden algae",
+          "latex": "golden algae",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "slime moulds",
+          "latex": "slime moulds",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "blue green algae.",
+          "latex": "blue green algae.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2012"
+    },
+    {
+      "id": "q20",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The most abundant prokaryotes helpful to humans in making curd from milk and in production of antibiotics are the ones categorisedas",
+      "question_latex": "The most abundant prokaryotes helpful to humans in making curd from milk and in production of antibiotics are the ones categorisedas",
+      "options": [
+        {
+          "id": "a",
+          "text": "cyanobacteria",
+          "latex": "cyanobacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "archaebacteria",
+          "latex": "archaebacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "chemosynthetic autotrophs",
+          "latex": "chemosynthetic autotrophs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "heterotrophic bacteria.",
+          "latex": "heterotrophic bacteria.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2012"
+    },
+    {
+      "id": "q21",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In eubacteria, a cellular component that resembles eukaryotic cell is",
+      "question_latex": "In eubacteria, a cellular component that resembles eukaryotic cell is",
+      "options": [
+        {
+          "id": "a",
+          "text": "plasma membrane",
+          "latex": "plasma membrane",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "nucleus",
+          "latex": "nucleus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "ribosomes",
+          "latex": "ribosomes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "cell wall.",
+          "latex": "cell wall.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2011"
+    },
+    {
+      "id": "q22",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Some hyperthermophilic organisms that grow in highly acidic (pH 2) habitats belong to the two groups",
+      "question_latex": "Some hyperthermophilic organisms that grow in highly acidic (pH 2) habitats belong to the two groups",
+      "options": [
+        {
+          "id": "a",
+          "text": "eubacteria and archaea",
+          "latex": "eubacteria and archaea",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "cyanobacteria and diatoms",
+          "latex": "cyanobacteria and diatoms",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "protists and mosses",
+          "latex": "protists and mosses",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "liverworts and yeasts.",
+          "latex": "liverworts and yeasts.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2010"
+    },
+    {
+      "id": "q23",
+      "type": "statement_based",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Select the correct combination of the statements (i-iv) regarding the characteristics of certain organisms.",
+      "question_latex": "Select the correct combination of the statements (i-iv) regarding the characteristics of certain organisms.",
+      "statements": [
+        {
+          "id": "i",
+          "text": "Methanogens are archaebacteria which produce methane in marshy areas.",
+          "latex": "Methanogens are archaebacteria which produce methane in marshy areas."
+        },
+        {
+          "id": "ii",
+          "text": "*Nostoc* is a filamentous blue-green alga which fixes atmospheric nitrogen.",
+          "latex": "$\\textit{Nostoc}$ is a filamentous blue-green alga which fixes atmospheric nitrogen."
+        },
+        {
+          "id": "iii",
+          "text": "Chemosynthetic autotrophic bacteria synthesize cellulose from glucose.",
+          "latex": "Chemosynthetic autotrophic bacteria synthesize cellulose from glucose."
+        },
+        {
+          "id": "iv",
+          "text": "Mycoplasma lack a cell wall and can survive without oxygen.",
+          "latex": "Mycoplasma lack a cell wall and can survive without oxygen."
+        }
+      ],
+      "sub_question": "The correct statements are",
+      "options": [
+        {
+          "id": "a",
+          "text": "(ii) and (iii)",
+          "latex": "(ii) and (iii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(i),(ii) and (iii)",
+          "latex": "(i),(ii) and (iii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(ii), (iii) and (iv)",
+          "latex": "(ii), (iii) and (iv)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(i), (ii) and (iv).",
+          "latex": "(i), (ii) and (iv).",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2010"
+    },
+    {
+      "id": "q24",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Bacterial leaf blight of rice is caused by a species",
+      "question_latex": "Bacterial leaf blight of rice is caused by a species",
+      "options": [
+        {
+          "id": "a",
+          "text": "*Alternaria*",
+          "latex": "$\\textit{Alternaria}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "*Erwinia*",
+          "latex": "$\\textit{Erwinia}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "*Xanthomonas*",
+          "latex": "$\\textit{Xanthomonas}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "*Pseudomonas*.",
+          "latex": "$\\textit{Pseudomonas}$.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q25",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Thermococcus, Methanococcus and Methanobacterium exemplify",
+      "question_latex": "$\\textit{Thermococcus}$, $\\textit{Methanococcus}$ and $\\textit{Methanobacterium}$ exemplify",
+      "options": [
+        {
+          "id": "a",
+          "text": "bacteria whose DNA is relaxed or positively supercoiled but which have a cytoskeleton as well as mitochondria",
+          "latex": "bacteria whose DNA is relaxed or positively supercoiled but which have a cytoskeleton as well as mitochondria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "bacteria that contain a cytoskeleton and ribosomes",
+          "latex": "bacteria that contain a cytoskeleton and ribosomes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "archaebacteria that contain protein homologous to eukaryotic core histones",
+          "latex": "archaebacteria that contain protein homologous to eukaryotic core histones",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "archaebacteria that lack any histones resembling those found in eukaryotes but whose DNA is negatively supercoiled.",
+          "latex": "archaebacteria that lack any histones resembling those found in eukaryotes but whose DNA is negatively supercoiled.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q26",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In the light of recent classification of living organisms into three domains of life (bacteria, archaea and eukarya), which one of the following statements is true about archaea?",
+      "question_latex": "In the light of recent classification of living organisms into three domains of life (bacteria, archaea and eukarya), which one of the following statements is true about archaea?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Archaea completely differ from both prokaryotes and eukaryotes.",
+          "latex": "Archaea completely differ from both prokaryotes and eukaryotes.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Archaea completely differ from prokaryotes.",
+          "latex": "Archaea completely differ from prokaryotes.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Archaea resemble eukarya in all respects.",
+          "latex": "Archaea resemble eukarya in all respects.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Archaea have some novel features that are absent in other prokaryotes and eukaryotes.",
+          "latex": "Archaea have some novel features that are absent in other prokaryotes and eukaryotes.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q27",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following statements about mycoplasma is wrong?",
+      "question_latex": "Which one of the following statements about mycoplasma is wrong?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They are pleomorphic.",
+          "latex": "They are pleomorphic.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "They are sensitive to penicillin.",
+          "latex": "They are sensitive to penicillin.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "They cause diseases in plants.",
+          "latex": "They cause diseases in plants.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "They are also called PPLO.",
+          "latex": "They are also called PPLO.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007"
+    },
+    {
+      "id": "q28",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Curing of tea leaves is brought about by the activity of",
+      "question_latex": "Curing of tea leaves is brought about by the activity of",
+      "options": [
+        {
+          "id": "a",
+          "text": "fungi",
+          "latex": "fungi",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "bacteria",
+          "latex": "bacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "mycorrhiza",
+          "latex": "mycorrhiza",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "viruses.",
+          "latex": "viruses.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2006"
+    },
+    {
+      "id": "q29",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "All of the following statements concerning the actinomycetous filamentous soil bacterium Frankia are correct except that Frankia",
+      "question_latex": "All of the following statements concerning the actinomycetous filamentous soil bacterium $\\textit{Frankia}$ are correct except that $\\textit{Frankia}$",
+      "options": [
+        {
+          "id": "a",
+          "text": "can induce root nodules on many plant species",
+          "latex": "can induce root nodules on many plant species",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "can fix nitrogen in the free-living state",
+          "latex": "can fix nitrogen in the free-living state",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "cannot fix specialized vesicles in which the nitrogenase is protected from oxygen by a chemical barrier involving triterpene hopanoids",
+          "latex": "cannot fix specialized vesicles in which the nitrogenase is protected from oxygen by a chemical barrier involving triterpene hopanoids",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "like Rhizobium, it usually infects its host plant through root hair deformation and stimulates cell proliferation in the host's cortex.",
+          "latex": "like $\\textit{Rhizobium}$, it usually infects its host plant through root hair deformation and stimulates cell proliferation in the host's cortex.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2005"
+    },
+    {
+      "id": "q30",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "For retting of jute the fermenting microbe used is",
+      "question_latex": "For retting of jute the fermenting microbe used is",
+      "options": [
+        {
+          "id": "a",
+          "text": "methanophilic bacteria",
+          "latex": "methanophilic bacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "butyric acid bacteria",
+          "latex": "butyric acid bacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Helicobacter pylori",
+          "latex": "$\\textit{Helicobacter pylori}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Streptococcus lactin.",
+          "latex": "$\\textit{Streptococcus lactin}$.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2005"
+    },
+    {
+      "id": "q31",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Basophilic prokaryotes",
+      "question_latex": "Basophilic prokaryotes",
+      "options": [
+        {
+          "id": "a",
+          "text": "grow and multiply in very deep marine sediments",
+          "latex": "grow and multiply in very deep marine sediments",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "occur in water containing high concentrations of barium hydroxide",
+          "latex": "occur in water containing high concentrations of barium hydroxide",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "readily grow and divide in sea water enriched in any soluble salt of barium",
+          "latex": "readily grow and divide in sea water enriched in any soluble salt of barium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "grow slowly in highly alkaline frozen lakes at high altitudes.",
+          "latex": "grow slowly in highly alkaline frozen lakes at high altitudes.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2005"
+    },
+    {
+      "id": "q32",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which statement is correct for bacterial transduction?",
+      "question_latex": "Which statement is correct for bacterial transduction?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Transfer of some genes from one bacteria to another bacteria through virus.",
+          "latex": "Transfer of some genes from one bacteria to another bacteria through virus.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Transfer of genes from one bacteria to another bacteria by conjugation.",
+          "latex": "Transfer of genes from one bacteria to another bacteria by conjugation.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Bacteria obtained its DNA directly from mother cell.",
+          "latex": "Bacteria obtained its DNA directly from mother cell.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Bacteria obtained DNA from other external source.",
+          "latex": "Bacteria obtained DNA from other external source.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2002"
+    },
+    {
+      "id": "q33",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In bacteria, plasmid is",
+      "question_latex": "In bacteria, plasmid is",
+      "options": [
+        {
+          "id": "a",
+          "text": "extra chromosomal material",
+          "latex": "extra chromosomal material",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "main DNA",
+          "latex": "main DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "non functional DNA",
+          "latex": "non functional DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "repetitive gene.",
+          "latex": "repetitive gene.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2002"
+    },
+    {
+      "id": "q34",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Organisms which obtain energy by the oxidation of reduced inorganic compounds are called",
+      "question_latex": "Organisms which obtain energy by the oxidation of reduced inorganic compounds are called",
+      "options": [
+        {
+          "id": "a",
+          "text": "photoautotrophs",
+          "latex": "photoautotrophs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "chemoautotrophs",
+          "latex": "chemoautotrophs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "saprozoic",
+          "latex": "saprozoic",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "coproheterotrophs.",
+          "latex": "coproheterotrophs.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2002"
+    },
+    {
+      "id": "q35",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "What is true for archaebacteria?",
+      "question_latex": "What is true for archaebacteria?",
+      "options": [
+        {
+          "id": "a",
+          "text": "All halophiles",
+          "latex": "All halophiles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "All photosynthetics",
+          "latex": "All photosynthetics",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "All fossils",
+          "latex": "All fossils",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Oldest living beings",
+          "latex": "Oldest living beings",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2001"
+    },
+    {
+      "id": "q36",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Difference in Gram positive and Gram negative bacteria is due to",
+      "question_latex": "Difference in Gram positive and Gram negative bacteria is due to",
+      "options": [
+        {
+          "id": "a",
+          "text": "cell wall",
+          "latex": "cell wall",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "cell membrane",
+          "latex": "cell membrane",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "ribosome",
+          "latex": "ribosome",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "cytoplasm.",
+          "latex": "cytoplasm.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2001"
+    },
+    {
+      "id": "q37",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Transfer of genetic information from one bacterium to another in the transduction process is through",
+      "question_latex": "Transfer of genetic information from one bacterium to another in the transduction process is through",
+      "options": [
+        {
+          "id": "a",
+          "text": "bacteriophages released from the donor bacterial strain",
+          "latex": "bacteriophages released from the donor bacterial strain",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "another bacterium having special organ for conjugation",
+          "latex": "another bacterium having special organ for conjugation",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "physical contact between donor and recipient strains",
+          "latex": "physical contact between donor and recipient strains",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "conjugation between opposite strain bacterium.",
+          "latex": "conjugation between opposite strain bacterium.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    },
+    {
+      "id": "q38",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A bacterium divides every 35 minutes. If a culture containing 105 cells per mL is grown for 175 minutes, what will be the cell concentration per mL after 175 minutes?",
+      "question_latex": "A bacterium divides every 35 minutes. If a culture containing $10^5$ cells per mL is grown for 175 minutes, what will be the cell concentration per mL after 175 minutes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "35 × 105 cells",
+          "latex": "$35 \\times 10^5$ cells",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "32 × 105 cells",
+          "latex": "$32 \\times 10^5$ cells",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "175 × 105 cells",
+          "latex": "$175 \\times 10^5$ cells",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "85 × 105 cells",
+          "latex": "$85 \\times 10^5$ cells",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    },
+    {
+      "id": "q39",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The DNA of E.coli is",
+      "question_latex": "The DNA of $\textit{E.coli}$ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "double stranded and linear",
+          "latex": "double stranded and linear",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "double stranded and circular",
+          "latex": "double stranded and circular",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "single stranded and linear",
+          "latex": "single stranded and linear",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "single stranded and circular.",
+          "latex": "single stranded and circular.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    },
+    {
+      "id": "q40",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The main role of bacteria in the carbon cycle involves",
+      "question_latex": "The main role of bacteria in the carbon cycle involves",
+      "options": [
+        {
+          "id": "a",
+          "text": "chemosynthesis",
+          "latex": "chemosynthesis",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "digestion or breakdown of organic compounds",
+          "latex": "digestion or breakdown of organic compounds",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "photosynthesis",
+          "latex": "photosynthesis",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "assimilation of nitrogenous compounds.",
+          "latex": "assimilation of nitrogenous compounds.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    },
+    {
+      "id": "q41",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A few organisms are known to grow and multiply at temperatures of 100-105o C. They belong to",
+      "question_latex": "A few organisms are known to grow and multiply at temperatures of $100-105^\\circ$ C. They belong to",
+      "options": [
+        {
+          "id": "a",
+          "text": "thermophilic sulphur bacteria",
+          "latex": "thermophilic sulphur bacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "hot spring blue-green algae",
+          "latex": "hot spring blue-green algae",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "methanogenic archaebacteria",
+          "latex": "methanogenic archaebacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "marine archaebacteria.",
+          "latex": "marine archaebacteria.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    },
+    {
+      "id": "q42",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The hereditary material present in the bacterium E.coli is",
+      "question_latex": "The hereditary material present in the bacterium $\textit{E.coli}$ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "single-stranded DNA",
+          "latex": "single-stranded DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "double-stranded DNA",
+          "latex": "double-stranded DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "DNA",
+          "latex": "DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "RNA.",
+          "latex": "RNA.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1997"
+    },
+    {
+      "id": "q43",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Azotobacter and Bacillus polymyxa are the examples of",
+      "question_latex": "$\textit{Azotobacter}$ and $\textit{Bacillus polymyxa}$ are the examples of",
+      "options": [
+        {
+          "id": "a",
+          "text": "pathogenic bacteria",
+          "latex": "pathogenic bacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "decomposers",
+          "latex": "decomposers",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "symbiotic N2 fixer",
+          "latex": "symbiotic N2 fixer",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "non-symbiotic N2 fixer.",
+          "latex": "non-symbiotic N2 fixer.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1996"
+    },
+    {
+      "id": "q44",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "What are the sex organs provided in some bacteria?",
+      "question_latex": "What are the sex organs provided in some bacteria?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sex pili",
+          "latex": "Sex pili",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Plasmid",
+          "latex": "Plasmid",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Circular DNA",
+          "latex": "Circular DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Gametes",
+          "latex": "Gametes",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1996"
+    },
+    {
+      "id": "q45",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which type of DNA is found in bacteria?",
+      "question_latex": "Which type of DNA is found in bacteria?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Circular free DNA",
+          "latex": "Circular free DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Membrane bound DNA",
+          "latex": "Membrane bound DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Straight DNA",
+          "latex": "Straight DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Helical DNA",
+          "latex": "Helical DNA",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1996"
+    },
+    {
+      "id": "q46",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A large number of organic compounds can be decomposed by",
+      "question_latex": "A large number of organic compounds can be decomposed by",
+      "options": [
+        {
+          "id": "a",
+          "text": "Azotobacter",
+          "latex": "$\textit{Azotobacter}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Chemolithotrophs",
+          "latex": "Chemolithotrophs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Mycoplasma",
+          "latex": "Mycoplasma",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Pseudomonas.",
+          "latex": "$\textit{Pseudomonas}$.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q47",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Many blue-green algae occur in thermal springs (hot-water springs). The temperature tolerance of these algae have been attributed to their",
+      "question_latex": "Many blue-green algae occur in thermal springs (hot-water springs). The temperature tolerance of these algae have been attributed to their",
+      "options": [
+        {
+          "id": "a",
+          "text": "mitochondrial structure",
+          "latex": "mitochondrial structure",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "importance of homopolar bonds in their proteins",
+          "latex": "importance of homopolar bonds in their proteins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "cell wall structure",
+          "latex": "cell wall structure",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "modern cell organization.",
+          "latex": "modern cell organization.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q48",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Organisms, which fix atmospheric nitrogen in the soil, fall under the category of",
+      "question_latex": "Organisms, which fix atmospheric nitrogen in the soil, fall under the category of",
+      "options": [
+        {
+          "id": "a",
+          "text": "bacteria",
+          "latex": "bacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "green algae",
+          "latex": "green algae",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "soil fungi",
+          "latex": "soil fungi",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "mosses.",
+          "latex": "mosses.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q49",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Transduction in bacteria is mediated by",
+      "question_latex": "Transduction in bacteria is mediated by",
+      "options": [
+        {
+          "id": "a",
+          "text": "plasmid vectors",
+          "latex": "plasmid vectors",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "phage vectors",
+          "latex": "phage vectors",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "cosmids",
+          "latex": "cosmids",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "F-factors.",
+          "latex": "F-factors.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q50",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Genophore/bacterial genome or nucleoid is made of",
+      "question_latex": "Genophore/bacterial genome or nucleoid is made of",
+      "options": [
+        {
+          "id": "a",
+          "text": "histones and non-histones",
+          "latex": "histones and non-histones",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "RNA and histones",
+          "latex": "RNA and histones",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "a single double stranded DNA",
+          "latex": "a single double stranded DNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "a single stranded DNA.",
+          "latex": "a single stranded DNA.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1993"
+    },
+    {
+      "id": "q51",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Escherichia coli is used extensively in biological research as it is",
+      "question_latex": "$\\textit{Escherichia coli}$ is used extensively in biological research as it is",
+      "options": [
+        {
+          "id": "a",
+          "text": "easily cultured",
+          "latex": "easily cultured",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "easily available",
+          "latex": "easily available",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "easy to handle",
+          "latex": "easy to handle",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "easily multiplied in host.",
+          "latex": "easily multiplied in host.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1993"
+    },
+    {
+      "id": "q52",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Bacteria lack alternation of generation because there is",
+      "question_latex": "Bacteria lack alternation of generation because there is",
+      "options": [
+        {
+          "id": "a",
+          "text": "neither syngamy nor reduction division",
+          "latex": "neither syngamy nor reduction division",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "distinct chromosomes are absent",
+          "latex": "distinct chromosomes are absent",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "no conjugation",
+          "latex": "no conjugation",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "no exchange of genetic material.",
+          "latex": "no exchange of genetic material.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1992, 1991"
+    },
+    {
+      "id": "q53",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Name the organisms which do not derive energy directly or indirectly from sun.",
+      "question_latex": "Name the organisms which do not derive energy directly or indirectly from sun.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chemosynthetic bacteria",
+          "latex": "Chemosynthetic bacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Pathogenic bacteria",
+          "latex": "Pathogenic bacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Symbiotic bacteria",
+          "latex": "Symbiotic bacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Mould",
+          "latex": "Mould",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q54",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The main difference in Gram (+)ve and Gram (–)ve bacteria resides in their",
+      "question_latex": "The main difference in Gram (+)ve and Gram (–)ve bacteria resides in their",
+      "options": [
+        {
+          "id": "a",
+          "text": "cell wall",
+          "latex": "cell wall",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "cell membrane",
+          "latex": "cell membrane",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "cytoplasm",
+          "latex": "cytoplasm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "flagella.",
+          "latex": "flagella.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1990"
+    },
+    {
+      "id": "q55",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one belongs to Monera?",
+      "question_latex": "Which one belongs to Monera?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Amoeba",
+          "latex": "$\\textit{Amoeba}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Escherichia",
+          "latex": "$\\textit{Escherichia}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Gelidium",
+          "latex": "$\\textit{Gelidium}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Spirogyra",
+          "latex": "$\\textit{Spirogyra}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1990"
+    }
+  ]
+}

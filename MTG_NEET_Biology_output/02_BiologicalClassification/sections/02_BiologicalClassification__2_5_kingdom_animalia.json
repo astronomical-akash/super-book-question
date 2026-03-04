@@ -1,0 +1,112 @@
+{
+  "metadata": {
+    "subject": "Biology",
+    "chapter": "BiologicalClassification",
+    "chapter_number": "02",
+    "source_book": "MTG NEET Biology",
+    "section": "2.5 Kingdom Animalia",
+    "total_questions": 2,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T08:53:13.707493"
+  },
+  "questions": [
+    {
+      "id": "q107",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following living organisms completely lacks a cell wall?",
+      "question_latex": "Which one of the following living organisms completely lacks a cell wall?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cyanobacteria",
+          "latex": "Cyanobacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Sea-fan (Gorgonia)",
+          "latex": "Sea-fan ($\\textit{Gorgonia}$)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Saccharomyces",
+          "latex": "$\\textit{Saccharomyces}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Blue-green algae",
+          "latex": "Blue-green algae",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    },
+    {
+      "id": "q108",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following is correct about viroids?",
+      "question_latex": "Which of the following is correct about viroids?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They have RNA with protein coat.",
+          "latex": "They have RNA with protein coat.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "They have free RNA without protein coat.",
+          "latex": "They have free RNA without protein coat.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "They have DNA with protein coat.",
+          "latex": "They have DNA with protein coat.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "They have free DNA without protein coat.",
+          "latex": "They have free DNA without protein coat.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2020"
+    }
+  ]
+}

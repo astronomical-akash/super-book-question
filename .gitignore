@@ -1,0 +1,44 @@
+# Environment & secrets
+.env
+*.env
+
+# Python virtual environment
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Large binary & media files
+*.pdf
+*.jpeg
+*.jpg
+*.png
+*.gif
+*.webp
+*.svg
+
+# HC Verma folder (large, not needed for Streamlit app)
+==question==HC_Verma_IIT_JEE_Solutions_output/
+
+# Misc root files without names
+.json
+.txt
+
+# Large one-off files
+sample.tsx
+quiz_viewer.html
+
+# IDE / OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Streamlit local cache
+.streamlit/

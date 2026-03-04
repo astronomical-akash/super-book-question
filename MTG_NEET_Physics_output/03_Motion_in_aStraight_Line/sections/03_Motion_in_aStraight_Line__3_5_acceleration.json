@@ -1,0 +1,406 @@
+{
+  "metadata": {
+    "subject": "Physics",
+    "chapter": "Motion in aStraight Line",
+    "chapter_number": "03",
+    "source_book": "MTG NEET Physics",
+    "section": "3.5 Acceleration",
+    "total_questions": 8,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T09:22:08.935331"
+  },
+  "questions": [
+    {
+      "id": "q16",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A particle of unit mass undergoes one-dimensional motion such that its velocity varies according to v(x) = β x⁻²ⁿ , where β and n are constants and x is the position of the particle. The acceleration of the particle as a function of x, is given by",
+      "question_latex": "A particle of unit mass undergoes one-dimensional motion such that its velocity varies according to $v(x) = \\beta x^{-2n}$ , where $\\beta$ and n are constants and x is the position of the particle. The acceleration of the particle as a function of x, is given by",
+      "options": [
+        {
+          "id": "a",
+          "text": "-2β² x⁻²ⁿ⁺¹",
+          "latex": "$-2\\beta^2 x^{-2n+1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "-2nβ² e⁻⁴ⁿ⁺¹",
+          "latex": "$-2n\\beta^2 e^{-4n+1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "-2nβ² x⁻²ⁿ⁻¹",
+          "latex": "$-2n\\beta^2 x^{-2n-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "-2nβ² x⁻⁴ⁿ⁻¹",
+          "latex": "$-2n\\beta^2 x^{-4n-1}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015 Cancelled"
+    },
+    {
+      "id": "q17",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The motion of a particle along a straight line is described by equation x = 8 + 12t - t³ where x is in metre and t in second. The retardation of the particle when its velocity becomes zero is",
+      "question_latex": "The motion of a particle along a straight line is described by equation $x = 8 + 12t - t^3$ where x is in metre and $t$ in second. The retardation of the particle when its velocity becomes zero is",
+      "options": [
+        {
+          "id": "a",
+          "text": "24 m s⁻²",
+          "latex": "$24 \\text{ m s}^{-2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "zero",
+          "latex": "zero",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "6 m s⁻²",
+          "latex": "$6 \\text{ m s}^{-2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "12 m s⁻²",
+          "latex": "$12 \\text{ m s}^{-2}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q18",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A particle moves a distance x in time t according to equation x = (t + 5)⁻¹. The acceleration of particle is proportional to",
+      "question_latex": "A particle moves a distance x in time t according to equation $x = (t + 5)^{-1}$. The acceleration of particle is proportional to",
+      "options": [
+        {
+          "id": "a",
+          "text": "(velocity)³/²",
+          "latex": "$(velocity)^{3/2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(distance)²",
+          "latex": "$(distance)^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(distance)⁻²",
+          "latex": "$(distance)^{-2}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(velocity)²/³",
+          "latex": "$(velocity)^{2/3}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q19",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A particle moving along x-axis has acceleration f, at time t, given by f = f₀ ( 1 - t/T ) , where f₀ and T are constants. The particle at t = 0 has zero velocity. In the time interval between t = 0 and the instant when f = 0, the particle's velocity (vx) is",
+      "question_latex": "A particle moving along x-axis has acceleration f, at time t, given by $f = f_0 \\left( 1 - \\frac{t}{T} \\right)$ , where $f_0$ and T are constants. The particle at t = 0 has zero velocity. In the time interval between t = 0 and the instant when f = 0, the particle's velocity $(v_x)$ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1/2)f₀T²",
+          "latex": "$\\frac{1}{2}f_0T^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(1/2)f₀T",
+          "latex": "$\\frac{1}{2} f_0 T$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "f₀T",
+          "latex": "$f_0 T$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "None of these",
+          "latex": "None of these",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007"
+    },
+    {
+      "id": "q20",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Motion of a particle is given by equation s = (3t³ + 7t² + 14t + 8) m. The value of acceleration of the particle at t = 1 sec is",
+      "question_latex": "Motion of a particle is given by equation $s = (3t^3 + 7t^2 + 14t + 8)$ m. The value of acceleration of the particle at t = 1 sec is",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 m/s²",
+          "latex": "$10 \\text{ m/s}^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "32 m/s²",
+          "latex": "$32 \\text{ m/s}^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "23 m/s²",
+          "latex": "$23 \\text{ m/s}^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "16 m/s²",
+          "latex": "$16 \\text{ m/s}^2$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2000"
+    },
+    {
+      "id": "q21",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The position x of a particle varies with time, (t) as x = at² - bt³. The acceleration will be zero at time t is equal to",
+      "question_latex": "The position x of a particle varies with time, (t) as $x = at^2 - bt^3$. The acceleration will be zero at time t is equal to",
+      "options": [
+        {
+          "id": "a",
+          "text": "a/3b",
+          "latex": "$\\frac{a}{3b}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "zero",
+          "latex": "zero",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "2a/3b",
+          "latex": "$\\frac{2a}{3b}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "a/b",
+          "latex": "$\\frac{a}{b}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q22",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The acceleration of a particle is increasing linearly with time t as bt. The particle starts from origin with an initial velocity v₀. The distance travelled by the particle in time t will be",
+      "question_latex": "The acceleration of a particle is increasing linearly with time t as bt. The particle starts from origin with an initial velocity $v_0$. The distance travelled by the particle in time $t$ will be",
+      "options": [
+        {
+          "id": "a",
+          "text": "v₀t + (1/3)bt²",
+          "latex": "$v_0 t + \\frac{1}{3}bt^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "v₀t + (1/2)bt²",
+          "latex": "$v_0 t + \\frac{1}{2}bt^2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "v₀t + (1/6)bt³",
+          "latex": "$v_0 t + \\frac{1}{6} b t^3$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "v₀t + (1/3)bt³",
+          "latex": "$v_0 t + \\frac{1}{3} b t^3$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    },
+    {
+      "id": "q23",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A particle moves along a straight line such that its displacement at any time t is given by s = (t³ - 6t² + 3t + 4) metres. The velocity when the acceleration is zero is",
+      "question_latex": "A particle moves along a straight line such that its displacement at any time t is given by $s = (t^3 - 6t^2 + 3t + 4)$ metres. The velocity when the acceleration is zero is",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 m/s",
+          "latex": "3 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "42 m/s",
+          "latex": "42 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "-9 m/s",
+          "latex": "-9 m/s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "-15 m/s",
+          "latex": "-15 m/s",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    }
+  ]
+}

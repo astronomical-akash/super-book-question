@@ -1,0 +1,436 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Hydrogen 9",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          90.05700492858887,
+          94.0473575592041
+        ],
+        [
+          434.06354331970215,
+          94.0473575592041
+        ],
+        [
+          434.06354331970215,
+          150.04949378967285
+        ],
+        [
+          90.05700492858887,
+          150.04949378967285
+        ]
+      ]
+    },
+    {
+      "title": "9.1 Position of Hydrogen in the Periodic\n Table",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          41.52229881286621,
+          226.2939453125
+        ],
+        [
+          258.40912437438965,
+          226.2939453125
+        ],
+        [
+          258.40912437438965,
+          256.63701820373535
+        ],
+        [
+          41.52229881286621,
+          256.63701820373535
+        ]
+      ]
+    },
+    {
+      "title": "9.3 Preparation of Dihydrogen, H2",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.53125,
+          407.177734375
+        ],
+        [
+          228.71799278259277,
+          407.177734375
+        ],
+        [
+          228.71799278259277,
+          426.0786991119385
+        ],
+        [
+          44.53125,
+          426.0786991119385
+        ]
+      ]
+    },
+    {
+      "title": "9.4 Properties of Dihydrogen",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.41796875,
+          658.447265625
+        ],
+        [
+          204.00229454040527,
+          658.447265625
+        ],
+        [
+          204.00229454040527,
+          674.5290088653564
+        ],
+        [
+          43.41796875,
+          674.5290088653564
+        ]
+      ]
+    },
+    {
+      "title": "9.5 Hydrides",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          296.1328125,
+          287.21923828125
+        ],
+        [
+          371.8359375,
+          287.21923828125
+        ],
+        [
+          371.8359375,
+          300.8080081939697
+        ],
+        [
+          296.1328125,
+          300.8080081939697
+        ]
+      ]
+    },
+    {
+      "title": "9.6 Water",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          293.90625,
+          355.712890625
+        ],
+        [
+          357.512975692749,
+          355.712890625
+        ],
+        [
+          357.512975692749,
+          369.1199893951416
+        ],
+        [
+          293.90625,
+          369.1199893951416
+        ]
+      ]
+    },
+    {
+      "title": "9.7 Hydrogen Peroxide (H<sub>2</sub>O<sub>2</sub>)",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          44.53125,
+          64.70947265625
+        ],
+        [
+          208.18359375,
+          64.70947265625
+        ],
+        [
+          208.18359375,
+          80.60302734375
+        ],
+        [
+          44.53125,
+          80.60302734375
+        ]
+      ]
+    },
+    {
+      "title": "9.8 Heavy Water, D<sub>2</sub>O",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          296.689453125,
+          252.40478515625
+        ],
+        [
+          415.810546875,
+          252.40478515625
+        ],
+        [
+          415.810546875,
+          265.27099609375
+        ],
+        [
+          296.689453125,
+          265.27099609375
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          253.271484375,
+          439.64181994191676
+        ],
+        [
+          311.6600790513834,
+          439.64181994191676
+        ],
+        [
+          311.6600790513834,
+          449.560546875
+        ],
+        [
+          253.271484375,
+          449.560546875
+        ]
+      ]
+    },
+    {
+      "title": "12. (a)",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          41.30434782608695,
+          449.93896484375
+        ],
+        [
+          74.34782608695652,
+          449.93896484375
+        ],
+        [
+          74.34782608695652,
+          459.1481122942885
+        ],
+        [
+          41.30434782608695,
+          459.1481122942885
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          287
+        ],
+        [
+          "Line",
+          72
+        ],
+        [
+          "ListItem",
+          55
+        ],
+        [
+          "ListGroup",
+          10
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          6
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          164
+        ],
+        [
+          "Line",
+          137
+        ],
+        [
+          "ListItem",
+          66
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "Equation",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          74
+        ],
+        [
+          "Span",
+          64
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "Equation",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\09_Hydrogen"
+}

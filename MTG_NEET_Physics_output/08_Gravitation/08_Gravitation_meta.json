@@ -1,0 +1,841 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Gravitation",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          261.064453125,
+          110.498046875
+        ],
+        [
+          444.5849802371541,
+          110.498046875
+        ],
+        [
+          444.5849802371541,
+          140.771484375
+        ],
+        [
+          261.064453125,
+          140.771484375
+        ]
+      ]
+    },
+    {
+      "title": "8.2 Kepler's Laws",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          46.4794921875,
+          225.537109375
+        ],
+        [
+          147.2314453125,
+          225.537109375
+        ],
+        [
+          147.2314453125,
+          240.673828125
+        ],
+        [
+          46.4794921875,
+          240.673828125
+        ]
+      ]
+    },
+    {
+      "title": "8.3 Universal Law of Gravitation",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          296.6403162055336,
+          437.82958984375
+        ],
+        [
+          469.3675889328063,
+          437.82958984375
+        ],
+        [
+          469.3675889328063,
+          452.20947265625
+        ],
+        [
+          296.6403162055336,
+          452.20947265625
+        ]
+      ]
+    },
+    {
+      "title": "8.5 Acceleration due to Gravity of the Earth",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          294.462890625,
+          182.77587890625
+        ],
+        [
+          527.193675889328,
+          182.77587890625
+        ],
+        [
+          527.193675889328,
+          197.15576171875
+        ],
+        [
+          294.462890625,
+          197.15576171875
+        ]
+      ]
+    },
+    {
+      "title": "8.6 Acceleration due to Gravity Below and\nAbove the Surface of Earth",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          45.087890625,
+          305.0048828125
+        ],
+        [
+          278.6166007905138,
+          305.0048828125
+        ],
+        [
+          278.6166007905138,
+          333.85769603097776
+        ],
+        [
+          45.087890625,
+          333.85769603097776
+        ]
+      ]
+    },
+    {
+      "title": "8.7 Gravitational Potential Energy",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          294.462890625,
+          331.87255859375
+        ],
+        [
+          477.6284584980237,
+          331.87255859375
+        ],
+        [
+          477.6284584980237,
+          346.61181026137467
+        ],
+        [
+          294.462890625,
+          346.25244140625
+        ]
+      ]
+    },
+    {
+      "title": "8.8 Escape Speed",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          45.9228515625,
+          222.88818359375
+        ],
+        [
+          144.1897233201581,
+          222.88818359375
+        ],
+        [
+          144.1897233201581,
+          238.57696030977735
+        ],
+        [
+          45.9228515625,
+          237.26806640625
+        ]
+      ]
+    },
+    {
+      "title": "8.9 Earth Satellite",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          46.201171875,
+          65.8447265625
+        ],
+        [
+          147.509765625,
+          65.8447265625
+        ],
+        [
+          147.509765625,
+          79.4677734375
+        ],
+        [
+          46.201171875,
+          79.4677734375
+        ]
+      ]
+    },
+    {
+      "title": "8.10 Energy of an Orbiting Satellite",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          292.8853754940711,
+          225.91552734375
+        ],
+        [
+          478.3794466403162,
+          225.91552734375
+        ],
+        [
+          478.3794466403162,
+          240.29541015625
+        ],
+        [
+          292.8853754940711,
+          240.29541015625
+        ]
+      ]
+    },
+    {
+      "title": "Gravitation",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          40.634765625,
+          42.76123046875
+        ],
+        [
+          83.3596837944664,
+          42.76123046875
+        ],
+        [
+          83.3596837944664,
+          51.76669893514037
+        ],
+        [
+          40.634765625,
+          51.76669893514037
+        ]
+      ]
+    },
+    {
+      "title": "8.11 Geostationary and Polar Satellites",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          293.6363636363636,
+          65.46630859375
+        ],
+        [
+          498.193359375,
+          65.46630859375
+        ],
+        [
+          498.193359375,
+          79.84619140625
+        ],
+        [
+          293.6363636363636,
+          79.84619140625
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          254.1064453125,
+          187.6953125
+        ],
+        [
+          312.4110671936759,
+          187.6953125
+        ],
+        [
+          312.4110671936759,
+          198.291015625
+        ],
+        [
+          254.1064453125,
+          198.291015625
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          193.7109375,
+          324.6826171875
+        ],
+        [
+          374.74308300395256,
+          324.6826171875
+        ],
+        [
+          374.74308300395256,
+          344.3603515625
+        ],
+        [
+          193.7109375,
+          344.3603515625
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          154
+        ],
+        [
+          "Line",
+          83
+        ],
+        [
+          "ListItem",
+          41
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          167
+        ],
+        [
+          "Line",
+          101
+        ],
+        [
+          "ListItem",
+          54
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "Equation",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          158
+        ],
+        [
+          "Line",
+          92
+        ],
+        [
+          "ListItem",
+          55
+        ],
+        [
+          "Figure",
+          6
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          198
+        ],
+        [
+          "Line",
+          105
+        ],
+        [
+          "ListItem",
+          60
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          199
+        ],
+        [
+          "Line",
+          103
+        ],
+        [
+          "ListItem",
+          53
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Text",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          216
+        ],
+        [
+          "Span",
+          206
+        ],
+        [
+          "ListItem",
+          29
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "Equation",
+          5
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Picture",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          112
+        ],
+        [
+          "Line",
+          68
+        ],
+        [
+          "Text",
+          29
+        ],
+        [
+          "Equation",
+          16
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          77
+        ],
+        [
+          "Line",
+          59
+        ],
+        [
+          "Equation",
+          24
+        ],
+        [
+          "Text",
+          20
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          93
+        ],
+        [
+          "Span",
+          87
+        ],
+        [
+          "Text",
+          25
+        ],
+        [
+          "Equation",
+          24
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          89
+        ],
+        [
+          "Line",
+          88
+        ],
+        [
+          "Text",
+          24
+        ],
+        [
+          "Equation",
+          22
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          56
+        ],
+        [
+          "Line",
+          29
+        ],
+        [
+          "Equation",
+          13
+        ],
+        [
+          "Text",
+          13
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\08_Gravitation"
+}

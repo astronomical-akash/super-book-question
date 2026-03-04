@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "subject": "Biology",
+    "chapter": "BiologicalClassification",
+    "chapter_number": "02",
+    "source_book": "MTG NEET Biology",
+    "section": "2.4 Kingdom Plantae",
+    "total_questions": 5,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T08:53:13.706178"
+  },
+  "questions": [
+    {
+      "id": "q102",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Cell wall is absent in",
+      "question_latex": "Cell wall is absent in",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mycoplasma",
+          "latex": "Mycoplasma",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Nostoc",
+          "latex": "$\\textit{Nostoc}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Aspergillus",
+          "latex": "$\\textit{Aspergillus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Funaria.",
+          "latex": "$\\textit{Funaria}$.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015"
+    },
+    {
+      "id": "q103",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "True nucleus is absent in",
+      "question_latex": "True nucleus is absent in",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vaucheria",
+          "latex": "$\\textit{Vaucheria}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Volvox",
+          "latex": "$\\textit{Volvox}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Anabaena",
+          "latex": "$\\textit{Anabaena}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Mucor.",
+          "latex": "$\\textit{Mucor}$.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015 Cancelled"
+    },
+    {
+      "id": "q104",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Nuclear membrane is absent in",
+      "question_latex": "Nuclear membrane is absent in",
+      "options": [
+        {
+          "id": "a",
+          "text": "Penicillium",
+          "latex": "$\\textit{Penicillium}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Agaricus",
+          "latex": "$\\textit{Agaricus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Volvox",
+          "latex": "$\\textit{Volvox}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Nostoc.",
+          "latex": "$\\textit{Nostoc}$.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2012"
+    },
+    {
+      "id": "q105",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Absorptive heterotrophic nutrition is exhibited by",
+      "question_latex": "Absorptive heterotrophic nutrition is exhibited by",
+      "options": [
+        {
+          "id": "a",
+          "text": "algae",
+          "latex": "algae",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "fungi",
+          "latex": "fungi",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "bryophytes",
+          "latex": "bryophytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "pteridophytes.",
+          "latex": "pteridophytes.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1990"
+    },
+    {
+      "id": "q106",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Pick up the wrong statement.",
+      "question_latex": "Pick up the wrong statement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Some fungi are edible.",
+          "latex": "Some fungi are edible.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Nuclear membrane is present in Monera.",
+          "latex": "Nuclear membrane is present in Monera.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Cell wall is absent in Animalia.",
+          "latex": "Cell wall is absent in Animalia.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Protists have photosynthetic and heterotrophic modes of nutrition.",
+          "latex": "Protists have photosynthetic and heterotrophic modes of nutrition.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015"
+    }
+  ]
+}

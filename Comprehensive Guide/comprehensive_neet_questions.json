@@ -1,0 +1,945 @@
+{
+  "metadata": {
+    "subject": "Chemistry",
+    "chapters": ["Adsorption", "Surface Chemistry", "Kinetics"],
+    "total_questions": 15,
+    "schema_version": "2.0",
+    "features": ["latex_support", "image_support", "polymorphic_types"],
+    "question_types": [
+      "standard",
+      "assertion_reason",
+      "match_the_following",
+      "statement_based",
+      "diagram_based"
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Adsorption",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The correct option representing a Freundlich adsorption isotherm is",
+      "question_latex": "The correct option representing a Freundlich adsorption isotherm $\\frac{x}{m} = kp^{1/n}$ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "x/m = kp^0.3",
+          "latex": "$$\\frac{x}{m} = kp^{0.3}$$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "x/m = kp^2.5",
+          "latex": "$$\\frac{x}{m} = kp^{2.5}$$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "x/m = kp^-0.5",
+          "latex": "$$\\frac{x}{m} = kp^{-0.5}$$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "x/m = kp^-1",
+          "latex": "$$\\frac{x}{m} = kp^{-1}$$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "The Freundlich adsorption isotherm is represented by x/m = kp^(1/n), where 1/n is between 0 and 1. Among options, x/m = kp^0.3 fits this as 0.3 ∈ [0,1].",
+      "explanation_latex": "The Freundlich adsorption isotherm is represented by $\\frac{x}{m} = kp^{1/n}$, where $\\frac{1}{n}$ is between 0 and 1. Among options, $\\frac{x}{m} = kp^{0.3}$ fits as $0.3 \\in [0,1]$.",
+      "source": "Odisha NEET 2019"
+    },
+    {
+      "id": "q2",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Surface Chemistry",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following characteristics is associated with adsorption?",
+      "question_latex": "Which one of the following characteristics is associated with adsorption?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ΔG and ΔH are negative but ΔS is positive",
+          "latex": "$\\Delta G$ and $\\Delta H$ are negative but $\\Delta S$ is positive",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "ΔG and ΔS are negative but ΔH is positive",
+          "latex": "$\\Delta G$ and $\\Delta S$ are negative but $\\Delta H$ is positive",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "ΔG is negative but ΔH and ΔS are positive",
+          "latex": "$\\Delta G$ is negative but $\\Delta H$ and $\\Delta S$ are positive",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "ΔG, ΔH and ΔS all are negative",
+          "latex": "$\\Delta G$, $\\Delta H$, and $\\Delta S$ are all negative",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "Adsorption is spontaneous (ΔG < 0), exothermic (ΔH < 0), and reduces disorder (ΔS < 0). All three thermodynamic parameters are negative.",
+      "explanation_latex": "Adsorption is spontaneous ($\\Delta G < 0$), exothermic ($\\Delta H < 0$), and reduces disorder ($\\Delta S < 0$). All three thermodynamic parameters are negative.",
+      "source": "NEET-I 2016"
+    },
+    {
+      "id": "q3",
+      "type": "assertion_reason",
+      "subject": "Chemistry",
+      "chapter": "Adsorption",
+      "difficulty": "Hard",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Read the following Assertion and Reason carefully and select the correct option:",
+      "question_latex": "Read the following Assertion and Reason carefully and select the correct option:",
+      "assertion": "Adsorption is a spontaneous process and always decreases with increase in temperature.",
+      "assertion_latex": "Adsorption is a spontaneous process and always decreases with increase in temperature.",
+      "reason": "Adsorption is an exothermic process. When temperature increases, the equilibrium shifts towards desorption according to Le Chatelier's principle.",
+      "reason_latex": "Adsorption is an exothermic process. When temperature increases, the equilibrium shifts towards desorption according to Le Chatelier's principle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both A and R are true and R is the correct explanation of A",
+          "latex": "Both A and R are true and R is the correct explanation of A",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Both A and R are true but R is NOT the correct explanation of A",
+          "latex": "Both A and R are true but R is NOT the correct explanation of A",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "A is true but R is false",
+          "latex": "A is true but R is false",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A is false but R is true",
+          "latex": "A is false but R is true",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "Both statements are correct. Adsorption is spontaneous (ΔG < 0) and exothermic. The reason correctly explains why adsorption decreases with temperature - the exothermic process shifts towards desorption when heated.",
+      "explanation_latex": "Both statements are correct. Adsorption is spontaneous ($\\Delta G < 0$) and exothermic. The reason correctly explains why adsorption decreases with temperature - the exothermic process shifts towards desorption when heated.",
+      "source": "NEET 2018"
+    },
+    {
+      "id": "q4",
+      "type": "assertion_reason",
+      "subject": "Chemistry",
+      "chapter": "Surface Chemistry",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Read the following Assertion and Reason carefully:",
+      "question_latex": "Read the following Assertion and Reason carefully:",
+      "assertion": "Chemisorption requires activation energy while physical adsorption does not.",
+      "assertion_latex": "Chemisorption requires activation energy while physical adsorption does not.",
+      "reason": "In chemisorption, chemical bonds are formed between adsorbate and adsorbent, requiring energy to break existing bonds.",
+      "reason_latex": "In chemisorption, chemical bonds are formed between adsorbate and adsorbent, requiring energy to break existing bonds.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both A and R are true and R is the correct explanation of A",
+          "latex": "Both A and R are true and R is the correct explanation of A",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Both A and R are true but R is NOT the correct explanation of A",
+          "latex": "Both A and R are true but R is NOT the correct explanation of A",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "A is true but R is false",
+          "latex": "A is true but R is false",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A is false but R is true",
+          "latex": "A is false but R is true",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "Chemisorption involves bond formation and requires activation energy. Physical adsorption involves weak van der Waals forces and needs no activation energy. The reason correctly explains the assertion.",
+      "explanation_latex": "Chemisorption involves bond formation and requires activation energy. Physical adsorption involves weak van der Waals forces and needs no activation energy. The reason correctly explains the assertion.",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q5",
+      "type": "match_the_following",
+      "subject": "Chemistry",
+      "chapter": "Adsorption",
+      "difficulty": "Hard",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Match List-I with List-II and select the correct answer using the code given below:",
+      "question_latex": "Match List-I with List-II and select the correct answer using the code given below:",
+      "columns": {
+        "list_1": [
+          {
+            "id": "A",
+            "text": "Langmuir Isotherm",
+            "latex": "Langmuir Isotherm"
+          },
+          {
+            "id": "B",
+            "text": "Freundlich Isotherm",
+            "latex": "Freundlich Isotherm"
+          },
+          {
+            "id": "C",
+            "text": "Physical Adsorption",
+            "latex": "Physical Adsorption"
+          },
+          {
+            "id": "D",
+            "text": "Chemisorption",
+            "latex": "Chemisorption"
+          }
+        ],
+        "list_2": [
+          {
+            "id": "i",
+            "text": "ΔH = -200 to -400 kJ/mol, requires activation energy",
+            "latex": "$\\Delta H = -200$ to $-400$ kJ/mol, requires activation energy"
+          },
+          {
+            "id": "ii",
+            "text": "Monolayer adsorption, equivalent sites",
+            "latex": "Monolayer adsorption, equivalent sites"
+          },
+          {
+            "id": "iii",
+            "text": "x/m = kp^(1/n), multilayer adsorption",
+            "latex": "$\\frac{x}{m} = kp^{1/n}$, multilayer adsorption"
+          },
+          {
+            "id": "iv",
+            "text": "ΔH = -5 to -10 kJ/mol, reversible, no activation energy",
+            "latex": "$\\Delta H = -5$ to $-10$ kJ/mol, reversible, no activation energy"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "A-ii, B-iii, C-iv, D-i",
+          "latex": "A-ii, B-iii, C-iv, D-i",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "A-ii, B-iii, C-i, D-iv",
+          "latex": "A-ii, B-iii, C-i, D-iv",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "A-iii, B-ii, C-iv, D-i",
+          "latex": "A-iii, B-ii, C-iv, D-i",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A-iv, B-iii, C-ii, D-i",
+          "latex": "A-iv, B-iii, C-ii, D-i",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "Langmuir: monolayer with equivalent sites (ii). Freundlich: x/m = kp^(1/n) with multilayer (iii). Physical: weak forces, low ΔH, reversible (iv). Chemisorption: strong bonds, high ΔH, activation energy (i).",
+      "explanation_latex": "Langmuir: monolayer with equivalent sites (ii). Freundlich: $\\frac{x}{m} = kp^{1/n}$ with multilayer (iii). Physical: weak forces, low $\\Delta H$, reversible (iv). Chemisorption: strong bonds, high $\\Delta H$, activation energy (i).",
+      "source": "NEET 2019"
+    },
+    {
+      "id": "q6",
+      "type": "match_the_following",
+      "subject": "Chemistry",
+      "chapter": "Surface Chemistry",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Match List-I (Types of Colloids) with List-II (Examples):",
+      "question_latex": "Match List-I (Types of Colloids) with List-II (Examples):",
+      "columns": {
+        "list_1": [
+          {
+            "id": "A",
+            "text": "Sol",
+            "latex": "Sol"
+          },
+          {
+            "id": "B",
+            "text": "Gel",
+            "latex": "Gel"
+          },
+          {
+            "id": "C",
+            "text": "Emulsion",
+            "latex": "Emulsion"
+          },
+          {
+            "id": "D",
+            "text": "Foam",
+            "latex": "Foam"
+          }
+        ],
+        "list_2": [
+          {
+            "id": "i",
+            "text": "Milk",
+            "latex": "Milk"
+          },
+          {
+            "id": "ii",
+            "text": "Gold sol",
+            "latex": "Gold sol"
+          },
+          {
+            "id": "iii",
+            "text": "Soap bubble",
+            "latex": "Soap bubble"
+          },
+          {
+            "id": "iv",
+            "text": "Jelly",
+            "latex": "Jelly"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "A-ii, B-iv, C-i, D-iii",
+          "latex": "A-ii, B-iv, C-i, D-iii",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "A-i, B-iii, C-ii, D-iv",
+          "latex": "A-i, B-iii, C-ii, D-iv",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "A-iv, B-ii, C-i, D-iii",
+          "latex": "A-iv, B-ii, C-i, D-iii",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A-iii, B-i, C-iv, D-ii",
+          "latex": "A-iii, B-i, C-iv, D-ii",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "Sol: solid dispersed in liquid (gold sol). Gel: liquid dispersed in solid (jelly). Emulsion: liquid dispersed in liquid (milk). Foam: gas dispersed in liquid (soap bubble).",
+      "explanation_latex": "Sol: solid dispersed in liquid (gold sol). Gel: liquid dispersed in solid (jelly). Emulsion: liquid dispersed in liquid (milk). Foam: gas dispersed in liquid (soap bubble).",
+      "source": "NEET 2018"
+    },
+    {
+      "id": "q7",
+      "type": "statement_based",
+      "subject": "Chemistry",
+      "chapter": "Adsorption",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Read the following statements carefully:",
+      "question_latex": "Read the following statements carefully:",
+      "statements": [
+        {
+          "id": "I",
+          "text": "Adsorption is always spontaneous and exothermic in nature.",
+          "latex": "Adsorption is always spontaneous and exothermic in nature."
+        },
+        {
+          "id": "II",
+          "text": "Physical adsorption is reversible while chemisorption is irreversible.",
+          "latex": "Physical adsorption is reversible while chemisorption is irreversible."
+        },
+        {
+          "id": "III",
+          "text": "Entropy decreases during adsorption because molecules lose their freedom.",
+          "latex": "Entropy decreases during adsorption because molecules lose their freedom."
+        }
+      ],
+      "sub_question": "How many of the above statements are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only one",
+          "latex": "Only one",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Only two",
+          "latex": "Only two",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "All three",
+          "latex": "All three",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "None",
+          "latex": "None",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "All three statements are correct. (I) Adsorption is spontaneous (ΔG < 0) and exothermic. (II) Physical adsorption is reversible; chemisorption is usually irreversible. (III) Adsorption decreases disorder, so ΔS < 0.",
+      "explanation_latex": "All three statements are correct. (I) Adsorption is spontaneous ($\\Delta G < 0$) and exothermic. (II) Physical adsorption is reversible; chemisorption is usually irreversible. (III) Adsorption decreases disorder, so $\\Delta S < 0$.",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q8",
+      "type": "statement_based",
+      "subject": "Chemistry",
+      "chapter": "Kinetics",
+      "difficulty": "Hard",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Carefully read the following statements about reaction rates:",
+      "question_latex": "Carefully read the following statements about reaction rates:",
+      "statements": [
+        {
+          "id": "I",
+          "text": "The rate of reaction depends only on temperature and not on pressure.",
+          "latex": "The rate of reaction depends only on temperature and not on pressure."
+        },
+        {
+          "id": "II",
+          "text": "Activation energy is the minimum energy required for reactants to form products.",
+          "latex": "Activation energy is the minimum energy required for reactants to form products."
+        },
+        {
+          "id": "III",
+          "text": "A catalyst increases the activation energy of a reaction to speed it up.",
+          "latex": "A catalyst increases the activation energy of a reaction to speed it up."
+        },
+        {
+          "id": "IV",
+          "text": "The order of a reaction can be a fraction or zero.",
+          "latex": "The order of a reaction can be a fraction or zero."
+        }
+      ],
+      "sub_question": "Which of the following are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only II and IV",
+          "latex": "Only II and IV",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Only I and III",
+          "latex": "Only I and III",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Only II, III and IV",
+          "latex": "Only II, III and IV",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "All are correct",
+          "latex": "All are correct",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "(I) False - Rate depends on both T and P (concentration). (II) True - Definition of activation energy. (III) False - Catalyst decreases activation energy. (IV) True - Reaction order can be 0, 1, 2, or fractional.",
+      "explanation_latex": "(I) False - Rate depends on both $T$ and $P$ (concentration). (II) True - Definition of activation energy. (III) False - Catalyst decreases activation energy. (IV) True - Reaction order can be 0, 1, 2, or fractional.",
+      "source": "NEET 2016"
+    },
+    {
+      "id": "q9",
+      "type": "diagram_based",
+      "subject": "Chemistry",
+      "chapter": "Surface Chemistry",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "diagram",
+        "url": "/assets/images/chemistry/adsorption_isotherm_curves.png",
+        "alt_text": "Curves showing Langmuir and Freundlich adsorption isotherms comparison"
+      },
+      "question_text": "The figure shows two adsorption isotherms. Identify which is Langmuir and which is Freundlich:",
+      "question_latex": "The figure shows two adsorption isotherms. Identify which is Langmuir and which is Freundlich:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Curve A is Langmuir (plateau), Curve B is Freundlich (curved)",
+          "latex": "Curve A is Langmuir (plateau), Curve B is Freundlich (curved)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Curve A is Freundlich, Curve B is Langmuir",
+          "latex": "Curve A is Freundlich, Curve B is Langmuir",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Both curves are Langmuir isotherms",
+          "latex": "Both curves are Langmuir isotherms",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Both curves are Freundlich isotherms",
+          "latex": "Both curves are Freundlich isotherms",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "Langmuir isotherm shows a plateau (saturation) as pressure increases - all sites get filled. Freundlich isotherm is a smooth curve that continues to increase without clear saturation, following x/m = kp^(1/n).",
+      "explanation_latex": "Langmuir isotherm shows a plateau (saturation) as pressure increases - all sites get filled. Freundlich isotherm is a smooth curve that continues to increase without clear saturation, following $\\frac{x}{m} = kp^{1/n}$.",
+      "source": "NEET 2019"
+    },
+    {
+      "id": "q10",
+      "type": "diagram_based",
+      "subject": "Chemistry",
+      "chapter": "Surface Chemistry",
+      "difficulty": "Hard",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "diagram",
+        "url": "/assets/images/chemistry/micelle_structure.png",
+        "alt_text": "Cross-section diagram of micelle formation showing hydrophobic and hydrophilic parts"
+      },
+      "question_text": "The diagram shows a colloidal structure. Identify the labeled parts A, B, and C:",
+      "question_latex": "The diagram shows a colloidal structure. Identify the labeled parts A, B, and C:",
+      "options": [
+        {
+          "id": "a",
+          "text": "A-Hydrophobic tail (nonpolar), B-Hydrophilic head (polar), C-Water molecules",
+          "latex": "A-Hydrophobic tail (nonpolar), B-Hydrophilic head (polar), C-Water molecules",
+          "has_image": true,
+          "image": {
+            "type": "diagram",
+            "url": "/assets/images/chemistry/micelle_option_a.png",
+            "alt_text": "Diagram showing micelle structure with labeled hydrophobic and hydrophilic regions"
+          }
+        },
+        {
+          "id": "b",
+          "text": "A-Hydrophilic head, B-Hydrophobic tail, C-Water molecules",
+          "latex": "A-Hydrophilic head, B-Hydrophobic tail, C-Water molecules",
+          "has_image": true,
+          "image": {
+            "type": "diagram",
+            "url": "/assets/images/chemistry/micelle_option_b.png",
+            "alt_text": "Alternative micelle structure diagram"
+          }
+        },
+        {
+          "id": "c",
+          "text": "A-Water, B-Hydrophobic tail, C-Hydrophilic head",
+          "latex": "A-Water, B-Hydrophobic tail, C-Hydrophilic head",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A-Ionic core, B-Counterions, C-Water shell",
+          "latex": "A-Ionic core, B-Counterions, C-Water shell",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "In a micelle, hydrophobic (nonpolar) tails cluster together in the center, away from water. Hydrophilic (polar) heads face outward toward water molecules. This arrangement minimizes contact between nonpolar tails and water.",
+      "explanation_latex": "In a micelle, hydrophobic (nonpolar) tails cluster together in the center, away from water. Hydrophilic (polar) heads face outward toward water molecules. This arrangement minimizes contact between nonpolar tails and water.",
+      "source": "NEET 2018"
+    },
+    {
+      "id": "q11",
+      "type": "diagram_based",
+      "subject": "Chemistry",
+      "chapter": "Adsorption",
+      "difficulty": "Hard",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "diagram",
+        "url": "/assets/images/chemistry/energy_diagram_adsorption.png",
+        "alt_text": "Energy diagram comparing physical and chemical adsorption processes"
+      },
+      "question_text": "The diagram shows energy changes during adsorption. Identify which curve represents chemisorption (C) and which represents physical adsorption (P):",
+      "question_latex": "The diagram shows energy changes during adsorption. Identify which curve represents chemisorption (C) and which represents physical adsorption (P):",
+      "options": [
+        {
+          "id": "a",
+          "text": "Curve 1 is chemisorption (high activation energy, low heat), Curve 2 is physical adsorption",
+          "latex": "Curve 1 is chemisorption (high activation energy, low heat), Curve 2 is physical adsorption",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Curve 1 is chemisorption (high Ea, high ΔH), Curve 2 is physical adsorption (low Ea, low ΔH)",
+          "latex": "Curve 1 is chemisorption (high $E_a$, high $\\Delta H$), Curve 2 is physical adsorption (low $E_a$, low $\\Delta H$)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Curve 1 is physical adsorption, Curve 2 is chemisorption",
+          "latex": "Curve 1 is physical adsorption, Curve 2 is chemisorption",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Both curves represent the same process",
+          "latex": "Both curves represent the same process",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "Chemisorption has high activation energy (bonds must break), high enthalpy change (new bonds form), and is irreversible. Physical adsorption has low activation energy, low enthalpy (5-10 kJ/mol), and is reversible.",
+      "explanation_latex": "Chemisorption has high activation energy ($E_a$), high enthalpy change ($\\Delta H = -200$ to $-400$ kJ/mol), and is irreversible. Physical adsorption has low activation energy, low enthalpy ($\\Delta H = -5$ to $-10$ kJ/mol), and is reversible.",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q12",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Adsorption",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "graph",
+        "url": "/assets/images/chemistry/log_plot_freundlich.png",
+        "alt_text": "Log-log plot of adsorption showing linear relationship"
+      },
+      "question_text": "A plot of log(x/m) versus log P for the adsorption of a gas on a solid gives a straight line with slope equal to:",
+      "question_latex": "A plot of $\\log(x/m)$ versus $\\log P$ for the adsorption of a gas on a solid gives a straight line with slope equal to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "log k",
+          "latex": "$\\log k$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "-log k",
+          "latex": "$-\\log k$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "n",
+          "latex": "$n$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "1/n",
+          "latex": "$\\frac{1}{n}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "Freundlich equation: x/m = kp^(1/n). Taking log: log(x/m) = log k + (1/n) log P. This is linear with slope = 1/n and y-intercept = log k.",
+      "explanation_latex": "Freundlich equation: $\\frac{x}{m} = kp^{1/n}$. Taking log: $$\\log\\left(\\frac{x}{m}\\right) = \\log k + \\frac{1}{n} \\log P$$. This is linear with slope $= \\frac{1}{n}$ and y-intercept $= \\log k$.",
+      "source": "NEET 2006, 1994"
+    },
+    {
+      "id": "q13",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Surface Chemistry",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which is NOT correct regarding the adsorption of a gas on surface of a solid?",
+      "question_latex": "Which is NOT correct regarding the adsorption of a gas on surface of a solid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "On increasing temperature adsorption increases continuously",
+          "latex": "On increasing temperature adsorption increases continuously",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Enthalpy and entropy change is negative",
+          "latex": "Enthalpy and entropy change is negative ($\\Delta H < 0$, $\\Delta S < 0$)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Adsorption is more for some specific substance",
+          "latex": "Adsorption is more for some specific substance",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "It is a reversible reaction",
+          "latex": "It is a reversible reaction",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "Incorrect: Adsorption is exothermic and decreases with increasing temperature. The other statements are correct: (b) ΔH and ΔS are negative, (c) selectivity exists, (d) physical adsorption is reversible.",
+      "explanation_latex": "Incorrect: Adsorption is exothermic and decreases with increasing temperature. The other statements are correct: (b) $\\Delta H < 0$ and $\\Delta S < 0$, (c) selectivity exists, (d) physical adsorption is reversible.",
+      "source": "NEET 2001"
+    },
+    {
+      "id": "q14",
+      "type": "statement_based",
+      "subject": "Chemistry",
+      "chapter": "Adsorption",
+      "difficulty": "Hard",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Consider the following statements about colloids:",
+      "question_latex": "Consider the following statements about colloids:",
+      "statements": [
+        {
+          "id": "I",
+          "text": "Colloidal particles are larger than molecules but smaller than suspended particles.",
+          "latex": "Colloidal particles are larger than molecules but smaller than suspended particles."
+        },
+        {
+          "id": "II",
+          "text": "Colloidal solutions show the Tyndall effect due to scattering of light by colloidal particles.",
+          "latex": "Colloidal solutions show the Tyndall effect due to scattering of light by colloidal particles."
+        },
+        {
+          "id": "III",
+          "text": "Dialysis is the process of separating colloidal particles from dissolved ions.",
+          "latex": "Dialysis is the process of separating colloidal particles from dissolved ions."
+        },
+        {
+          "id": "IV",
+          "text": "Zeta potential is the electric potential between adsorbed layer and bulk liquid.",
+          "latex": "Zeta potential is the electric potential between adsorbed layer and bulk liquid."
+        }
+      ],
+      "sub_question": "Which of the above statements are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, II and III",
+          "latex": "I, II and III",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "II, III and IV",
+          "latex": "II, III and IV",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "All four",
+          "latex": "All four",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "I and II only",
+          "latex": "I and II only",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "All statements are correct. (I) True - colloidal range 1-1000 nm. (II) True - Tyndall effect due to light scattering. (III) True - dialysis separates small ions from colloids. (IV) True - zeta potential is electric potential in diffuse layer.",
+      "explanation_latex": "All statements are correct. (I) True - colloidal range 1-1000 nm. (II) True - Tyndall effect due to light scattering. (III) True - dialysis separates small ions from colloids. (IV) True - zeta potential is electric potential in diffuse layer.",
+      "source": "NEET 2019"
+    },
+    {
+      "id": "q15",
+      "type": "assertion_reason",
+      "subject": "Chemistry",
+      "chapter": "Kinetics",
+      "difficulty": "Hard",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Read the following Assertion and Reason carefully:",
+      "question_latex": "Read the following Assertion and Reason carefully:",
+      "assertion": "A catalyst lowers the activation energy of a reaction but does not appear in the overall reaction.",
+      "assertion_latex": "A catalyst lowers the activation energy of a reaction but does not appear in the overall reaction.",
+      "reason": "A catalyst participates in the reaction mechanism but is regenerated in the final step, so it is not consumed.",
+      "reason_latex": "A catalyst participates in the reaction mechanism but is regenerated in the final step, so it is not consumed.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both A and R are true and R is the correct explanation of A",
+          "latex": "Both A and R are true and R is the correct explanation of A",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Both A and R are true but R is NOT the correct explanation of A",
+          "latex": "Both A and R are true but R is NOT the correct explanation of A",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "A is true but R is false",
+          "latex": "A is true but R is false",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A is false but R is true",
+          "latex": "A is false but R is true",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "Both statements are true and correctly related. Catalysts lower activation energy by providing an alternative reaction pathway. They participate in the mechanism but are regenerated, so they don't appear in the net equation.",
+      "explanation_latex": "Both statements are true and correctly related. Catalysts lower activation energy by providing an alternative reaction pathway. They participate in the mechanism but are regenerated, so they don't appear in the net equation.",
+      "source": "NEET 2015"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "metadata": {
+    "subject": "Physics",
+    "chapter": "Motion in aStraight Line",
+    "chapter_number": "03",
+    "source_book": "MTG NEET Physics",
+    "section": "3.7 Relative Velocity",
+    "total_questions": 3,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T09:22:08.940085"
+  },
+  "questions": [
+    {
+      "id": "q46",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Preeti reached the metro station and found that the escalator was not working. She walked up the stationary escalator in time t1. On other days, if she remains stationary on the moving escalator, then the escalator takes her up in time t2. The time taken by her to walk up on the moving escalator will be",
+      "question_latex": "Preeti reached the metro station and found that the escalator was not working. She walked up the stationary escalator in time $t_1$. On other days, if she remains stationary on the moving escalator, then the escalator takes her up in time $t_2$. The time taken by her to walk up on the moving escalator will be",
+      "options": [
+        {
+          "id": "a",
+          "text": "t1 t2 / (t2 t1)",
+          "latex": "$\\frac{t_1 t_2}{t_2 t_1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "t1 t2 / (t2 + t1)",
+          "latex": "$\\frac{t_1 t_2}{t_2 + t_1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "t1 t2",
+          "latex": "$t_1 t_2$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(t1 + t2) / 2",
+          "latex": "$\\frac{t_1 + t_2}{2}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q47",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A bus is moving with a speed of 10 m s^-1 on a straight road. A scooterist wishes to overtake the bus in 100 s. If the bus is at a distance of 1 km from the scooterist, with what speed should the scooterist chase the bus?",
+      "question_latex": "A bus is moving with a speed of $10 \\text{ m s}^{-1}$ on a straight road. A scooterist wishes to overtake the bus in 100 s. If the bus is at a distance of 1 km from the scooterist, with what speed should the scooterist chase the bus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "40 m s^-1",
+          "latex": "$40 \\text{ m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "25 m s^-1",
+          "latex": "$25 \\text{ m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "10 m s^-1",
+          "latex": "$10 \\text{ m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "20 m s^-1",
+          "latex": "$20 \\text{ m s}^{-1}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q48",
+      "type": "standard",
+      "subject": "Physics",
+      "chapter": "Motion in aStraight Line",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A train of 150 metre length is going towards north direction at a speed of 10 m/s. A parrot flies at the speed of 5 m/s towards south direction parallel to the railways track. The time taken by the parrot to cross the train is",
+      "question_latex": "A train of 150 metre length is going towards north direction at a speed of 10 m/s. A parrot flies at the speed of 5 m/s towards south direction parallel to the railways track. The time taken by the parrot to cross the train is",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 s",
+          "latex": "12 s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "8 s",
+          "latex": "8 s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "15 s",
+          "latex": "15 s",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "10 s",
+          "latex": "10 s",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": ""
+    }
+  ]
+}

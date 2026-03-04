@@ -1,0 +1,1845 @@
+{
+  "metadata": {
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "chapter_number": "03",
+    "source_book": "MTG NEET Biology",
+    "section": "3.4 Gymnosperms",
+    "total_questions": 36,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-03T23:50:58.839583"
+  },
+  "questions": [
+    {
+      "id": "q78",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Conifers are adapted to tolerate extreme environmental conditions because of",
+      "question_latex": "Conifers are adapted to tolerate extreme environmental conditions because of",
+      "options": [
+        {
+          "id": "a",
+          "text": "broad hardy leaves",
+          "latex": "broad hardy leaves",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "superficial stomata",
+          "latex": "superficial stomata",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "thick cuticle",
+          "latex": "thick cuticle",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "presence of vessels.",
+          "latex": "presence of vessels.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-II 2016"
+    },
+    {
+      "id": "q79",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Select the correct statement.",
+      "question_latex": "Select the correct statement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sequoia is one of the tallest trees.",
+          "latex": "$\\textit{Sequoia}$ is one of the tallest trees.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "The leaves of gymnosperms are not well adapted to extremes of climate.",
+          "latex": "The leaves of gymnosperms are not well adapted to extremes of climate.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Gymnosperms are both homosporous and heterosporous.",
+          "latex": "Gymnosperms are both homosporous and heterosporous.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Salvinia, Ginkgo and Pinus all are gymnosperms.",
+          "latex": "$\\textit{Salvinia}$, $\\textit{Ginkgo}$ and $\\textit{Pinus}$ all are gymnosperms.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-I 2016"
+    },
+    {
+      "id": "q80",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In which of the following, gametophyte is not independent free living?",
+      "question_latex": "In which of the following, gametophyte is not independent free living?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pteris",
+          "latex": "$\\textit{Pteris}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Pinus",
+          "latex": "$\\textit{Pinus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Funaria",
+          "latex": "$\\textit{Funaria}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Marchantia",
+          "latex": "$\\textit{Marchantia}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015 Cancelled"
+    },
+    {
+      "id": "q81",
+      "type": "statement_based",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Read the following five statements (A to E) and select the option with all correct statements.",
+      "question_latex": "Read the following five statements (A to E) and select the option with all correct statements.",
+      "statements": [
+        {
+          "id": "A",
+          "text": "Mosses and lichens are the first organisms to colonise a bare rock.",
+          "latex": "Mosses and lichens are the first organisms to colonise a bare rock."
+        },
+        {
+          "id": "B",
+          "text": "Selaginella is a homosporous pteridophyte.",
+          "latex": "$\\textit{Selaginella}$ is a homosporous pteridophyte."
+        },
+        {
+          "id": "C",
+          "text": "Coralloid roots in Cycas have VAM.",
+          "latex": "Coralloid roots in $\\textit{Cycas}$ have VAM."
+        },
+        {
+          "id": "D",
+          "text": "Main plant body in bryophytes is gametophytic, whereas in pteridophytes it is sporophytic.",
+          "latex": "Main plant body in bryophytes is gametophytic, whereas in pteridophytes it is sporophytic."
+        },
+        {
+          "id": "E",
+          "text": "In gymnosperms, male and female gametophytes are present within sporangia located on sporophyte.",
+          "latex": "In gymnosperms, male and female gametophytes are present within sporangia located on sporophyte."
+        }
+      ],
+      "sub_question": "Select the option with all correct statements.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A, D and E",
+          "latex": "A, D and E",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "B, C and E",
+          "latex": "B, C and E",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "A, C and D",
+          "latex": "A, C and D",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "B, C and D",
+          "latex": "B, C and D",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015 Cancelled"
+    },
+    {
+      "id": "q82",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one is a wrong statement?",
+      "question_latex": "Which one is a wrong statement?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Haploid endosperm is typical feature of Gymnosperms.",
+          "latex": "Haploid endosperm is typical feature of Gymnosperms.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Brown algae have chlorophyll a and c and fucoxanthin.",
+          "latex": "Brown algae have chlorophyll $\\textit{a}$ and $\\textit{c}$ and fucoxanthin.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Archegonia are found in Bryophyta, Pteridophyta and Gymnosperms.",
+          "latex": "Archegonia are found in Bryophyta, Pteridophyta and Gymnosperms.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Mucor has biflagellate zoospores.",
+          "latex": "$\\textit{Mucor}$ has biflagellate zoospores.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015"
+    },
+    {
+      "id": "q83",
+      "type": "statement_based",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Read the following statements (A E) and answer the question which follows them. How many of the above statements are correct?",
+      "question_latex": "Read the following statements (A E) and answer the question which follows them.",
+      "statements": [
+        {
+          "id": "A",
+          "text": "In liverworts, mosses and ferns gametophytes are free-living.",
+          "latex": "In liverworts, mosses and ferns gametophytes are free-living."
+        },
+        {
+          "id": "B",
+          "text": "Gymnosperms and some ferns are heterosporous.",
+          "latex": "Gymnosperms and some ferns are heterosporous."
+        },
+        {
+          "id": "C",
+          "text": "Sexual reproduction in Fucus, Volvox and Albugo is oogamous.",
+          "latex": "Sexual reproduction in $\\textit{Fucus}$, $\\textit{Volvox}$ and $\\textit{Albugo}$ is oogamous."
+        },
+        {
+          "id": "D",
+          "text": "The sporophyte in liverworts is more elaborate than that in mosses.",
+          "latex": "The sporophyte in liverworts is more elaborate than that in mosses."
+        },
+        {
+          "id": "E",
+          "text": "Both, Pinus and Marchantia are dioecious.",
+          "latex": "Both, $\\textit{Pinus}$ and $\\textit{Marchantia}$ are dioecious."
+        }
+      ],
+      "sub_question": "How many of the above statements are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Three",
+          "latex": "Three",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Four",
+          "latex": "Four",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "One",
+          "latex": "One",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Two",
+          "latex": "Two",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2013"
+    },
+    {
+      "id": "q84",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "What is common in all the three, Funaria, Dryopteris and Ginkgo?",
+      "question_latex": "What is common in all the three, $\\textit{Funaria}$, $\\textit{Dryopteris}$ and $\\textit{Ginkgo}$?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Presence of archegonia",
+          "latex": "Presence of archegonia",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Well developed vascular tissues",
+          "latex": "Well developed vascular tissues",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Independent gametophyte",
+          "latex": "Independent gametophyte",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Independent sporophyte",
+          "latex": "Independent sporophyte",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Karnataka NEET 2013"
+    },
+    {
+      "id": "q85",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following is a correct statement?",
+      "question_latex": "Which one of the following is a correct statement?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pteridophyte gametophyte has a protonemal and leafy stage.",
+          "latex": "Pteridophyte gametophyte has a protonemal and leafy stage.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "In gymnosperms, female gametophyte is freeliving.",
+          "latex": "In gymnosperms, female gametophyte is freeliving.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Antheridiophores and archegoniophores are present in pteridophytes.",
+          "latex": "Antheridiophores and archegoniophores are present in pteridophytes.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Origin of seed habit can be traced in pteridophytes.",
+          "latex": "Origin of seed habit can be traced in pteridophytes.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2012"
+    },
+    {
+      "id": "q86",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Cycas and Adiantum resemble each other in having",
+      "question_latex": "$\\textit{Cycas}$ and $\\textit{Adiantum}$ resemble each other in having",
+      "options": [
+        {
+          "id": "a",
+          "text": "seeds",
+          "latex": "seeds",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "motile sperms",
+          "latex": "motile sperms",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "cambium",
+          "latex": "cambium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "vessels.",
+          "latex": "vessels.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2012"
+    },
+    {
+      "id": "q87",
+      "type": "statement_based",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Read the following five statements (A E) and answer as asked next to them. How many of the above statements are correct?",
+      "question_latex": "Read the following five statements (A E) and answer as asked next to them.",
+      "statements": [
+        {
+          "id": "A",
+          "text": "In Equisetum, the female gametophyte is retained on the parent sporophyte.",
+          "latex": "In $\\textit{Equisetum}$, the female gametophyte is retained on the parent sporophyte."
+        },
+        {
+          "id": "B",
+          "text": "In Ginkgo, male gametophyte is not independent.",
+          "latex": "In $\\textit{Ginkgo}$, male gametophyte is not independent."
+        },
+        {
+          "id": "C",
+          "text": "The sporophyte in Riccia is more developed than that in Polytrichum.",
+          "latex": "The sporophyte in $\\textit{Riccia}$ is more developed than that in $\\textit{Polytrichum}$."
+        },
+        {
+          "id": "D",
+          "text": "Sexual reproduction in Volvox is isogamous.",
+          "latex": "Sexual reproduction in $\\textit{Volvox}$ is isogamous."
+        },
+        {
+          "id": "E",
+          "text": "The spores of slime moulds lack cell walls.",
+          "latex": "The spores of slime moulds lack cell walls."
+        }
+      ],
+      "sub_question": "How many of the above statements are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Two",
+          "latex": "Two",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Three",
+          "latex": "Three",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Four",
+          "latex": "Four",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "One",
+          "latex": "One",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2012"
+    },
+    {
+      "id": "q88",
+      "type": "diagram_based",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_5_Figure_24.jpeg",
+        "alt_text": "Figures A, B, C and D"
+      },
+      "question_text": "Examine the figures A, B, C and D. In which one of the four options all the items A, B, C and D are correct?",
+      "question_latex": "Examine the figures A, B, C and D. In which one of the four options all the items A, B, C and D are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chara Marchantia Fucus Pinus",
+          "latex": "$\\textit{Chara}$ $\\textit{Marchantia}$ $\\textit{Fucus}$ $\\textit{Pinus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Equisetum Ginkgo Selaginella Lycopodium",
+          "latex": "$\\textit{Equisetum}$ $\\textit{Ginkgo}$ $\\textit{Selaginella}$ $\\textit{Lycopodium}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Selaginella Equisetum Salvinia Ginkgo",
+          "latex": "$\\textit{Selaginella}$ $\\textit{Equisetum}$ $\\textit{Salvinia}$ $\\textit{Ginkgo}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Funaria Adiantum Salvinia Riccia",
+          "latex": "$\\textit{Funaria}$ $\\textit{Adiantum}$ $\\textit{Salvinia}$ $\\textit{Riccia}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2010"
+    },
+    {
+      "id": "q89",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following is a vascular cryptogam?",
+      "question_latex": "Which one of the following is a vascular cryptogam?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ginkgo",
+          "latex": "$\\textit{Ginkgo}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Marchantia",
+          "latex": "$\\textit{Marchantia}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Cedrus",
+          "latex": "$\\textit{Cedrus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Equisetum",
+          "latex": "$\\textit{Equisetum}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q90",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In which one of the following male and female gametophytes do not have free living independent existence?",
+      "question_latex": "In which one of the following male and female gametophytes do not have free living independent existence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Polytrichum",
+          "latex": "$\\textit{Polytrichum}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Cedrus",
+          "latex": "$\\textit{Cedrus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Pteris",
+          "latex": "$\\textit{Pteris}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Funaria",
+          "latex": "$\\textit{Funaria}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q91",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In gymnosperms, the pollen chamber represents",
+      "question_latex": "In gymnosperms, the pollen chamber represents",
+      "options": [
+        {
+          "id": "a",
+          "text": "a cavity in the ovule in which pollen grains are stored after pollination",
+          "latex": "a cavity in the ovule in which pollen grains are stored after pollination",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "an opening in the megagametophyte through which the pollen tube approaches the egg",
+          "latex": "an opening in the megagametophyte through which the pollen tube approaches the egg",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "the microsporangium in which pollen grains develop",
+          "latex": "the microsporangium in which pollen grains develop",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "a cell in the pollen grain in which the sperms are formed.",
+          "latex": "a cell in the pollen grain in which the sperms are formed.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007"
+    },
+    {
+      "id": "q92",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Flagellated male gametes are present in all the three of which one of the following sets?",
+      "question_latex": "Flagellated male gametes are present in all the three of which one of the following sets?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zygnema, Saprolegnia and Hydrilla",
+          "latex": "$\\textit{Zygnema}$, $\\textit{Saprolegnia}$ and $\\textit{Hydrilla}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Fucus, Marsilea and Calotropis",
+          "latex": "$\\textit{Fucus}$, $\\textit{Marsilea}$ and $\\textit{Calotropis}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Riccia, Dryopteris and Cycas",
+          "latex": "$\\textit{Riccia}$, $\\textit{Dryopteris}$ and $\\textit{Cycas}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Anthoceros, Funaria and Spirogyra",
+          "latex": "$\\textit{Anthoceros}$, $\\textit{Funaria}$ and $\\textit{Spirogyra}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007"
+    },
+    {
+      "id": "q93",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following pairs of plants are not seed producers?",
+      "question_latex": "Which one of the following pairs of plants are not seed producers?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fern and Funaria",
+          "latex": "Fern and $\\textit{Funaria}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Funaria and Ficus",
+          "latex": "$\\textit{Funaria}$ and $\\textit{Ficus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Ficus and Chlamydomonas",
+          "latex": "$\\textit{Ficus}$ and $\\textit{Chlamydomonas}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Funaria and Pinus",
+          "latex": "$\\textit{Funaria}$ and $\\textit{Pinus}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q94",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following is a living fossil?",
+      "question_latex": "Which one of the following is a living fossil?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cycas",
+          "latex": "$\\textit{Cycas}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Moss",
+          "latex": "Moss",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Saccharomyces",
+          "latex": "$\\textit{Saccharomyces}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Spirogyra",
+          "latex": "$\\textit{Spirogyra}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2004"
+    },
+    {
+      "id": "q95",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following is categorised under living fossils?",
+      "question_latex": "Which one of the following is categorised under living fossils?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pinus",
+          "latex": "$\\textit{Pinus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Cycas",
+          "latex": "$\\textit{Cycas}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Selaginella",
+          "latex": "$\\textit{Selaginella}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Metasequoia",
+          "latex": "$\\textit{Metasequoia}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q96",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Cycas has two cotyledons but not included in angiosperms because of",
+      "question_latex": "$\\textit{Cycas}$ has two cotyledons but not included in angiosperms because of",
+      "options": [
+        {
+          "id": "a",
+          "text": "naked ovules",
+          "latex": "naked ovules",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "seems like monocot",
+          "latex": "seems like monocot",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "circinate ptyxis",
+          "latex": "circinate ptyxis",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "compound leaves.",
+          "latex": "compound leaves.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2001"
+    },
+    {
+      "id": "q97",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In which of the following would you place the plants having vascular tissue lacking seeds?",
+      "question_latex": "In which of the following would you place the plants having vascular tissue lacking seeds?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pteridophytes",
+          "latex": "Pteridophytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Gymnosperms",
+          "latex": "Gymnosperms",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Algae",
+          "latex": "Algae",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Bryophytes",
+          "latex": "Bryophytes",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1999"
+    },
+    {
+      "id": "q98",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The endosperm of gymnosperm is",
+      "question_latex": "The endosperm of gymnosperm is",
+      "options": [
+        {
+          "id": "a",
+          "text": "diploid",
+          "latex": "diploid",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "polyploid",
+          "latex": "polyploid",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "triploid",
+          "latex": "triploid",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "haploid.",
+          "latex": "haploid.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1999"
+    },
+    {
+      "id": "q99",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following statements about Cycas is incorrect?",
+      "question_latex": "Which one of the following statements about $\\textit{Cycas}$ is incorrect?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It has circinate vernation.",
+          "latex": "It has circinate vernation.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Its xylem is mainly composed of xylem vessel.",
+          "latex": "Its xylem is mainly composed of xylem vessel.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Its roots contain some blue-green algae.",
+          "latex": "Its roots contain some blue-green algae.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "It does not have a well organized female flower.",
+          "latex": "It does not have a well organized female flower.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    },
+    {
+      "id": "q100",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Transfusion tissue is present in the leaves of",
+      "question_latex": "Transfusion tissue is present in the leaves of",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pinus",
+          "latex": "$\\textit{Pinus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Dryopteris",
+          "latex": "$\\textit{Dryopteris}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Cycas",
+          "latex": "$\\textit{Cycas}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "both (a) and (c).",
+          "latex": "both (a) and (c).",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    },
+    {
+      "id": "q101",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Multicellular branched rhizoids and leafy gametophytes are the characteristics of",
+      "question_latex": "Multicellular branched rhizoids and leafy gametophytes are the characteristics of",
+      "options": [
+        {
+          "id": "a",
+          "text": "some bryophytes",
+          "latex": "some bryophytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "pteridophytes",
+          "latex": "pteridophytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "all bryophytes",
+          "latex": "all bryophytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "gymnosperms.",
+          "latex": "gymnosperms.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1997"
+    },
+    {
+      "id": "q102",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In Pinus/Cycas/gymnosperms, the endosperm is",
+      "question_latex": "In $\\textit{Pinus}$/$\\textit{Cycas}$/gymnosperms, the endosperm is",
+      "options": [
+        {
+          "id": "a",
+          "text": "triploid",
+          "latex": "triploid",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "haploid",
+          "latex": "haploid",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "diploid",
+          "latex": "diploid",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "tetraploid.",
+          "latex": "tetraploid.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1988"
+    },
+    {
+      "id": "q103",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following pairs is wrongly matched?",
+      "question_latex": "Which one of the following pairs is wrongly matched?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ginkgo Archegonia",
+          "latex": "$\\textit{Ginkgo}$ Archegonia",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Salvinia Prothallus",
+          "latex": "$\\textit{Salvinia}$ Prothallus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Viroids RNA",
+          "latex": "Viroids RNA",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Mustard Synergids",
+          "latex": "Mustard Synergids",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2012"
+    },
+    {
+      "id": "q104",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "How many organisms in the list given below are autotrophs? Lactobacillus, Nostoc, Chara, Nitrosomonas, Nitrobacter, Streptomyces, Saccharomyces, Trypanosoma, Porphyra, Wolffia",
+      "question_latex": "How many organisms in the list given below are autotrophs? $\\textit{Lactobacillus}$, $\\textit{Nostoc}$, $\\textit{Chara}$, $\\textit{Nitrosomonas}$, $\\textit{Nitrobacter}$, $\\textit{Streptomyces}$, $\\textit{Saccharomyces}$, $\\textit{Trypanosoma}$, $\\textit{Porphyra}$, $\\textit{Wolffia}$",
+      "options": [
+        {
+          "id": "a",
+          "text": "Four",
+          "latex": "Four",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Five",
+          "latex": "Five",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Six",
+          "latex": "Six",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Three",
+          "latex": "Three",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2012"
+    },
+    {
+      "id": "q105",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Select one of the following pairs of important features distinguishing Gnetum from Cycas and",
+      "question_latex": "Select one of the following pairs of important features distinguishing $\\textit{Gnetum}$ from $\\textit{Cycas}$ and",
+      "options": [
+        {
+          "id": "d",
+          "text": "Presence of vessel elements and absence of",
+          "latex": "Presence of vessel elements and absence of",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET YYYY"
+    },
+    {
+      "id": "q106",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Top-shaped multiciliate male gametes and the mature seed which bears only one embryo with two cotyledons, are characterised features of",
+      "question_latex": "Top-shaped multiciliate male gametes and the mature seed which bears only one embryo with two cotyledons, are characterised features of",
+      "options": [
+        {
+          "id": "a",
+          "text": "cycads",
+          "latex": "cycads",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "conifers",
+          "latex": "conifers",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "polypetalous angiosperms",
+          "latex": "polypetalous angiosperms",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "gamopetalous angiosperms.",
+          "latex": "gamopetalous angiosperms.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2005"
+    },
+    {
+      "id": "q107",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Angiosperms have dominated the land flora primarily because of their",
+      "question_latex": "Angiosperms have dominated the land flora primarily because of their",
+      "options": [
+        {
+          "id": "a",
+          "text": "power of adaptability in diverse habitat",
+          "latex": "power of adaptability in diverse habitat",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "property of producing large number of seeds",
+          "latex": "property of producing large number of seeds",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "nature of self pollination",
+          "latex": "nature of self pollination",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "domestication by man.",
+          "latex": "domestication by man.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2004"
+    },
+    {
+      "id": "q108",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one pair of examples will correctly represent the grouping spermatophyta according to one of the schemes of classifying plants?",
+      "question_latex": "Which one pair of examples will correctly represent the grouping spermatophyta according to one of the schemes of classifying plants?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acacia, sugarcane",
+          "latex": "$\\textit{Acacia,}$ sugarcane",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Pinus, Cycas",
+          "latex": "$\\textit{Pinus, Cycas}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Rhizopus, Triticum",
+          "latex": "$\\textit{Rhizopus, Triticum}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Ginkgo, Pisum",
+          "latex": "$\\textit{Ginkgo, Pisum}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q109",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following is without exception in angiosperms?",
+      "question_latex": "Which of the following is without exception in angiosperms?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Presence of vessels",
+          "latex": "Presence of vessels",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Double fertilisation",
+          "latex": "Double fertilisation",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Secondary growth",
+          "latex": "Secondary growth",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Autotrophic nutrition",
+          "latex": "Autotrophic nutrition",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2002"
+    },
+    {
+      "id": "q110",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following plants produces seeds but not flowers?",
+      "question_latex": "Which of the following plants produces seeds but not flowers?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maize",
+          "latex": "Maize",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Mint",
+          "latex": "Mint",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Peepal",
+          "latex": "Peepal",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Pinus",
+          "latex": "Pinus",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2002"
+    },
+    {
+      "id": "q111",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Plant group with largest ovule, largest tree and largest gametes is",
+      "question_latex": "Plant group with largest ovule, largest tree and largest gametes is",
+      "options": [
+        {
+          "id": "a",
+          "text": "gymnosperm",
+          "latex": "gymnosperm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "angiosperm",
+          "latex": "angiosperm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "bryophyta",
+          "latex": "bryophyta",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "pteridophyta.",
+          "latex": "pteridophyta.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2000"
+    },
+    {
+      "id": "q112",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Largest sperms in the plants world are found in",
+      "question_latex": "Largest sperms in the plants world are found in",
+      "options": [
+        {
+          "id": "a",
+          "text": "Banyan",
+          "latex": "Banyan",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Cycas",
+          "latex": "$\\textit{Cycas}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Thuja",
+          "latex": "$\\textit{Thuja}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Pinus.",
+          "latex": "$\\textit{Pinus}$.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    },
+    {
+      "id": "q113",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A well developed archegonium with neck consisting of 4-6 rows and neck canal cells, characterises",
+      "question_latex": "A well developed archegonium with neck consisting of 4-6 rows and neck canal cells, characterises",
+      "options": [
+        {
+          "id": "a",
+          "text": "gymnosperms and flowering plants",
+          "latex": "gymnosperms and flowering plants",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "pteridophytes and gymnosperms",
+          "latex": "pteridophytes and gymnosperms",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "gymnosperms only",
+          "latex": "gymnosperms only",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "bryophytes and pteridophytes.",
+          "latex": "bryophytes and pteridophytes.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    }
+  ]
+}

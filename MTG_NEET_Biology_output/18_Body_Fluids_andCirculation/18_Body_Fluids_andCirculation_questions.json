@@ -1,0 +1,4724 @@
+{
+  "metadata": {
+    "subject": "Biology",
+    "chapter": "Body Fluids andCirculation",
+    "chapter_number": "18",
+    "source_book": "MTG NEET Biology",
+    "total_questions": 92,
+    "schema_version": "2.0",
+    "features": [
+      "latex_support",
+      "image_support",
+      "polymorphic_types"
+    ],
+    "extracted_at": "2026-03-04T10:58:42.588023"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "match_the_following",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Match the following columns and select the correct option.",
+      "question_latex": "Match the following columns and select the correct option.",
+      "columns": {
+        "list_1": [
+          {
+            "id": "A",
+            "text": "Eosinophils"
+          },
+          {
+            "id": "B",
+            "text": "Basophils"
+          },
+          {
+            "id": "C",
+            "text": "Neutrophils"
+          },
+          {
+            "id": "D",
+            "text": "Lymphocytes"
+          }
+        ],
+        "list_2": [
+          {
+            "id": "i",
+            "text": "Immune response"
+          },
+          {
+            "id": "ii",
+            "text": "Phagocytosis"
+          },
+          {
+            "id": "iii",
+            "text": "Release histaminase, destructive enzymes"
+          },
+          {
+            "id": "iv",
+            "text": "Release granules containing histamine"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "(iii) (iv) (ii) (i)",
+          "latex": "(iii) (iv) (ii) (i)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(iv) (i) (ii) (iii)",
+          "latex": "(iv) (i) (ii) (iii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(i) (ii) (iv) (iii)",
+          "latex": "(i) (ii) (iv) (iii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(ii) (i) (iii) (iv)",
+          "latex": "(ii) (i) (iii) (iv)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2020"
+    },
+    {
+      "id": "q2",
+      "type": "match_the_following",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Match the items given in column I with those in column II and select the correct option given below.",
+      "question_latex": "Match the items given in column I with those in column II and select the correct option given below.",
+      "columns": {
+        "list_1": [
+          {
+            "id": "A",
+            "text": "Fibrinogen"
+          },
+          {
+            "id": "B",
+            "text": "Globulin"
+          },
+          {
+            "id": "C",
+            "text": "Albumin"
+          }
+        ],
+        "list_2": [
+          {
+            "id": "i",
+            "text": "Osmotic balance"
+          },
+          {
+            "id": "ii",
+            "text": "Blood clotting"
+          },
+          {
+            "id": "iii",
+            "text": "Defence mechanism"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "(iii) (ii) (i)",
+          "latex": "(iii) (ii) (i)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(i) (ii) (iii)",
+          "latex": "(i) (ii) (iii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(i) (iii) (ii)",
+          "latex": "(i) (iii) (ii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(ii) (iii) (i)",
+          "latex": "(ii) (iii) (i)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2018"
+    },
+    {
+      "id": "q3",
+      "type": "statement_based",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Adult human RBCs are enucleate. Which of the following statement(s) is/are most appropriate explanation for this feature?",
+      "question_latex": "Adult human RBCs are enucleate. Which of the following statement(s) is/are most appropriate explanation for this feature?",
+      "statements": [
+        {
+          "id": "1",
+          "text": "They do not need to reproduce."
+        },
+        {
+          "id": "2",
+          "text": "They are somatic cells."
+        },
+        {
+          "id": "3",
+          "text": "They do not metabolise."
+        },
+        {
+          "id": "4",
+          "text": "All their internal space is available for oxygen transport."
+        }
+      ],
+      "sub_question": "",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only (1)",
+          "latex": "Only (1)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(1), (3) and (4)",
+          "latex": "(1), (3) and (4)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(2) and (3)",
+          "latex": "(2) and (3)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Only (4)",
+          "latex": "Only (4)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q4",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Name the blood cells, whose reduction in number can cause clotting disorder, leading to excessive loss of blood from the body.",
+      "question_latex": "Name the blood cells, whose reduction in number can cause clotting disorder, leading to excessive loss of blood from the body.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Erythrocytes",
+          "latex": "Erythrocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Leucocytes",
+          "latex": "Leucocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Neutrophils",
+          "latex": "Neutrophils",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Thrombocytes",
+          "latex": "Thrombocytes",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-II 2016"
+    },
+    {
+      "id": "q5",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Serum differs from blood in",
+      "question_latex": "Serum differs from blood in",
+      "options": [
+        {
+          "id": "a",
+          "text": "lacking globulins",
+          "latex": "lacking globulins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "lacking albumins",
+          "latex": "lacking albumins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "lacking clotting factors",
+          "latex": "lacking clotting factors",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "lacking antibodies.",
+          "latex": "lacking antibodies.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-II 2016"
+    },
+    {
+      "id": "q6",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Erythropoiesis starts in",
+      "question_latex": "Erythropoiesis starts in",
+      "options": [
+        {
+          "id": "a",
+          "text": "spleen",
+          "latex": "spleen",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "red bone marrow",
+          "latex": "red bone marrow",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "kidney",
+          "latex": "kidney",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "liver.",
+          "latex": "liver.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015 Cancelled"
+    },
+    {
+      "id": "q7",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Person with blood group AB is considered as universal recipient because he has",
+      "question_latex": "Person with blood group AB is considered as universal recipient because he has",
+      "options": [
+        {
+          "id": "a",
+          "text": "both A and B antigens on RBC but no antibodies in the plasma",
+          "latex": "both A and B antigens on RBC but no antibodies in the plasma",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "both A and B antibodies in the plasma",
+          "latex": "both A and B antibodies in the plasma",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "no antigen on RBC and no antibody in the plasma",
+          "latex": "no antigen on RBC and no antibody in the plasma",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "both A and B antigens in the plasma but no antibodies.",
+          "latex": "both A and B antigens in the plasma but no antibodies.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    },
+    {
+      "id": "q8",
+      "type": "diagram_based",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_0_Picture_71.jpeg",
+        "alt_text": "A human blood cell"
+      },
+      "question_text": "The figure shows a human blood cell. Identify it and give its characteristics.",
+      "question_latex": "The figure shows a human blood cell. Identify it and give its characteristics.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Basophil Secretes serotonin, inflammatory response",
+          "latex": "Basophil Secretes serotonin, inflammatory response",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "B-lymphocyte Forms about 20% of blood cells involved in immune response",
+          "latex": "B-lymphocyte Forms about 20% of blood cells involved in immune response",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Neutrophil Most abundant blood cells, phagocytic",
+          "latex": "Neutrophil Most abundant blood cells, phagocytic",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Monocyte Lifespan of 3 days, produces antibodies",
+          "latex": "Monocyte Lifespan of 3 days, produces antibodies",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Karnataka NEET 2013"
+    },
+    {
+      "id": "q9",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A certain road accident patient with unknown blood group needs immediate blood transfusion. His one doctor friend at once offers his blood. What was the blood group of the donor?",
+      "question_latex": "A certain road accident patient with unknown blood group needs immediate blood transfusion. His one doctor friend at once offers his blood. What was the blood group of the donor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Blood group B",
+          "latex": "Blood group B",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Blood group AB",
+          "latex": "Blood group AB",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Blood group O",
+          "latex": "Blood group O",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Blood group A",
+          "latex": "Blood group A",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2012"
+    },
+    {
+      "id": "q10",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following human organs is often called the \"graveyard\" of RBCs?",
+      "question_latex": "Which one of the following human organs is often called the \"graveyard\" of RBCs?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gall bladder",
+          "latex": "Gall bladder",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Kidney",
+          "latex": "Kidney",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Spleen",
+          "latex": "Spleen",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Liver",
+          "latex": "Liver",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2012"
+    },
+    {
+      "id": "q11",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following plasma proteins is involved in the coagulation of blood?",
+      "question_latex": "Which one of the following plasma proteins is involved in the coagulation of blood?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Albumin",
+          "latex": "Albumin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Serum amylase",
+          "latex": "Serum amylase",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Globulin",
+          "latex": "Globulin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Fibrinogen",
+          "latex": "Fibrinogen",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2011"
+    },
+    {
+      "id": "q12",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A person with unknown blood group under ABO system, has suffered much blood loss in an accident and needs immediate blood transfusion. His friend who has valid certificate of his own blood type, offers for blood donation without delay. What would have been the type of blood group of the donor friend?",
+      "question_latex": "A person with unknown blood group under ABO system, has suffered much blood loss in an accident and needs immediate blood transfusion. His friend who has valid certificate of his own blood type, offers for blood donation without delay. What would have been the type of blood group of the donor friend?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Type B",
+          "latex": "Type B",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Type AB",
+          "latex": "Type AB",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Type O",
+          "latex": "Type O",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Type A",
+          "latex": "Type A",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2011"
+    },
+    {
+      "id": "q13",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which two of the following changes (i –iv) usually tend to occur in the plain dwellers when they move to high altitudes (3,500 m or more)?\n- (i) Increase in red blood cell size\n- (ii) Increase in red blood cell production\n- (iii)Increased breathing rate\n- (iv) Increase in thrombocyte count\n\nChanges occurring are",
+      "question_latex": "Which two of the following changes (i –iv) usually tend to occur in the plain dwellers when they move to high altitudes (3,500 m or more)?\n- (i) Increase in red blood cell size\n- (ii) Increase in red blood cell production\n- (iii)Increased breathing rate\n- (iv) Increase in thrombocyte count\n\nChanges occurring are",
+      "options": [
+        {
+          "id": "a",
+          "text": "(ii) and (iii)",
+          "latex": "(ii) and (iii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(iii) and (iv)",
+          "latex": "(iii) and (iv)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(i) and (iv)",
+          "latex": "(i) and (iv)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(i) and (ii).",
+          "latex": "(i) and (ii).",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2010"
+    },
+    {
+      "id": "q14",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The haemoglobin content per 100 mL of blood of a normal healthy human adult is",
+      "question_latex": "The haemoglobin content per 100 mL of blood of a normal healthy human adult is",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 11 gm",
+          "latex": "5 11 gm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "25 30 gm",
+          "latex": "25 30 gm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "17 20 gm",
+          "latex": "17 20 gm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "12 16 gm.",
+          "latex": "12 16 gm.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2010"
+    },
+    {
+      "id": "q15",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "There is no DNA in",
+      "question_latex": "There is no DNA in",
+      "options": [
+        {
+          "id": "a",
+          "text": "mature RBCs",
+          "latex": "mature RBCs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "a mature spermatozoan",
+          "latex": "a mature spermatozoan",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "hair root",
+          "latex": "hair root",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "an enucleated ovum",
+          "latex": "an enucleated ovum",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q16",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Globulins contained in human blood plasma are primarily involved in",
+      "question_latex": "Globulins contained in human blood plasma are primarily involved in",
+      "options": [
+        {
+          "id": "a",
+          "text": "osmotic balance of body fluids",
+          "latex": "osmotic balance of body fluids",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "oxygen transport in the blood",
+          "latex": "oxygen transport in the blood",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "clotting of blood",
+          "latex": "clotting of blood",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "defence mechanisms of body.",
+          "latex": "defence mechanisms of body.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q17",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The most popularly known blood grouping is the ABO grouping. It is named ABO and not ABC, because \"O\" in it refers to having",
+      "question_latex": "The most popularly known blood grouping is the ABO grouping. It is named ABO and not ABC, because \"O\" in it refers to having",
+      "options": [
+        {
+          "id": "a",
+          "text": "overdominance of this type on the genes for A and B types",
+          "latex": "overdominance of this type on the genes for A and B types",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "one antibody only either anti A or anti B on the RBCs",
+          "latex": "one antibody only either anti A or anti B on the RBCs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "no antigens A and B on RBCs",
+          "latex": "no antigens A and B on RBCs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "other antigens besides A and B on RBCs.",
+          "latex": "other antigens besides A and B on RBCs.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q18",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The most active phagocytic white blood cells are",
+      "question_latex": "The most active phagocytic white blood cells are",
+      "options": [
+        {
+          "id": "a",
+          "text": "eosinophils and lymphocytes",
+          "latex": "eosinophils and lymphocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "neutrophils and monocytes",
+          "latex": "neutrophils and monocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "neutrophils and eosinophils",
+          "latex": "neutrophils and eosinophils",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "lymphocytes and macrophages.",
+          "latex": "lymphocytes and macrophages.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q19",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which type of white blood cells are concerned with the release of histamine and the natural anticoagulant heparin?",
+      "question_latex": "Which type of white blood cells are concerned with the release of histamine and the natural anticoagulant heparin?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eosinophils",
+          "latex": "Eosinophils",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Monocytes",
+          "latex": "Monocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Neutrophils",
+          "latex": "Neutrophils",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Basophils",
+          "latex": "Basophils",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q20",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A drop of each of the following, is placed separately on four slides. Which of them will not coagulate?",
+      "question_latex": "A drop of each of the following, is placed separately on four slides. Which of them will not coagulate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Blood serum",
+          "latex": "Blood serum",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Sample from the thoracic duct of lymphatic system",
+          "latex": "Sample from the thoracic duct of lymphatic system",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Whole blood from pulmonary vein",
+          "latex": "Whole blood from pulmonary vein",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Blood plasma",
+          "latex": "Blood plasma",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007"
+    },
+    {
+      "id": "q21",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "You are required to draw blood from a patient and to keep it in a test tube for analysis of blood corpuscles and plasma. You are also provided with the following four types of test tubes. Which of these you will not use for the purpose?",
+      "question_latex": "You are required to draw blood from a patient and to keep it in a test tube for analysis of blood corpuscles and plasma. You are also provided with the following four types of test tubes. Which of these you will not use for the purpose?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test tube containing calcium bicarbonate",
+          "latex": "Test tube containing calcium bicarbonate",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Chilled test tube",
+          "latex": "Chilled test tube",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Test tube containing heparin",
+          "latex": "Test tube containing heparin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Test tube containing sodium oxalate",
+          "latex": "Test tube containing sodium oxalate",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2004"
+    },
+    {
+      "id": "q22",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In the ABO system of blood groups, if both antigens are present but no antibody, the blood group of the individual would be",
+      "question_latex": "In the ABO system of blood groups, if both antigens are present but no antibody, the blood group of the individual would be",
+      "options": [
+        {
+          "id": "a",
+          "text": "B",
+          "latex": "B",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "O",
+          "latex": "O",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "AB",
+          "latex": "AB",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A.",
+          "latex": "A.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q23",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "What is correct for blood group O?",
+      "question_latex": "What is correct for blood group O?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No antigens but both a and b antibodies are present.",
+          "latex": "No antigens but both a and b antibodies are present.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "A antigen and b antibody present.",
+          "latex": "A antigen and b antibody present.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Antigen and antibody both absent.",
+          "latex": "Antigen and antibody both absent.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A and B antigens and a, b antibodies present.",
+          "latex": "A and B antigens and a, b antibodies present.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2001"
+    },
+    {
+      "id": "q24",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Erythroblastosis fetalis is caused when fertilisation takes place between gametes of",
+      "question_latex": "Erythroblastosis fetalis is caused when fertilisation takes place between gametes of",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rh– female and Rh+ male",
+          "latex": "Rh– female and Rh+ male",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Rh+ female and Rh– male",
+          "latex": "Rh+ female and Rh– male",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Rh+ female and Rh+ male",
+          "latex": "Rh+ female and Rh+ male",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Rh– female and Rh– male.",
+          "latex": "Rh– female and Rh– male.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2000"
+    },
+    {
+      "id": "q25",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which statement is true for WBC?",
+      "question_latex": "Which statement is true for WBC?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non-nucleated",
+          "latex": "Non-nucleated",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "In deficiency, cancer is caused",
+          "latex": "In deficiency, cancer is caused",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Manufactured in thymus",
+          "latex": "Manufactured in thymus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Can squeeze through blood capillaries",
+          "latex": "Can squeeze through blood capillaries",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2000"
+    },
+    {
+      "id": "q26",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which is the principal cation in the plasma of the blood?",
+      "question_latex": "Which is the principal cation in the plasma of the blood?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Potassium",
+          "latex": "Potassium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Magnesium",
+          "latex": "Magnesium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Calcium",
+          "latex": "Calcium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Sodium",
+          "latex": "Sodium",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1999"
+    },
+    {
+      "id": "q27",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The blood group, with antibody-A and antibody-B is",
+      "question_latex": "The blood group, with antibody-A and antibody-B is",
+      "options": [
+        {
+          "id": "a",
+          "text": "O",
+          "latex": "O",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "B",
+          "latex": "B",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "A",
+          "latex": "A",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "AB.",
+          "latex": "AB.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1999"
+    },
+    {
+      "id": "q28",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The problem, due to Rh– factor arises when the blood of two (Rh+ and Rh–) mix up",
+      "question_latex": "The problem, due to Rh– factor arises when the blood of two (Rh+ and Rh–) mix up",
+      "options": [
+        {
+          "id": "a",
+          "text": "during pregnancy",
+          "latex": "during pregnancy",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "in a test tube",
+          "latex": "in a test tube",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "through transfusion",
+          "latex": "through transfusion",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "both (a) and (c).",
+          "latex": "both (a) and (c).",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1999"
+    },
+    {
+      "id": "q29",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following is agranulocyte?",
+      "question_latex": "Which of the following is agranulocyte?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Basophil",
+          "latex": "Basophil",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Neutrophil",
+          "latex": "Neutrophil",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Lymphocyte",
+          "latex": "Lymphocyte",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Eosinophil",
+          "latex": "Eosinophil",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1997"
+    },
+    {
+      "id": "q30",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The life span of human WBC is approximately",
+      "question_latex": "The life span of human WBC is approximately",
+      "options": [
+        {
+          "id": "a",
+          "text": "between 2 to 3 months",
+          "latex": "between 2 to 3 months",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "more than 4 months",
+          "latex": "more than 4 months",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "less than 10 days",
+          "latex": "less than 10 days",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "between 20 to 30 days.",
+          "latex": "between 20 to 30 days.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1997"
+    },
+    {
+      "id": "q31",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Vitamin K is required for",
+      "question_latex": "Vitamin K is required for",
+      "options": [
+        {
+          "id": "a",
+          "text": "change of prothrombin into thrombin",
+          "latex": "change of prothrombin into thrombin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "synthesis of prothrombin",
+          "latex": "synthesis of prothrombin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "change of fibrinogen to fibrin",
+          "latex": "change of fibrinogen to fibrin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "formation of thromboplastin.",
+          "latex": "formation of thromboplastin.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1993"
+    },
+    {
+      "id": "q32",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Cells formed in bone marrow include",
+      "question_latex": "Cells formed in bone marrow include",
+      "options": [
+        {
+          "id": "a",
+          "text": "RBCs",
+          "latex": "RBCs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "RBCs and leucocytes",
+          "latex": "RBCs and leucocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "leucocytes",
+          "latex": "leucocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "lymphocytes.",
+          "latex": "lymphocytes.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1992"
+    },
+    {
+      "id": "q33",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Component of blood responsible for producing antibodies is",
+      "question_latex": "Component of blood responsible for producing antibodies is",
+      "options": [
+        {
+          "id": "a",
+          "text": "thrombocytes",
+          "latex": "thrombocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "monocytes",
+          "latex": "monocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "erythrocytes",
+          "latex": "erythrocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "lymphocytes.",
+          "latex": "lymphocytes.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1992"
+    },
+    {
+      "id": "q34",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Blood group AB has",
+      "question_latex": "Blood group AB has",
+      "options": [
+        {
+          "id": "a",
+          "text": "no antigen",
+          "latex": "no antigen",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "no antibody",
+          "latex": "no antibody",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "neither antigen nor antibody",
+          "latex": "neither antigen nor antibody",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "both antigen and antibody.",
+          "latex": "both antigen and antibody.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q35",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Carbonic anhydrase occurs in",
+      "question_latex": "Carbonic anhydrase occurs in",
+      "options": [
+        {
+          "id": "a",
+          "text": "lymphocytes",
+          "latex": "lymphocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "blood plasma",
+          "latex": "blood plasma",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "RBCs",
+          "latex": "RBCs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "leucocytes.",
+          "latex": "leucocytes.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q36",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Removal of calcium from freshly collected blood would",
+      "question_latex": "Removal of calcium from freshly collected blood would",
+      "options": [
+        {
+          "id": "a",
+          "text": "cause delayed clotting",
+          "latex": "cause delayed clotting",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "prevent clotting",
+          "latex": "prevent clotting",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Missing option",
+          "latex": "Missing option",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Missing option",
+          "latex": "Missing option",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET YYYY"
+    },
+    {
+      "id": "q37",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A person with blood group A requires blood. The blood group which can be given is",
+      "question_latex": "A person with blood group A requires blood. The blood group which can be given is",
+      "options": [
+        {
+          "id": "a",
+          "text": "A and B",
+          "latex": "A and B",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Missing option",
+          "latex": "Missing option",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "A and O",
+          "latex": "A and O",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A, B, AB and O.",
+          "latex": "A, B, AB and O.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1989"
+    },
+    {
+      "id": "q38",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one engulfs pathogens rapidly?",
+      "question_latex": "Which one engulfs pathogens rapidly?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acidophils",
+          "latex": "Acidophils",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Monocytes",
+          "latex": "Monocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Basophils",
+          "latex": "Basophils",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Neutrophils",
+          "latex": "Neutrophils",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1989"
+    },
+    {
+      "id": "q39",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Child death may occur in the marriage of",
+      "question_latex": "Child death may occur in the marriage of",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rh+ man and Rh+ woman",
+          "latex": "Rh+ man and Rh+ woman",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Rh+ man and Rh– woman",
+          "latex": "Rh+ man and Rh– woman",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Rh– man and Rh– woman",
+          "latex": "Rh– man and Rh– woman",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Rh– man and Rh+ woman.",
+          "latex": "Rh– man and Rh+ woman.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1988"
+    },
+    {
+      "id": "q40",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Breakdown product of haemoglobin is",
+      "question_latex": "Breakdown product of haemoglobin is",
+      "options": [
+        {
+          "id": "a",
+          "text": "bilirubin",
+          "latex": "bilirubin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "iron",
+          "latex": "iron",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "biliverdin",
+          "latex": "biliverdin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "calcium.",
+          "latex": "calcium.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1988"
+    },
+    {
+      "id": "q41",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "RBCs do not occur in",
+      "question_latex": "RBCs do not occur in",
+      "options": [
+        {
+          "id": "a",
+          "text": "frog",
+          "latex": "frog",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "cow",
+          "latex": "cow",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "camel",
+          "latex": "camel",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "cockroach.",
+          "latex": "cockroach.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1988"
+    },
+    {
+      "id": "q42",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following is correct?",
+      "question_latex": "Which one of the following is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lymph = Plasma + RBC + WBC",
+          "latex": "Lymph = Plasma + RBC + WBC",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Blood = Plasma + RBC + WBC + Platelets",
+          "latex": "Blood = Plasma + RBC + WBC + Platelets",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Plasma = Blood – Lymphocytes",
+          "latex": "Plasma = Blood – Lymphocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Serum = Blood + Fibrinogen",
+          "latex": "Serum = Blood + Fibrinogen",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015 Cancelled"
+    },
+    {
+      "id": "q43",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Compared to blood our lymph has",
+      "question_latex": "Compared to blood our lymph has",
+      "options": [
+        {
+          "id": "a",
+          "text": "plasma without proteins",
+          "latex": "plasma without proteins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "more WBCs and no RBCs",
+          "latex": "more WBCs and no RBCs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "more RBCs and less WBCs",
+          "latex": "more RBCs and less WBCs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "no plasma.",
+          "latex": "no plasma.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET YYYY"
+    },
+    {
+      "id": "q44",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following statements is true for lymph?",
+      "question_latex": "Which of the following statements is true for lymph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "WBC + serum",
+          "latex": "WBC + serum",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Blood – RBCs and some proteins",
+          "latex": "Blood – RBCs and some proteins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "RBCs + WBCs + plasma",
+          "latex": "RBCs + WBCs + plasma",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "RBCs + proteins + platelets",
+          "latex": "RBCs + proteins + platelets",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q45",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following is not the main function of lymph glands?",
+      "question_latex": "Which of the following is not the main function of lymph glands?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Forming RBCs",
+          "latex": "Forming RBCs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Destroying bacteria",
+          "latex": "Destroying bacteria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Forming WBCs",
+          "latex": "Forming WBCs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Forming antibodies",
+          "latex": "Forming antibodies",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    },
+    {
+      "id": "q46",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The lymph serves to",
+      "question_latex": "The lymph serves to",
+      "options": [
+        {
+          "id": "a",
+          "text": "return the interstitial fluid to the blood",
+          "latex": "return the interstitial fluid to the blood",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "return the WBCs and RBCs to the lymph nodes",
+          "latex": "return the WBCs and RBCs to the lymph nodes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "transport CO2 to the lungs",
+          "latex": "transport CO2 to the lungs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "transport O2 to the brain.",
+          "latex": "transport O2 to the brain.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q47",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Lymph differs from blood in possessing",
+      "question_latex": "Lymph differs from blood in possessing",
+      "options": [
+        {
+          "id": "a",
+          "text": "only WBC",
+          "latex": "only WBC",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "more RBC and WBC",
+          "latex": "more RBC and WBC",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "more RBC and few WBC",
+          "latex": "more RBC and few WBC",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "more WBC and few RBC.",
+          "latex": "more WBC and few RBC.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1989"
+    },
+    {
+      "id": "q48",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The QRS complex in a standard ECG represents",
+      "question_latex": "The QRS complex in a standard ECG represents",
+      "options": [
+        {
+          "id": "a",
+          "text": "repolarisation of auricles",
+          "latex": "repolarisation of auricles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "depolarisation of auricles",
+          "latex": "depolarisation of auricles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "depolarisation of ventricles",
+          "latex": "depolarisation of ventricles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "repolarisation of ventricles.",
+          "latex": "repolarisation of ventricles.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2020"
+    },
+    {
+      "id": "q49",
+      "type": "match_the_following",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Match the column I with column II. Select the correct option.",
+      "question_latex": "Match the column I with column II. Select the correct option.",
+      "columns": {
+        "list_1": [
+          {
+            "id": "A",
+            "text": "P-wave"
+          },
+          {
+            "id": "B",
+            "text": "QRS complex"
+          },
+          {
+            "id": "C",
+            "text": "T-wave"
+          },
+          {
+            "id": "D",
+            "text": "Reduction in the size of T- wave"
+          }
+        ],
+        "list_2": [
+          {
+            "id": "i",
+            "text": "Depolarisation of ventricles"
+          },
+          {
+            "id": "ii",
+            "text": "Repolarisation of ventricles"
+          },
+          {
+            "id": "iii",
+            "text": "Coronary ischaemia"
+          },
+          {
+            "id": "iv",
+            "text": "Depolarisation of atria"
+          },
+          {
+            "id": "v",
+            "text": "Repolarisation of atria"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "(A)-(ii), (B)-(iii), (C)-(v), (D)-(iv)",
+          "latex": "(A)-(ii), (B)-(iii), (C)-(v), (D)-(iv)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(A)-(iv), (B)-(i), (C)-(ii), (D)-(iii)",
+          "latex": "(A)-(iv), (B)-(i), (C)-(ii), (D)-(iii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(A)-(iv) (B)-(i) (C)-(ii) (D)-(v)",
+          "latex": "(A)-(iv) (B)-(i) (C)-(ii) (D)-(v)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(A)-(ii) (B)-(i) (C)-(v) (D)-(iii)",
+          "latex": "(A)-(ii) (B)-(i) (C)-(v) (D)-(iii)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2019"
+    },
+    {
+      "id": "q50",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "What would be the heart rate of a person if the cardiac output is 5 L, blood volume in the ventricles at the end of diastole is 100 mL and at the end of ventricular systole is 50 mL ?",
+      "question_latex": "What would be the heart rate of a person if the cardiac output is 5 L, blood volume in the ventricles at the end of diastole is 100 mL and at the end of ventricular systole is 50 mL ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "125 beats per minute",
+          "latex": "125 beats per minute",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "50 beats per minute",
+          "latex": "50 beats per minute",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "75 beats per minute",
+          "latex": "75 beats per minute",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "100 beats per minute",
+          "latex": "100 beats per minute",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2019"
+    },
+    {
+      "id": "q51",
+      "type": "match_the_following",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Match the items given in column I with those in column II and select the correct option given below.",
+      "question_latex": "Match the items given in column I with those in column II and select the correct option given below.",
+      "columns": {
+        "list_1": [
+          {
+            "id": "A",
+            "text": "Tricuspid valve"
+          },
+          {
+            "id": "B",
+            "text": "Bicuspid valve"
+          },
+          {
+            "id": "C",
+            "text": "Semilunar valve"
+          }
+        ],
+        "list_2": [
+          {
+            "id": "i",
+            "text": "Between left atrium and left ventricle"
+          },
+          {
+            "id": "ii",
+            "text": "Between right ventricle and pulmonary artery"
+          },
+          {
+            "id": "iii",
+            "text": "Between right atrium and right ventricle"
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "(A)-(iii), (B)-(i), (C)-(ii)",
+          "latex": "(A)-(iii), (B)-(i), (C)-(ii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(A)-(i), (B)-(iii), (C)-(ii)",
+          "latex": "(A)-(i), (B)-(iii), (C)-(ii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(A)-(i) (B)-(ii) (C)-(iii)",
+          "latex": "(A)-(i) (B)-(ii) (C)-(iii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(A)-(ii) (B)-(i) (C)-(iii)",
+          "latex": "(A)-(ii) (B)-(i) (C)-(iii)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2018"
+    },
+    {
+      "id": "q52",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Doctors use stethoscope to hear the sounds produced during each cardiac cycle. The second sound is heard when",
+      "question_latex": "Doctors use stethoscope to hear the sounds produced during each cardiac cycle. The second sound is heard when",
+      "options": [
+        {
+          "id": "a",
+          "text": "AV node receives signal from SA node",
+          "latex": "AV node receives signal from SA node",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "AV valves open up",
+          "latex": "AV valves open up",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Ventricular walls vibrate due to gushing in of blood from atria",
+          "latex": "Ventricular walls vibrate due to gushing in of blood from atria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Semilunar valves close down after the blood flows into vessels from ventricles.",
+          "latex": "Semilunar valves close down after the blood flows into vessels from ventricles.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015"
+    },
+    {
+      "id": "q53",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Blood pressure in the mammalian aorta is maximum during",
+      "question_latex": "Blood pressure in the mammalian aorta is maximum during",
+      "options": [
+        {
+          "id": "a",
+          "text": "systole of the left ventricle",
+          "latex": "systole of the left ventricle",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "diastole of the right atrium",
+          "latex": "diastole of the right atrium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "systole of the left atrium",
+          "latex": "systole of the left atrium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "diastole of the right ventricle.",
+          "latex": "diastole of the right ventricle.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015 Cancelled"
+    },
+    {
+      "id": "q54",
+      "type": "diagram_based",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_3_Figure_57.jpeg",
+        "alt_text": "Standard ECG of a normal person"
+      },
+      "question_text": "The diagram given here is the standard ECG of a normal person. The P-wave represents the",
+      "question_latex": "The diagram given here is the standard ECG of a normal person. The P-wave represents the",
+      "options": [
+        {
+          "id": "a",
+          "text": "beginning of the systole",
+          "latex": "beginning of the systole",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "end of systole",
+          "latex": "end of systole",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "contraction of both the atria",
+          "latex": "contraction of both the atria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "initiation of the ventricular contraction.",
+          "latex": "initiation of the ventricular contraction.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2013"
+    },
+    {
+      "id": "q55",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "'Bundle of His' is a part of which one of the following organs in humans?",
+      "question_latex": "'Bundle of His' is a part of which one of the following organs in humans?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Brain",
+          "latex": "Brain",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Heart",
+          "latex": "Heart",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Kidney",
+          "latex": "Kidney",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Pancreas",
+          "latex": "Pancreas",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2011"
+    },
+    {
+      "id": "q56",
+      "type": "diagram_based",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_3_Figure_69.jpeg",
+        "alt_text": "ECG of a normal human"
+      },
+      "question_text": "Given below is the ECG of a normal human. Which one of its components is correctly interpreted below?",
+      "question_latex": "Given below is the ECG of a normal human. Which one of its components is correctly interpreted below?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Complex QRS one complete pulse",
+          "latex": "Complex QRS one complete pulse",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Peak T initiation of total cardiac contraction",
+          "latex": "Peak T initiation of total cardiac contraction",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Peak P and peak R together systolic and diastolic blood pressures",
+          "latex": "Peak P and peak R together systolic and diastolic blood pressures",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Peak P- initiation of left atrial contraction only",
+          "latex": "Peak P- initiation of left atrial contraction only",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2011"
+    },
+    {
+      "id": "q57",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "If due to some injury the chordae tendinae of the tricuspid valve of the human heart is partially nonfunctional, what will be the immediate effect?",
+      "question_latex": "If due to some injury the chordae tendinae of the tricuspid valve of the human heart is partially nonfunctional, what will be the immediate effect?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The flow of blood into the aorta will be slowed down.",
+          "latex": "The flow of blood into the aorta will be slowed down.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "The 'pacemaker' will stop working.",
+          "latex": "The 'pacemaker' will stop working.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "The blood will tend to flow back into the left atrium.",
+          "latex": "The blood will tend to flow back into the left atrium.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "The flow of blood into the pulmonary artery will be reduced.",
+          "latex": "The flow of blood into the pulmonary artery will be reduced.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2010"
+    },
+    {
+      "id": "q58",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In a standard ECG which one of the following alphabets is the correct representation of the respective activity of the human heart?",
+      "question_latex": "In a standard ECG which one of the following alphabets is the correct representation of the respective activity of the human heart?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S start of systole",
+          "latex": "S start of systole",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "T end of diastole",
+          "latex": "T end of diastole",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "P depolarisation of the atria",
+          "latex": "P depolarisation of the atria",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "R repolarisation of ventricles",
+          "latex": "R repolarisation of ventricles",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2009"
+    },
+    {
+      "id": "q59",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In humans, blood passes from the post caval to the diastolic right atrium of heart due to",
+      "question_latex": "In humans, blood passes from the post caval to the diastolic right atrium of heart due to",
+      "options": [
+        {
+          "id": "a",
+          "text": "stimulation of the sino auricular node",
+          "latex": "stimulation of the sino auricular node",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "pressure difference between the post caval and atrium",
+          "latex": "pressure difference between the post caval and atrium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "pushing open of the venous valves",
+          "latex": "pushing open of the venous valves",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "suction pull.",
+          "latex": "suction pull.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2008"
+    },
+    {
+      "id": "q60",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following has an open circulatory system?",
+      "question_latex": "Which one of the following has an open circulatory system?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Octopus",
+          "latex": "$\\textit{Octopus}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Pheretima",
+          "latex": "$\\textit{Pheretima}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Periplaneta",
+          "latex": "$\\textit{Periplaneta}$",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Hirudinaria",
+          "latex": "$\\textit{Hirudinaria}$",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2006"
+    },
+    {
+      "id": "q61",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The cardiac pacemaker in a patient fails to function normally. The doctors find that an artificial pacemaker is to be grafted in him. It is likely that it will be grafted at the site of",
+      "question_latex": "The cardiac pacemaker in a patient fails to function normally. The doctors find that an artificial pacemaker is to be grafted in him. It is likely that it will be grafted at the site of",
+      "options": [
+        {
+          "id": "a",
+          "text": "atrioventricular bundle",
+          "latex": "atrioventricular bundle",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Purkinje system",
+          "latex": "Purkinje system",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "sinoatrial node",
+          "latex": "sinoatrial node",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "atrioventricular node.",
+          "latex": "atrioventricular node.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q62",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Bundle of His is a network of",
+      "question_latex": "Bundle of His is a network of",
+      "options": [
+        {
+          "id": "a",
+          "text": "muscle fibres distributed throughout the heart walls",
+          "latex": "muscle fibres distributed throughout the heart walls",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "muscle fibres found only in the ventricle wall",
+          "latex": "muscle fibres found only in the ventricle wall",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "nerve fibres distributed in ventricles",
+          "latex": "nerve fibres distributed in ventricles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "nerve fibres found throughout the heart.",
+          "latex": "nerve fibres found throughout the heart.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q63",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Systemic heart refers to",
+      "question_latex": "Systemic heart refers to",
+      "options": [
+        {
+          "id": "a",
+          "text": "the heart that contracts under stimulation from nervous system",
+          "latex": "the heart that contracts under stimulation from nervous system",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "left auricle and left ventricle in higher vertebrates",
+          "latex": "left auricle and left ventricle in higher vertebrates",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "entire heart in lower vertebrates",
+          "latex": "entire heart in lower vertebrates",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "the two ventricles together in humans.",
+          "latex": "the two ventricles together in humans.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q64",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Impulse of heart beat originates from",
+      "question_latex": "Impulse of heart beat originates from",
+      "options": [
+        {
+          "id": "a",
+          "text": "SA node",
+          "latex": "SA node",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "AV node",
+          "latex": "AV node",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "vagus nerve",
+          "latex": "vagus nerve",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "cardiac nerve.",
+          "latex": "cardiac nerve.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2002"
+    },
+    {
+      "id": "q65",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Rate of heart beat is determined by",
+      "question_latex": "Rate of heart beat is determined by",
+      "options": [
+        {
+          "id": "a",
+          "text": "Purkinje fibres",
+          "latex": "Purkinje fibres",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "papillary muscles",
+          "latex": "papillary muscles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "AV node",
+          "latex": "AV node",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "SA node.",
+          "latex": "SA node.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1999"
+    },
+    {
+      "id": "q66",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The correct route through which pulse-making impulse travels in the heart is",
+      "question_latex": "The correct route through which pulse-making impulse travels in the heart is",
+      "options": [
+        {
+          "id": "a",
+          "text": "SA node → Purkinje fibres → bundle of His → AV node → heart muscles",
+          "latex": "SA node $\\rightarrow$ Purkinje fibres $\\rightarrow$ bundle of His $\\rightarrow$ AV node $\\rightarrow$ heart muscles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "SA node → AV node → bundle of His → Purkinje fibres → heart muscles",
+          "latex": "SA node $\\rightarrow$ AV node $\\rightarrow$ bundle of His $\\rightarrow$ Purkinje fibres $\\rightarrow$ heart muscles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "AV node → bundle of His → SA node → Purkinje fibres → heart muscles",
+          "latex": "AV node $\\rightarrow$ bundle of His $\\rightarrow$ SA node $\\rightarrow$ Purkinje fibres $\\rightarrow$ heart muscles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "AV node → SA node → Purkinje fibres → bundle of His → heart muscles.",
+          "latex": "AV node $\\rightarrow$ SA node $\\rightarrow$ Purkinje fibres $\\rightarrow$ bundle of His $\\rightarrow$ heart muscles.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q67",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The neurogenic heart is the characteristic feature of",
+      "question_latex": "The neurogenic heart is the characteristic feature of",
+      "options": [
+        {
+          "id": "a",
+          "text": "humans",
+          "latex": "humans",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "arthropods",
+          "latex": "arthropods",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "rabbits",
+          "latex": "rabbits",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "rats.",
+          "latex": "rats.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q68",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The heart sound 'dup' is produced when",
+      "question_latex": "The heart sound 'dup' is produced when",
+      "options": [
+        {
+          "id": "a",
+          "text": "mitral valve is closed",
+          "latex": "mitral valve is closed",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "semi-lunar valves at the base of aorta get closed",
+          "latex": "semi-lunar valves at the base of aorta get closed",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "tricuspid valve is opened",
+          "latex": "tricuspid valve is opened",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "mitral valve is opened.",
+          "latex": "mitral valve is opened.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q69",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The pacesetter in the heart is called",
+      "question_latex": "The pacesetter in the heart is called",
+      "options": [
+        {
+          "id": "a",
+          "text": "sino-atrial node (SAN)",
+          "latex": "sino-atrial node (SAN)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "atrio-ventricular node (AVN)",
+          "latex": "atrio-ventricular node (AVN)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Purkinje fibres",
+          "latex": "Purkinje fibres",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "papillary muscle.",
+          "latex": "papillary muscle.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    },
+    {
+      "id": "q70",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Tricuspid valve is found in between",
+      "question_latex": "Tricuspid valve is found in between",
+      "options": [
+        {
+          "id": "a",
+          "text": "sinus venosus and right auricle",
+          "latex": "sinus venosus and right auricle",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "right auricle and right ventricle",
+          "latex": "right auricle and right ventricle",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "left ventricle and left auricle",
+          "latex": "left ventricle and left auricle",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "ventricle and aorta.",
+          "latex": "ventricle and aorta.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1989"
+    },
+    {
+      "id": "q71",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The hepatic portal vein drains blood to liver from",
+      "question_latex": "The hepatic portal vein drains blood to liver from",
+      "options": [
+        {
+          "id": "a",
+          "text": "stomach",
+          "latex": "stomach",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "kidneys",
+          "latex": "kidneys",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "intestine",
+          "latex": "intestine",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "heart.",
+          "latex": "heart.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q72",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Blood pressure in the pulmonary artery is",
+      "question_latex": "Blood pressure in the pulmonary artery is",
+      "options": [
+        {
+          "id": "a",
+          "text": "more than that in the pulmonary vein",
+          "latex": "more than that in the pulmonary vein",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "less than that in the venae cavae",
+          "latex": "less than that in the venae cavae",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "same as that in the aorta",
+          "latex": "same as that in the aorta",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "more than that in the carotid.",
+          "latex": "more than that in the carotid.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-I 2016"
+    },
+    {
+      "id": "q73",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In mammals, which blood vessel would normally carry largest amount of urea?",
+      "question_latex": "In mammals, which blood vessel would normally carry largest amount of urea?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hepatic vein",
+          "latex": "Hepatic vein",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Hepatic portal vein",
+          "latex": "Hepatic portal vein",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Renal vein",
+          "latex": "Renal vein",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Dorsal aorta",
+          "latex": "Dorsal aorta",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-I 2016"
+    },
+    {
+      "id": "q74",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following animals has two separate circulatory pathways?",
+      "question_latex": "Which one of the following animals has two separate circulatory pathways?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whale",
+          "latex": "Whale",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Shark",
+          "latex": "Shark",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Frog",
+          "latex": "Frog",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Lizard",
+          "latex": "Lizard",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015"
+    },
+    {
+      "id": "q75",
+      "type": "diagram_based",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_4_Picture_96.jpeg",
+        "alt_text": "Schematic plan of blood circulation in humans with labels A to D."
+      },
+      "question_text": "The given figure shows schematic plan of blood circulation in humans with labels A to D. Identify the label and give its functions.",
+      "question_latex": "The given figure shows schematic plan of blood circulation in humans with labels A to D. Identify the label and give its functions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C Vena cava Takes blood from body parts to right auricle, pCO2 = 45 mm Hg",
+          "latex": "C Vena cava Takes blood from body parts to right auricle, pCO$_2$ = 45 mm Hg",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "D Dorsal aorta Takes blood from heart to body parts, pO2 = 95 mm Hg",
+          "latex": "D Dorsal aorta Takes blood from heart to body parts, pO$_2$ = 95 mm Hg",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "A Pulmonary vein Takes impure blood from body parts, pO2 = 60 mm Hg",
+          "latex": "A Pulmonary vein Takes impure blood from body parts, pO$_2$ = 60 mm Hg",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "B Pulmonary artery Takes blood from heart to lungs, pO2 = 90 mm Hg",
+          "latex": "B Pulmonary artery Takes blood from heart to lungs, pO$_2$ = 90 mm Hg",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2013"
+    },
+    {
+      "id": "q76",
+      "type": "diagram_based",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_5_Picture_8.jpeg",
+        "alt_text": "Blood circulation in humans with labels A to D."
+      },
+      "question_text": "The figure shows blood circulation in humans with labels A to D. Select the option which gives correct identification of label and functions of the part.",
+      "question_latex": "The figure shows blood circulation in humans with labels A to D. Select the option which gives correct identification of label and functions of the part.",
+      "options": [
+        {
+          "id": "a",
+          "text": "B Capillary-Thin without muscle layer and wall two cell layers thick",
+          "latex": "B Capillary-Thin without muscle layer and wall two cell layers thick",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "C Vein-Thin walled and blood flows in jerks/ spurts",
+          "latex": "C Vein-Thin walled and blood flows in jerks/ spurts",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "D Pulmonary vein-Takes oxygenated blood to heart, pO2 = 95 mmHg",
+          "latex": "D Pulmonary vein-Takes oxygenated blood to heart, pO$_2$ = 95 mmHg",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A Artery-Thick walled and blood flows evenly",
+          "latex": "A Artery-Thick walled and blood flows evenly",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Karnataka NEET 2013"
+    },
+    {
+      "id": "q77",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Arteries are best defined as the vessels which",
+      "question_latex": "Arteries are best defined as the vessels which",
+      "options": [
+        {
+          "id": "a",
+          "text": "supply oxygenated blood to the different organs",
+          "latex": "supply oxygenated blood to the different organs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "carry blood away from the heart to different organs",
+          "latex": "carry blood away from the heart to different organs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "break up into capillaries which reunite to form a vein",
+          "latex": "break up into capillaries which reunite to form a vein",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "carry blood from one visceral organ to another visceral organ.",
+          "latex": "carry blood from one visceral organ to another visceral organ.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2011"
+    },
+    {
+      "id": "q78",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Fastest distribution of some injectible material/ medicine and with no risk of any kind can be achieved by injecting it into the",
+      "question_latex": "Fastest distribution of some injectible material/ medicine and with no risk of any kind can be achieved by injecting it into the",
+      "options": [
+        {
+          "id": "a",
+          "text": "muscles",
+          "latex": "muscles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "arteries",
+          "latex": "arteries",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "veins",
+          "latex": "veins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "lymph vessels.",
+          "latex": "lymph vessels.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2010"
+    },
+    {
+      "id": "q79",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Difference between pulmonary artery and pulmonary vein is that, the pulmonary artery has",
+      "question_latex": "Difference between pulmonary artery and pulmonary vein is that, the pulmonary artery has",
+      "options": [
+        {
+          "id": "a",
+          "text": "no endothelium",
+          "latex": "no endothelium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "valves",
+          "latex": "valves",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "thicker walls",
+          "latex": "thicker walls",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "oxygenated blood.",
+          "latex": "oxygenated blood.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2000"
+    },
+    {
+      "id": "q80",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In which point, pulmonary artery is different from pulmonary vein?",
+      "question_latex": "In which point, pulmonary artery is different from pulmonary vein?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Its lumen is broad.",
+          "latex": "Its lumen is broad.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Its wall is thick.",
+          "latex": "Its wall is thick.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "It has valves.",
+          "latex": "It has valves.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "It does not possess endothelium.",
+          "latex": "It does not possess endothelium.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2000"
+    },
+    {
+      "id": "q81",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which vertebrate organ receives only oxygenated blood?",
+      "question_latex": "Which vertebrate organ receives only oxygenated blood?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Spleen",
+          "latex": "Spleen",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Liver",
+          "latex": "Liver",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Gill",
+          "latex": "Gill",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Lung",
+          "latex": "Lung",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1996"
+    },
+    {
+      "id": "q82",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In veins, valves are present to check backward flow of blood flowing at",
+      "question_latex": "In veins, valves are present to check backward flow of blood flowing at",
+      "options": [
+        {
+          "id": "a",
+          "text": "atmospheric pressure",
+          "latex": "atmospheric pressure",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "high pressure",
+          "latex": "high pressure",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "low pressure",
+          "latex": "low pressure",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "all of these.",
+          "latex": "all of these.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q83",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Blood capillaries are made of",
+      "question_latex": "Blood capillaries are made of",
+      "options": [
+        {
+          "id": "a",
+          "text": "endothelium, connective tissue and muscle fibres",
+          "latex": "endothelium, connective tissue and muscle fibres",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "endothelium and muscle fibres",
+          "latex": "endothelium and muscle fibres",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "endothelium and connective tissue",
+          "latex": "endothelium and connective tissue",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "endothelium only.",
+          "latex": "endothelium only.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1993"
+    },
+    {
+      "id": "q84",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Wall of blood capillary is formed of",
+      "question_latex": "Wall of blood capillary is formed of",
+      "options": [
+        {
+          "id": "a",
+          "text": "haemocytes",
+          "latex": "haemocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "parietal cells",
+          "latex": "parietal cells",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "endothelial cells",
+          "latex": "endothelial cells",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "oxyntic cells.",
+          "latex": "oxyntic cells.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q85",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Splenic artery arises from",
+      "question_latex": "Splenic artery arises from",
+      "options": [
+        {
+          "id": "a",
+          "text": "anterior mesenteric artery",
+          "latex": "anterior mesenteric artery",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "coeliac artery",
+          "latex": "coeliac artery",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "posterior mesenteric artery",
+          "latex": "posterior mesenteric artery",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "intestinal artery.",
+          "latex": "intestinal artery.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q86",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A vein possesses a large lumen because",
+      "question_latex": "A vein possesses a large lumen because",
+      "options": [
+        {
+          "id": "a",
+          "text": "tunica media and tunica externa form a single coat",
+          "latex": "tunica media and tunica externa form a single coat",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "tunica interna and tunica media form a single coat",
+          "latex": "tunica interna and tunica media form a single coat",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "tunica interna, tunica media and tunica externa are thin",
+          "latex": "tunica interna, tunica media and tunica externa are thin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "tunica media is a thin coat.",
+          "latex": "tunica media is a thin coat.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1990"
+    },
+    {
+      "id": "q87",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Arteries carry oxygenated blood except",
+      "question_latex": "Arteries carry oxygenated blood except",
+      "options": [
+        {
+          "id": "a",
+          "text": "pulmonary",
+          "latex": "pulmonary",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "cardiac",
+          "latex": "cardiac",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "hepatic",
+          "latex": "hepatic",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "systemic.",
+          "latex": "systemic.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1989"
+    },
+    {
+      "id": "q88",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "How do parasympathetic neural signals affect the working of the heart?",
+      "question_latex": "How do parasympathetic neural signals affect the working of the heart?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reduce both heart rate and cardiac output.",
+          "latex": "Reduce both heart rate and cardiac output.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Heart rate is increased without affecting the cardiac output.",
+          "latex": "Heart rate is increased without affecting the cardiac output.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Both heart rate and cardiac output increase.",
+          "latex": "Both heart rate and cardiac output increase.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Heart rate decreases but cardiac output increases.",
+          "latex": "Heart rate decreases but cardiac output increases.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    },
+    {
+      "id": "q89",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following statements is correct regarding blood pressure?",
+      "question_latex": "Which one of the following statements is correct regarding blood pressure?",
+      "options": [
+        {
+          "id": "a",
+          "text": "130/90 mm Hg is considered high and requires treatment.",
+          "latex": "130/90 mm Hg is considered high and requires treatment.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "100/55 mm Hg is considered an ideal blood pressure.",
+          "latex": "100/55 mm Hg is considered an ideal blood pressure.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "105/50 mm Hg makes one very active.",
+          "latex": "105/50 mm Hg makes one very active.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "190/110 mm Hg may harm vital organs like brain and kidney.",
+          "latex": "190/110 mm Hg may harm vital organs like brain and kidney.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2011"
+    },
+    {
+      "id": "q90",
+      "type": "statement_based",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Given below are four statements (i-iv) regarding human blood circulatory system.",
+      "question_latex": "Given below are four statements (i-iv) regarding human blood circulatory system.",
+      "statements": [
+        {
+          "id": "i",
+          "text": "Arteries are thick-walled and have narrow lumen as compared to veins."
+        },
+        {
+          "id": "ii",
+          "text": "Angina is acute chest pain when the blood circulation to the brain is reduced."
+        },
+        {
+          "id": "iii",
+          "text": "Persons with blood group AB can donate blood to any person with any blood group under ABO system."
+        },
+        {
+          "id": "iv",
+          "text": "Calcium ions play a very important role in blood clotting."
+        }
+      ],
+      "sub_question": "Which two of the above statements are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(i) and (iv)",
+          "latex": "(i) and (iv)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "(i) and (ii)",
+          "latex": "(i) and (ii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "(ii) and (iii)",
+          "latex": "(ii) and (iii)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "(iii) and (iv)",
+          "latex": "(iii) and (iv)",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2010"
+    },
+    {
+      "id": "q91",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The thickening of walls of arteries is called",
+      "question_latex": "The thickening of walls of arteries is called",
+      "options": [
+        {
+          "id": "a",
+          "text": "arteriosclerosis",
+          "latex": "arteriosclerosis",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "arthritis",
+          "latex": "arthritis",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "aneurysm",
+          "latex": "aneurysm",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "both (b) and (c).",
+          "latex": "both (b) and (c).",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1999"
+    },
+    {
+      "id": "q92",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "An adult human with average health has systolic and diastolic pressures as",
+      "question_latex": "An adult human with average health has systolic and diastolic pressures as",
+      "options": [
+        {
+          "id": "a",
+          "text": "120 mm Hg and 80 mm Hg",
+          "latex": "120 mm Hg and 80 mm Hg",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "50 mm Hg and 80 mm Hg",
+          "latex": "50 mm Hg and 80 mm Hg",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "80 mm Hg and 80 mm Hg",
+          "latex": "80 mm Hg and 80 mm Hg",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "70 mm Hg and 120 mm Hg.",
+          "latex": "70 mm Hg and 120 mm Hg.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    }
+  ]
+}

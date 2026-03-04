@@ -1,0 +1,474 @@
+{
+  "table_of_contents": [
+    {
+      "title": "The Living World 1",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          90.05700492858887,
+          94.0473575592041
+        ],
+        [
+          488.5276851654053,
+          94.0473575592041
+        ],
+        [
+          488.5276851654053,
+          158.1787109375
+        ],
+        [
+          90.05700492858887,
+          158.1787109375
+        ]
+      ]
+    },
+    {
+      "title": "1.1 What is Living?",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          45.3662109375,
+          226.2939453125
+        ],
+        [
+          150.67162132263184,
+          226.2939453125
+        ],
+        [
+          150.67162132263184,
+          241.35601234436035
+        ],
+        [
+          45.3662109375,
+          241.35601234436035
+        ]
+      ]
+    },
+    {
+      "title": "1.2 Diversity in the Living World",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          45.087890625,
+          537.353515625
+        ],
+        [
+          216.9476375579834,
+          537.353515625
+        ],
+        [
+          216.9476375579834,
+          553.1560153961182
+        ],
+        [
+          45.087890625,
+          553.1560153961182
+        ]
+      ]
+    },
+    {
+      "title": "1.3 Taxonomic Categories",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          45.087890625,
+          266.02783203125
+        ],
+        [
+          184.87042808532715,
+          266.02783203125
+        ],
+        [
+          184.87042808532715,
+          280.0560245513916
+        ],
+        [
+          45.087890625,
+          280.0560245513916
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          79.04296875,
+          325.81787109375
+        ],
+        [
+          118.0078125,
+          325.81787109375
+        ],
+        [
+          118.0078125,
+          334.14306640625
+        ],
+        [
+          79.04296875,
+          334.14306640625
+        ]
+      ]
+    },
+    {
+      "title": "Column I Column II",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          78.37039756774902,
+          326.1962890625
+        ],
+        [
+          229.74887657165527,
+          326.1962890625
+        ],
+        [
+          229.74887657165527,
+          337.2862186431885
+        ],
+        [
+          78.37039756774902,
+          337.2862186431885
+        ]
+      ]
+    },
+    {
+      "title": "1.4 Taxonomical Aids",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          43.1396484375,
+          65.46630859375
+        ],
+        [
+          161.0996150970459,
+          65.46630859375
+        ],
+        [
+          161.0996150970459,
+          80.44695472717285
+        ],
+        [
+          43.1396484375,
+          80.44695472717285
+        ]
+      ]
+    },
+    {
+      "title": "Column I Column II",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          77.373046875,
+          110.11962890625
+        ],
+        [
+          203.0179958343506,
+          110.11962890625
+        ],
+        [
+          203.0179958343506,
+          122.4482364654541
+        ],
+        [
+          77.373046875,
+          122.4482364654541
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          156.1376953125,
+          110.498046875
+        ],
+        [
+          202.3388671875,
+          110.498046875
+        ],
+        [
+          202.3388671875,
+          119.580078125
+        ],
+        [
+          156.1376953125,
+          119.580078125
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          253.271484375,
+          404.2870121002197
+        ],
+        [
+          311.9480037689209,
+          404.2870121002197
+        ],
+        [
+          311.9480037689209,
+          414.2870121002197
+        ],
+        [
+          253.271484375,
+          414.2870121002197
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          192.59765625,
+          502.0584964752197
+        ],
+        [
+          373.1297359466553,
+          502.0584964752197
+        ],
+        [
+          373.1297359466553,
+          521.4735050201416
+        ],
+        [
+          192.59765625,
+          521.4735050201416
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          262
+        ],
+        [
+          "Line",
+          77
+        ],
+        [
+          "ListItem",
+          44
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          442
+        ],
+        [
+          "Line",
+          97
+        ],
+        [
+          "ListItem",
+          88
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          415
+        ],
+        [
+          "Line",
+          84
+        ],
+        [
+          "ListItem",
+          32
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          340
+        ],
+        [
+          "Line",
+          107
+        ],
+        [
+          "ListItem",
+          23
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\01_The_Living_World"
+}

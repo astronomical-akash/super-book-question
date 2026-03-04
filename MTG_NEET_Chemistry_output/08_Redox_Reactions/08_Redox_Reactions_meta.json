@@ -1,0 +1,383 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Redox Reactions",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          218.203125,
+          111.63330078125
+        ],
+        [
+          487.39130434782606,
+          111.63330078125
+        ],
+        [
+          487.39130434782606,
+          142.66357421875
+        ],
+        [
+          218.203125,
+          142.66357421875
+        ]
+      ]
+    },
+    {
+      "title": "8.1 Classical Idea of Redox Reactions -\nOxidation and Reduction Reactions",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          45.087890625,
+          223.2666015625
+        ],
+        [
+          254.58498023715416,
+          223.2666015625
+        ],
+        [
+          254.58498023715416,
+          253.58180058083255
+        ],
+        [
+          45.087890625,
+          253.58180058083255
+        ]
+      ]
+    },
+    {
+      "title": "8.2 Redox Reactions in Terms of Electron\nTransfer Reactions",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          42.861328125,
+          339.0625
+        ],
+        [
+          263.596837944664,
+          339.0625
+        ],
+        [
+          263.596837944664,
+          366.30859375
+        ],
+        [
+          42.861328125,
+          366.30859375
+        ]
+      ]
+    },
+    {
+      "title": "8.3 Oxidation Number",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.6962890625,
+          437.82958984375
+        ],
+        [
+          170.47430830039525,
+          437.82958984375
+        ],
+        [
+          170.47430830039525,
+          452.20947265625
+        ],
+        [
+          43.6962890625,
+          452.20947265625
+        ]
+      ]
+    },
+    {
+      "title": "Redox Reactions and Electrode Processes",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          296.689453125,
+          437.82958984375
+        ],
+        [
+          527.138671875,
+          437.82958984375
+        ],
+        [
+          527.138671875,
+          452.20947265625
+        ],
+        [
+          296.689453125,
+          452.20947265625
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          255.498046875,
+          666.9651500484027
+        ],
+        [
+          312.4110671936759,
+          666.9651500484027
+        ],
+        [
+          312.4110671936759,
+          676.7182962245886
+        ],
+        [
+          255.498046875,
+          676.7182962245886
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          193.154296875,
+          71.2729912875121
+        ],
+        [
+          380.7509881422925,
+          71.2729912875121
+        ],
+        [
+          380.7509881422925,
+          90.0634765625
+        ],
+        [
+          193.154296875,
+          90.0634765625
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          124
+        ],
+        [
+          "Span",
+          76
+        ],
+        [
+          "ListItem",
+          43
+        ],
+        [
+          "TableCell",
+          25
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "Equation",
+          5
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          176
+        ],
+        [
+          "Line",
+          137
+        ],
+        [
+          "ListItem",
+          70
+        ],
+        [
+          "ListGroup",
+          13
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "Equation",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          120
+        ],
+        [
+          "Line",
+          89
+        ],
+        [
+          "Equation",
+          22
+        ],
+        [
+          "Text",
+          18
+        ],
+        [
+          "ListItem",
+          15
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\08_Redox_Reactions"
+}

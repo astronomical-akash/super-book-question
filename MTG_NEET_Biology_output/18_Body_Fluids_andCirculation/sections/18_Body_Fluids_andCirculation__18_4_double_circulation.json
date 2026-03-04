@@ -1,0 +1,855 @@
+{
+  "metadata": {
+    "subject": "Biology",
+    "chapter": "Body Fluids andCirculation",
+    "chapter_number": "18",
+    "source_book": "MTG NEET Biology",
+    "section": "18.4 Double Circulation",
+    "total_questions": 17,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T10:58:42.585488"
+  },
+  "questions": [
+    {
+      "id": "q71",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The hepatic portal vein drains blood to liver from",
+      "question_latex": "The hepatic portal vein drains blood to liver from",
+      "options": [
+        {
+          "id": "a",
+          "text": "stomach",
+          "latex": "stomach",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "kidneys",
+          "latex": "kidneys",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "intestine",
+          "latex": "intestine",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "heart.",
+          "latex": "heart.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2017"
+    },
+    {
+      "id": "q72",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Blood pressure in the pulmonary artery is",
+      "question_latex": "Blood pressure in the pulmonary artery is",
+      "options": [
+        {
+          "id": "a",
+          "text": "more than that in the pulmonary vein",
+          "latex": "more than that in the pulmonary vein",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "less than that in the venae cavae",
+          "latex": "less than that in the venae cavae",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "same as that in the aorta",
+          "latex": "same as that in the aorta",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "more than that in the carotid.",
+          "latex": "more than that in the carotid.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-I 2016"
+    },
+    {
+      "id": "q73",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In mammals, which blood vessel would normally carry largest amount of urea?",
+      "question_latex": "In mammals, which blood vessel would normally carry largest amount of urea?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hepatic vein",
+          "latex": "Hepatic vein",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Hepatic portal vein",
+          "latex": "Hepatic portal vein",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Renal vein",
+          "latex": "Renal vein",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Dorsal aorta",
+          "latex": "Dorsal aorta",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET-I 2016"
+    },
+    {
+      "id": "q74",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one of the following animals has two separate circulatory pathways?",
+      "question_latex": "Which one of the following animals has two separate circulatory pathways?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whale",
+          "latex": "Whale",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Shark",
+          "latex": "Shark",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Frog",
+          "latex": "Frog",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Lizard",
+          "latex": "Lizard",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2015"
+    },
+    {
+      "id": "q75",
+      "type": "diagram_based",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_4_Picture_96.jpeg",
+        "alt_text": "Schematic plan of blood circulation in humans with labels A to D."
+      },
+      "question_text": "The given figure shows schematic plan of blood circulation in humans with labels A to D. Identify the label and give its functions.",
+      "question_latex": "The given figure shows schematic plan of blood circulation in humans with labels A to D. Identify the label and give its functions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C Vena cava Takes blood from body parts to right auricle, pCO2 = 45 mm Hg",
+          "latex": "C Vena cava Takes blood from body parts to right auricle, pCO$_2$ = 45 mm Hg",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "D Dorsal aorta Takes blood from heart to body parts, pO2 = 95 mm Hg",
+          "latex": "D Dorsal aorta Takes blood from heart to body parts, pO$_2$ = 95 mm Hg",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "A Pulmonary vein Takes impure blood from body parts, pO2 = 60 mm Hg",
+          "latex": "A Pulmonary vein Takes impure blood from body parts, pO$_2$ = 60 mm Hg",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "B Pulmonary artery Takes blood from heart to lungs, pO2 = 90 mm Hg",
+          "latex": "B Pulmonary artery Takes blood from heart to lungs, pO$_2$ = 90 mm Hg",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "NEET 2013"
+    },
+    {
+      "id": "q76",
+      "type": "diagram_based",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": true,
+      "media": {
+        "type": "image",
+        "url": "_page_5_Picture_8.jpeg",
+        "alt_text": "Blood circulation in humans with labels A to D."
+      },
+      "question_text": "The figure shows blood circulation in humans with labels A to D. Select the option which gives correct identification of label and functions of the part.",
+      "question_latex": "The figure shows blood circulation in humans with labels A to D. Select the option which gives correct identification of label and functions of the part.",
+      "options": [
+        {
+          "id": "a",
+          "text": "B Capillary-Thin without muscle layer and wall two cell layers thick",
+          "latex": "B Capillary-Thin without muscle layer and wall two cell layers thick",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "C Vein-Thin walled and blood flows in jerks/ spurts",
+          "latex": "C Vein-Thin walled and blood flows in jerks/ spurts",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "D Pulmonary vein-Takes oxygenated blood to heart, pO2 = 95 mmHg",
+          "latex": "D Pulmonary vein-Takes oxygenated blood to heart, pO$_2$ = 95 mmHg",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A Artery-Thick walled and blood flows evenly",
+          "latex": "A Artery-Thick walled and blood flows evenly",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Karnataka NEET 2013"
+    },
+    {
+      "id": "q77",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Arteries are best defined as the vessels which",
+      "question_latex": "Arteries are best defined as the vessels which",
+      "options": [
+        {
+          "id": "a",
+          "text": "supply oxygenated blood to the different organs",
+          "latex": "supply oxygenated blood to the different organs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "carry blood away from the heart to different organs",
+          "latex": "carry blood away from the heart to different organs",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "break up into capillaries which reunite to form a vein",
+          "latex": "break up into capillaries which reunite to form a vein",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "carry blood from one visceral organ to another visceral organ.",
+          "latex": "carry blood from one visceral organ to another visceral organ.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2011"
+    },
+    {
+      "id": "q78",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Fastest distribution of some injectible material/ medicine and with no risk of any kind can be achieved by injecting it into the",
+      "question_latex": "Fastest distribution of some injectible material/ medicine and with no risk of any kind can be achieved by injecting it into the",
+      "options": [
+        {
+          "id": "a",
+          "text": "muscles",
+          "latex": "muscles",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "arteries",
+          "latex": "arteries",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "veins",
+          "latex": "veins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "lymph vessels.",
+          "latex": "lymph vessels.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2010"
+    },
+    {
+      "id": "q79",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Difference between pulmonary artery and pulmonary vein is that, the pulmonary artery has",
+      "question_latex": "Difference between pulmonary artery and pulmonary vein is that, the pulmonary artery has",
+      "options": [
+        {
+          "id": "a",
+          "text": "no endothelium",
+          "latex": "no endothelium",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "valves",
+          "latex": "valves",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "thicker walls",
+          "latex": "thicker walls",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "oxygenated blood.",
+          "latex": "oxygenated blood.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2000"
+    },
+    {
+      "id": "q80",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In which point, pulmonary artery is different from pulmonary vein?",
+      "question_latex": "In which point, pulmonary artery is different from pulmonary vein?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Its lumen is broad.",
+          "latex": "Its lumen is broad.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Its wall is thick.",
+          "latex": "Its wall is thick.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "It has valves.",
+          "latex": "It has valves.",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "It does not possess endothelium.",
+          "latex": "It does not possess endothelium.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2000"
+    },
+    {
+      "id": "q81",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which vertebrate organ receives only oxygenated blood?",
+      "question_latex": "Which vertebrate organ receives only oxygenated blood?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Spleen",
+          "latex": "Spleen",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Liver",
+          "latex": "Liver",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Gill",
+          "latex": "Gill",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Lung",
+          "latex": "Lung",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1996"
+    },
+    {
+      "id": "q82",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In veins, valves are present to check backward flow of blood flowing at",
+      "question_latex": "In veins, valves are present to check backward flow of blood flowing at",
+      "options": [
+        {
+          "id": "a",
+          "text": "atmospheric pressure",
+          "latex": "atmospheric pressure",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "high pressure",
+          "latex": "high pressure",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "low pressure",
+          "latex": "low pressure",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "all of these.",
+          "latex": "all of these.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1995"
+    },
+    {
+      "id": "q83",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Blood capillaries are made of",
+      "question_latex": "Blood capillaries are made of",
+      "options": [
+        {
+          "id": "a",
+          "text": "endothelium, connective tissue and muscle fibres",
+          "latex": "endothelium, connective tissue and muscle fibres",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "endothelium and muscle fibres",
+          "latex": "endothelium and muscle fibres",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "endothelium and connective tissue",
+          "latex": "endothelium and connective tissue",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "endothelium only.",
+          "latex": "endothelium only.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1993"
+    },
+    {
+      "id": "q84",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Wall of blood capillary is formed of",
+      "question_latex": "Wall of blood capillary is formed of",
+      "options": [
+        {
+          "id": "a",
+          "text": "haemocytes",
+          "latex": "haemocytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "parietal cells",
+          "latex": "parietal cells",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "endothelial cells",
+          "latex": "endothelial cells",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "oxyntic cells.",
+          "latex": "oxyntic cells.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q85",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Splenic artery arises from",
+      "question_latex": "Splenic artery arises from",
+      "options": [
+        {
+          "id": "a",
+          "text": "anterior mesenteric artery",
+          "latex": "anterior mesenteric artery",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "coeliac artery",
+          "latex": "coeliac artery",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "posterior mesenteric artery",
+          "latex": "posterior mesenteric artery",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "intestinal artery.",
+          "latex": "intestinal artery.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    },
+    {
+      "id": "q86",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A vein possesses a large lumen because",
+      "question_latex": "A vein possesses a large lumen because",
+      "options": [
+        {
+          "id": "a",
+          "text": "tunica media and tunica externa form a single coat",
+          "latex": "tunica media and tunica externa form a single coat",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "tunica interna and tunica media form a single coat",
+          "latex": "tunica interna and tunica media form a single coat",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "tunica interna, tunica media and tunica externa are thin",
+          "latex": "tunica interna, tunica media and tunica externa are thin",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "tunica media is a thin coat.",
+          "latex": "tunica media is a thin coat.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1990"
+    },
+    {
+      "id": "q87",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "Body Fluids andCirculation",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Arteries carry oxygenated blood except",
+      "question_latex": "Arteries carry oxygenated blood except",
+      "options": [
+        {
+          "id": "a",
+          "text": "pulmonary",
+          "latex": "pulmonary",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "cardiac",
+          "latex": "cardiac",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "hepatic",
+          "latex": "hepatic",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "systemic.",
+          "latex": "systemic.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1989"
+    }
+  ]
+}

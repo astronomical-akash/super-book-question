@@ -1,0 +1,588 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Units and\nMeasurements",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          228.779296875,
+          82.87353515625
+        ],
+        [
+          473.87351778656125,
+          82.87353515625
+        ],
+        [
+          473.87351778656125,
+          166.88232421875
+        ],
+        [
+          228.779296875,
+          166.88232421875
+        ]
+      ]
+    },
+    {
+      "title": "2.2 The International System of Units",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          45.64453125,
+          225.91552734375
+        ],
+        [
+          244.07114624505928,
+          225.91552734375
+        ],
+        [
+          244.07114624505928,
+          240.29541015625
+        ],
+        [
+          45.64453125,
+          240.29541015625
+        ]
+      ]
+    },
+    {
+      "title": "2.6 Accuracy, Precision of Instruments and\nErrors in Measurement",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.41796875,
+          413.61083984375
+        ],
+        [
+          278.6166007905138,
+          413.61083984375
+        ],
+        [
+          278.6166007905138,
+          441.89254598257503
+        ],
+        [
+          43.41796875,
+          441.89254598257503
+        ]
+      ]
+    },
+    {
+      "title": "2.7 Significant Figures",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          43.41796875,
+          145.69091796875
+        ],
+        [
+          171.22529644268775,
+          145.69091796875
+        ],
+        [
+          171.22529644268775,
+          160.07080078125
+        ],
+        [
+          43.41796875,
+          160.07080078125
+        ]
+      ]
+    },
+    {
+      "title": "2.8 Dimensions of Physical Quantities",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          43.41796875,
+          221.37451171875
+        ],
+        [
+          248.57707509881422,
+          221.37451171875
+        ],
+        [
+          248.57707509881422,
+          235.75439453125
+        ],
+        [
+          43.41796875,
+          235.75439453125
+        ]
+      ]
+    },
+    {
+      "title": "2.9 Dimensional Formulae and Dimensional\nEquations",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          293.349609375,
+          624.76806640625
+        ],
+        [
+          528.695652173913,
+          624.76806640625
+        ],
+        [
+          528.695652173913,
+          652.77099609375
+        ],
+        [
+          293.349609375,
+          652.77099609375
+        ]
+      ]
+    },
+    {
+      "title": "2.10 Dimensional Analysis and its Applications",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          42.3046875,
+          383.33740234375
+        ],
+        [
+          279.3675889328063,
+          383.33740234375
+        ],
+        [
+          279.3675889328063,
+          397.71728515625
+        ],
+        [
+          42.3046875,
+          397.71728515625
+        ]
+      ]
+    },
+    {
+      "title": "(1989)",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          497.080078125,
+          176.72119140625
+        ],
+        [
+          527.9446640316205,
+          176.72119140625
+        ],
+        [
+          527.9446640316205,
+          187.56050338818974
+        ],
+        [
+          497.080078125,
+          187.56050338818974
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          254.1064453125,
+          214.56298828125
+        ],
+        [
+          313.6669921875,
+          214.56298828125
+        ],
+        [
+          313.6669921875,
+          224.40185546875
+        ],
+        [
+          254.1064453125,
+          224.40185546875
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          195.25691699604744,
+          333.10745401742497
+        ],
+        [
+          373.24110671936756,
+          333.10745401742497
+        ],
+        [
+          373.24110671936756,
+          353.4423828125
+        ],
+        [
+          195.25691699604744,
+          353.4423828125
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          137
+        ],
+        [
+          "Line",
+          105
+        ],
+        [
+          "ListItem",
+          60
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          205
+        ],
+        [
+          "Line",
+          132
+        ],
+        [
+          "ListItem",
+          104
+        ],
+        [
+          "ListGroup",
+          14
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          231
+        ],
+        [
+          "Line",
+          124
+        ],
+        [
+          "ListItem",
+          79
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          160
+        ],
+        [
+          "Span",
+          136
+        ],
+        [
+          "ListItem",
+          21
+        ],
+        [
+          "Equation",
+          12
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          69
+        ],
+        [
+          "Span",
+          68
+        ],
+        [
+          "Equation",
+          30
+        ],
+        [
+          "Text",
+          28
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          114
+        ],
+        [
+          "Span",
+          109
+        ],
+        [
+          "Text",
+          37
+        ],
+        [
+          "Equation",
+          24
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          138
+        ],
+        [
+          "Span",
+          86
+        ],
+        [
+          "Equation",
+          39
+        ],
+        [
+          "Text",
+          36
+        ],
+        [
+          "PageHeader",
+          4
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\02_Units_andMeasurements"
+}

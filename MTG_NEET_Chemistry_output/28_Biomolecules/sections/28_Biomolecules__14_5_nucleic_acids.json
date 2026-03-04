@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "chapter_number": "28",
+    "source_book": "MTG NEET Chemistry",
+    "section": "14.5 Nucleic Acids",
+    "total_questions": 5,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T09:54:37.343856"
+  },
+  "questions": [
+    {
+      "id": "q47",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The hormone that helps in the conversion of glucose to glycogen is",
+      "question_latex": "The hormone that helps in the conversion of glucose to glycogen is",
+      "options": [
+        {
+          "id": "a",
+          "text": "cortisone",
+          "latex": "cortisone",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "bile acids",
+          "latex": "bile acids",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "adrenaline",
+          "latex": "adrenaline",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "insulin.",
+          "latex": "insulin.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2004"
+    },
+    {
+      "id": "q48",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which one is responsible for production of energy in biochemical reaction?",
+      "question_latex": "Which one is responsible for production of energy in biochemical reaction?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thyroxine",
+          "latex": "Thyroxine",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Adrenaline",
+          "latex": "Adrenaline",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Oestrogen",
+          "latex": "Oestrogen",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Progesterone",
+          "latex": "Progesterone",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2000"
+    },
+    {
+      "id": "q49",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The cell membranes are mainly composed of",
+      "question_latex": "The cell membranes are mainly composed of",
+      "options": [
+        {
+          "id": "a",
+          "text": "fats",
+          "latex": "fats",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "proteins",
+          "latex": "proteins",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "phospholipids",
+          "latex": "phospholipids",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "carbohydrates.",
+          "latex": "carbohydrates.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2005"
+    },
+    {
+      "id": "q50",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Phospholipids are esters of glycerol with",
+      "question_latex": "Phospholipids are esters of glycerol with",
+      "options": [
+        {
+          "id": "a",
+          "text": "three carboxylic acid residues",
+          "latex": "three carboxylic acid residues",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "two carboxylic acid residues and one phosphate group",
+          "latex": "two carboxylic acid residues and one phosphate group",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "one carboxylic acid residue and two phosphate groups",
+          "latex": "one carboxylic acid residue and two phosphate groups",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "three phosphate groups.",
+          "latex": "three phosphate groups.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q51",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "The number of molecules of ATP produced in the lipid metabolism of a molecule of palmitic acid is",
+      "question_latex": "The number of molecules of ATP produced in the lipid metabolism of a molecule of palmitic acid is",
+      "options": [
+        {
+          "id": "a",
+          "text": "56",
+          "latex": "56",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "36",
+          "latex": "36",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "130",
+          "latex": "130",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "86",
+          "latex": "86",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    }
+  ]
+}

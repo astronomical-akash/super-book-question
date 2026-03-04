@@ -1,0 +1,256 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Mechanical\nProperties of Solids",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          195.9375,
+          80.9814453125
+        ],
+        [
+          510.67193675889325,
+          80.9814453125
+        ],
+        [
+          510.67193675889325,
+          173.3154296875
+        ],
+        [
+          195.9375,
+          173.3154296875
+        ]
+      ]
+    },
+    {
+      "title": "9.5 Stress-Strain Curve",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          47.0361328125,
+          224.7802734375
+        ],
+        [
+          171.22529644268775,
+          224.7802734375
+        ],
+        [
+          171.22529644268775,
+          238.4033203125
+        ],
+        [
+          47.0361328125,
+          238.4033203125
+        ]
+      ]
+    },
+    {
+      "title": "9.6 Elastic Moduli",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          45.64453125,
+          348.9013671875
+        ],
+        [
+          146.44268774703556,
+          348.9013671875
+        ],
+        [
+          146.44268774703556,
+          362.5244140625
+        ],
+        [
+          45.64453125,
+          362.5244140625
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          256.0546875,
+          66.77153920619556
+        ],
+        [
+          311.71875,
+          66.77153920619556
+        ],
+        [
+          311.71875,
+          76.81884765625
+        ],
+        [
+          256.0546875,
+          76.81884765625
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          194.82421875,
+          123.03969022265247
+        ],
+        [
+          373.24110671936756,
+          123.03969022265247
+        ],
+        [
+          373.24110671936756,
+          142.66357421875
+        ],
+        [
+          194.82421875,
+          142.66357421875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          146
+        ],
+        [
+          "Line",
+          81
+        ],
+        [
+          "ListItem",
+          48
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          104
+        ],
+        [
+          "Line",
+          87
+        ],
+        [
+          "Text",
+          26
+        ],
+        [
+          "Equation",
+          18
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          31
+        ],
+        [
+          "Span",
+          26
+        ],
+        [
+          "Equation",
+          12
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\09_MechanicalProperties_of_Solids"
+}

@@ -1,0 +1,382 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Reproduction in \nOrganisms",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          220.986328125,
+          84.0087890625
+        ],
+        [
+          491.55743980407715,
+          84.0087890625
+        ],
+        [
+          491.55743980407715,
+          176.3427734375
+        ],
+        [
+          220.986328125,
+          176.3427734375
+        ]
+      ]
+    },
+    {
+      "title": "1.0 Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          45.087890625,
+          226.67236328125
+        ],
+        [
+          137.42360496520996,
+          226.67236328125
+        ],
+        [
+          137.42360496520996,
+          241.1059513092041
+        ],
+        [
+          45.087890625,
+          241.1059513092041
+        ]
+      ]
+    },
+    {
+      "title": "1.1 Asexual Reproduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.41796875,
+          366.68701171875
+        ],
+        [
+          184.33041954040527,
+          366.68701171875
+        ],
+        [
+          184.33041954040527,
+          382.0570011138916
+        ],
+        [
+          43.41796875,
+          382.0570011138916
+        ]
+      ]
+    },
+    {
+      "title": "Mode of reproduction Example",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          75.146484375,
+          616.064453125
+        ],
+        [
+          221.44550132751465,
+          616.064453125
+        ],
+        [
+          221.44550132751465,
+          628.1232242584229
+        ],
+        [
+          75.146484375,
+          628.1232242584229
+        ]
+      ]
+    },
+    {
+      "title": "1.2 Sexual Reproduction",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          45.3662109375,
+          64.70947265625
+        ],
+        [
+          179.5166015625,
+          64.70947265625
+        ],
+        [
+          179.5166015625,
+          80.19695472717285
+        ],
+        [
+          45.3662109375,
+          80.19695472717285
+        ]
+      ]
+    },
+    {
+      "title": "Column I Column II",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          77.9296875,
+          331.87255859375
+        ],
+        [
+          240.01999473571777,
+          331.87255859375
+        ],
+        [
+          240.01999473571777,
+          342.8001956939697
+        ],
+        [
+          77.9296875,
+          342.8001956939697
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          190.927734375,
+          330.35888671875
+        ],
+        [
+          238.798828125,
+          330.35888671875
+        ],
+        [
+          238.798828125,
+          338.68408203125
+        ],
+        [
+          190.927734375,
+          338.68408203125
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          256.3330078125,
+          667.90771484375
+        ],
+        [
+          313.6669921875,
+          667.90771484375
+        ],
+        [
+          313.6669921875,
+          678.6969928741455
+        ],
+        [
+          256.3330078125,
+          678.6969928741455
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          194.82421875,
+          71.83953285217285
+        ],
+        [
+          373.1297359466553,
+          71.83953285217285
+        ],
+        [
+          373.1297359466553,
+          91.2545108795166
+        ],
+        [
+          194.82421875,
+          91.2545108795166
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          347
+        ],
+        [
+          "Line",
+          79
+        ],
+        [
+          "ListItem",
+          64
+        ],
+        [
+          "Text",
+          17
+        ],
+        [
+          "ListGroup",
+          10
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          514
+        ],
+        [
+          "Line",
+          89
+        ],
+        [
+          "ListItem",
+          84
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          303
+        ],
+        [
+          "Line",
+          97
+        ],
+        [
+          "ListItem",
+          16
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          281
+        ],
+        [
+          "Line",
+          89
+        ],
+        [
+          "ListItem",
+          14
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\23_Reproduction_inOrganisms"
+}

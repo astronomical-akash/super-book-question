@@ -1,0 +1,1128 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Systems of\nParticles and\nRotational Motion",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          206.52173913043478,
+          60.92529296875
+        ],
+        [
+          500.15810276679844,
+          60.92529296875
+        ],
+        [
+          500.15810276679844,
+          191.85791015625
+        ],
+        [
+          206.52173913043478,
+          191.85791015625
+        ]
+      ]
+    },
+    {
+      "title": "7.2 Centre of Mass",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          44.53125,
+          231.97021484375
+        ],
+        [
+          152.4505928853755,
+          231.97021484375
+        ],
+        [
+          152.4505928853755,
+          246.35009765625
+        ],
+        [
+          44.53125,
+          246.35009765625
+        ]
+      ]
+    },
+    {
+      "title": "7.3 Motion of Centre of Mass",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          293.90625,
+          278.13720703125
+        ],
+        [
+          454.3478260869565,
+          278.13720703125
+        ],
+        [
+          454.3478260869565,
+          291.84414327202325
+        ],
+        [
+          293.90625,
+          291.0939012584705
+        ]
+      ]
+    },
+    {
+      "title": "7.5 Vector Product of Two Vectors",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          293.349609375,
+          543.408203125
+        ],
+        [
+          474.62450592885375,
+          543.408203125
+        ],
+        [
+          474.62450592885375,
+          558.544921875
+        ],
+        [
+          293.349609375,
+          558.544921875
+        ]
+      ]
+    },
+    {
+      "title": "7.6 Angular Velocity and its Relation with\nLinear Velocity",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          42.3046875,
+          189.9658203125
+        ],
+        [
+          280.1185770750988,
+          189.9658203125
+        ],
+        [
+          280.1185770750988,
+          218.7255859375
+        ],
+        [
+          42.3046875,
+          218.7255859375
+        ]
+      ]
+    },
+    {
+      "title": "(1999)",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          228.5009765625,
+          270.56884765625
+        ],
+        [
+          280.1185770750988,
+          270.56884765625
+        ],
+        [
+          280.1185770750988,
+          283.43505859375
+        ],
+        [
+          228.5009765625,
+          283.43505859375
+        ]
+      ]
+    },
+    {
+      "title": "7.7 Torque and Angular Momentum",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          43.974609375,
+          291.00341796875
+        ],
+        [
+          234.3083003952569,
+          291.00341796875
+        ],
+        [
+          234.3083003952569,
+          305.38330078125
+        ],
+        [
+          43.974609375,
+          305.38330078125
+        ]
+      ]
+    },
+    {
+      "title": "7.8 Equilibrium of a Rigid Body",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          291.6796875,
+          603.955078125
+        ],
+        [
+          463.3596837944664,
+          603.955078125
+        ],
+        [
+          463.3596837944664,
+          619.091796875
+        ],
+        [
+          291.6796875,
+          619.091796875
+        ]
+      ]
+    },
+    {
+      "title": "7.9 Moment of Inertia",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          296.6403162055336,
+          65.46630859375
+        ],
+        [
+          418.037109375,
+          65.46630859375
+        ],
+        [
+          418.037109375,
+          78.7754114230397
+        ],
+        [
+          296.6403162055336,
+          78.33251953125
+        ]
+      ]
+    },
+    {
+      "title": "7.10 Theorems of Perpendicular and Parallel\nAxes",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          42.861328125,
+          613.7939453125
+        ],
+        [
+          278.6166007905138,
+          613.7939453125
+        ],
+        [
+          278.6166007905138,
+          639.9564375605034
+        ],
+        [
+          42.861328125,
+          639.9564375605034
+        ]
+      ]
+    },
+    {
+      "title": "7.11 Kinematics of Rotational Motion about\na Fixed Axis",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          43.41796875,
+          292.8955078125
+        ],
+        [
+          280.1185770750988,
+          292.8955078125
+        ],
+        [
+          280.1185770750988,
+          318.6279296875
+        ],
+        [
+          43.41796875,
+          318.6279296875
+        ]
+      ]
+    },
+    {
+      "title": "7.12 Dynamics of Rotational Motion about a\nFixed Axis",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          42.861328125,
+          378.41796875
+        ],
+        [
+          279.3675889328063,
+          378.41796875
+        ],
+        [
+          279.3675889328063,
+          402.87996127783157
+        ],
+        [
+          42.861328125,
+          402.87996127783157
+        ]
+      ]
+    },
+    {
+      "title": "7.13 Angular Momentum in case of Rotation about a Fixed Axis",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          42.861328125,
+          338.3056640625
+        ],
+        [
+          279.3675889328063,
+          338.3056640625
+        ],
+        [
+          279.3675889328063,
+          364.0380859375
+        ],
+        [
+          42.861328125,
+          364.0380859375
+        ]
+      ]
+    },
+    {
+      "title": "7.14 Rolling Motion",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          43.1396484375,
+          230.078125
+        ],
+        [
+          152.4505928853755,
+          230.078125
+        ],
+        [
+          152.4505928853755,
+          245.21484375
+        ],
+        [
+          43.1396484375,
+          245.21484375
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          256.0546875,
+          351.863504356244
+        ],
+        [
+          312.4110671936759,
+          351.863504356244
+        ],
+        [
+          312.4110671936759,
+          362.14599609375
+        ],
+        [
+          256.0546875,
+          362.14599609375
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          195.25691699604744,
+          531.9215876089062
+        ],
+        [
+          374.74308300395256,
+          531.9215876089062
+        ],
+        [
+          374.74308300395256,
+          551.7333984375
+        ],
+        [
+          195.25691699604744,
+          551.7333984375
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 16,
+      "polygon": [
+        [
+          211.859375,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          211.859375,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          161
+        ],
+        [
+          "Line",
+          96
+        ],
+        [
+          "ListItem",
+          58
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          234
+        ],
+        [
+          "Line",
+          107
+        ],
+        [
+          "ListItem",
+          70
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          181
+        ],
+        [
+          "Line",
+          115
+        ],
+        [
+          "ListItem",
+          73
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          178
+        ],
+        [
+          "Line",
+          106
+        ],
+        [
+          "ListItem",
+          63
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Figure",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          214
+        ],
+        [
+          "Line",
+          117
+        ],
+        [
+          "ListItem",
+          54
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          123
+        ],
+        [
+          "Span",
+          90
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "Equation",
+          9
+        ],
+        [
+          "ListItem",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          173
+        ],
+        [
+          "Line",
+          112
+        ],
+        [
+          "ListItem",
+          55
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          262
+        ],
+        [
+          "Line",
+          217
+        ],
+        [
+          "ListItem",
+          27
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "Equation",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          72
+        ],
+        [
+          "Span",
+          67
+        ],
+        [
+          "Equation",
+          29
+        ],
+        [
+          "Text",
+          14
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          3
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          89
+        ],
+        [
+          "Line",
+          76
+        ],
+        [
+          "Text",
+          27
+        ],
+        [
+          "Equation",
+          16
+        ],
+        [
+          "Picture",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          97
+        ],
+        [
+          "Line",
+          74
+        ],
+        [
+          "Text",
+          22
+        ],
+        [
+          "Equation",
+          19
+        ],
+        [
+          "Picture",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          96
+        ],
+        [
+          "Line",
+          79
+        ],
+        [
+          "Text",
+          30
+        ],
+        [
+          "Equation",
+          23
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          83
+        ],
+        [
+          "Line",
+          73
+        ],
+        [
+          "Text",
+          32
+        ],
+        [
+          "Equation",
+          23
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 13,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          93
+        ],
+        [
+          "Line",
+          80
+        ],
+        [
+          "Text",
+          32
+        ],
+        [
+          "Equation",
+          30
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 14,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          88
+        ],
+        [
+          "Span",
+          53
+        ],
+        [
+          "Equation",
+          24
+        ],
+        [
+          "Text",
+          20
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 15,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          98
+        ],
+        [
+          "Span",
+          81
+        ],
+        [
+          "Text",
+          27
+        ],
+        [
+          "Equation",
+          14
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 16,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\07_Systems_ofParticles_andRotational_Motion"
+}

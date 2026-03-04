@@ -1,0 +1,417 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Kinetic Theory",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          235.8102766798419,
+          111.2548828125
+        ],
+        [
+          470.1185770750988,
+          111.2548828125
+        ],
+        [
+          470.1185770750988,
+          149.0966796875
+        ],
+        [
+          235.8102766798419,
+          149.0966796875
+        ]
+      ]
+    },
+    {
+      "title": "13.3 Behaviour of Gases",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.6962890625,
+          226.67236328125
+        ],
+        [
+          172.72727272727272,
+          226.67236328125
+        ],
+        [
+          172.72727272727272,
+          239.53857421875
+        ],
+        [
+          43.6962890625,
+          239.53857421875
+        ]
+      ]
+    },
+    {
+      "title": "13.4 Kinetic Theory of an Ideal Gas",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          294.3873517786561,
+          528.271484375
+        ],
+        [
+          475.927734375,
+          528.271484375
+        ],
+        [
+          475.927734375,
+          543.408203125
+        ],
+        [
+          294.3873517786561,
+          543.408203125
+        ]
+      ]
+    },
+    {
+      "title": "13.5 Law of Equipartition of Energy",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          43.55731225296443,
+          576.708984375
+        ],
+        [
+          229.80237154150197,
+          576.708984375
+        ],
+        [
+          229.80237154150197,
+          591.845703125
+        ],
+        [
+          43.55731225296443,
+          591.845703125
+        ]
+      ]
+    },
+    {
+      "title": "13.6 Specific Heat Capacity",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          292.8853754940711,
+          179.74853515625
+        ],
+        [
+          437.82608695652175,
+          179.74853515625
+        ],
+        [
+          437.82608695652175,
+          194.12841796875
+        ],
+        [
+          292.8853754940711,
+          194.12841796875
+        ]
+      ]
+    },
+    {
+      "title": "13.7 Mean Free Path",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          293.349609375,
+          66.22314453125
+        ],
+        [
+          402.5296442687747,
+          66.22314453125
+        ],
+        [
+          402.5296442687747,
+          79.08935546875
+        ],
+        [
+          293.349609375,
+          79.08935546875
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          254.384765625,
+          253.91845703125
+        ],
+        [
+          313.9130434782609,
+          253.91845703125
+        ],
+        [
+          313.9130434782609,
+          264.08518877057116
+        ],
+        [
+          254.384765625,
+          264.08518877057116
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          195.25691699604744,
+          342.1103581800581
+        ],
+        [
+          374.74308300395256,
+          342.1103581800581
+        ],
+        [
+          374.74308300395256,
+          362.5244140625
+        ],
+        [
+          195.25691699604744,
+          362.5244140625
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          147
+        ],
+        [
+          "Line",
+          89
+        ],
+        [
+          "ListItem",
+          52
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          174
+        ],
+        [
+          "Line",
+          97
+        ],
+        [
+          "ListItem",
+          79
+        ],
+        [
+          "ListGroup",
+          13
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "PageHeader",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          166
+        ],
+        [
+          "Line",
+          108
+        ],
+        [
+          "ListItem",
+          37
+        ],
+        [
+          "Text",
+          23
+        ],
+        [
+          "ListGroup",
+          7
+        ],
+        [
+          "Equation",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          77
+        ],
+        [
+          "Line",
+          67
+        ],
+        [
+          "Equation",
+          22
+        ],
+        [
+          "ListItem",
+          16
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\13_Kinetic_Theory"
+}

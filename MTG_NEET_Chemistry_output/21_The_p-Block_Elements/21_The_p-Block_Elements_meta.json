@@ -1,0 +1,1195 @@
+{
+  "table_of_contents": [
+    {
+      "title": "The p-Block Elements",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          186.99604743083003,
+          111.63330078125
+        ],
+        [
+          518.9328063241106,
+          111.63330078125
+        ],
+        [
+          518.9328063241106,
+          147.20458984375
+        ],
+        [
+          186.99604743083003,
+          147.20458984375
+        ]
+      ]
+    },
+    {
+      "title": "7.1 Group 15 Elements",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.6962890625,
+          226.2939453125
+        ],
+        [
+          174.22924901185772,
+          226.2939453125
+        ],
+        [
+          174.22924901185772,
+          240.82768635043564
+        ],
+        [
+          43.6962890625,
+          239.9169921875
+        ]
+      ]
+    },
+    {
+      "title": "7.2 Dinitrogen",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          42.3046875,
+          664.88037109375
+        ],
+        [
+          132.92490118577075,
+          664.88037109375
+        ],
+        [
+          132.92490118577075,
+          679.26025390625
+        ],
+        [
+          42.3046875,
+          679.26025390625
+        ]
+      ]
+    },
+    {
+      "title": "7.3 Ammonia",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          293.6279296875,
+          459.77783203125
+        ],
+        [
+          376.24505928853756,
+          459.77783203125
+        ],
+        [
+          376.24505928853756,
+          472.64404296875
+        ],
+        [
+          293.6279296875,
+          472.64404296875
+        ]
+      ]
+    },
+    {
+      "title": "7.4 Oxides of Nitrogen",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          291.6796875,
+          622.49755859375
+        ],
+        [
+          424.30830039525694,
+          622.49755859375
+        ],
+        [
+          424.30830039525694,
+          636.87744140625
+        ],
+        [
+          291.6796875,
+          636.87744140625
+        ]
+      ]
+    },
+    {
+      "title": "7.5 Nitric Acid",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          43.41796875,
+          65.8447265625
+        ],
+        [
+          129.92094861660078,
+          65.8447265625
+        ],
+        [
+          129.92094861660078,
+          79.4677734375
+        ],
+        [
+          43.41796875,
+          79.4677734375
+        ]
+      ]
+    },
+    {
+      "title": "7.6 Phosphorus - Allotropic Forms",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          44.53125,
+          275.86669921875
+        ],
+        [
+          229.80237154150197,
+          275.86669921875
+        ],
+        [
+          229.80237154150197,
+          290.24658203125
+        ],
+        [
+          44.53125,
+          290.24658203125
+        ]
+      ]
+    },
+    {
+      "title": "7.7 Phosphine",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          43.41796875,
+          443.505859375
+        ],
+        [
+          130.67193675889328,
+          443.505859375
+        ],
+        [
+          129.92094861660078,
+          458.642578125
+        ],
+        [
+          43.41796875,
+          458.642578125
+        ]
+      ]
+    },
+    {
+      "title": "7.8 Phosphorus Halides",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          41.748046875,
+          600.927734375
+        ],
+        [
+          176.4822134387352,
+          600.927734375
+        ],
+        [
+          176.4822134387352,
+          616.064453125
+        ],
+        [
+          41.748046875,
+          616.064453125
+        ]
+      ]
+    },
+    {
+      "title": "7.9 Oxoacids of Phosphorus",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          295.01953125,
+          111.2548828125
+        ],
+        [
+          448.65234375,
+          111.2548828125
+        ],
+        [
+          448.65234375,
+          124.8779296875
+        ],
+        [
+          295.01953125,
+          124.8779296875
+        ]
+      ]
+    },
+    {
+      "title": "7.10 Group 16 Elements",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          42.3046875,
+          365.17333984375
+        ],
+        [
+          174.22924901185772,
+          365.17333984375
+        ],
+        [
+          174.22924901185772,
+          379.55322265625
+        ],
+        [
+          42.3046875,
+          379.55322265625
+        ]
+      ]
+    },
+    {
+      "title": "7.11 Dioxygen",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          40.634765625,
+          582.763671875
+        ],
+        [
+          125.41501976284584,
+          582.763671875
+        ],
+        [
+          125.41501976284584,
+          597.9428848015489
+        ],
+        [
+          40.634765625,
+          597.9428848015489
+        ]
+      ]
+    },
+    {
+      "title": "7.12 Simple Oxides",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          292.79296875,
+          212.6708984375
+        ],
+        [
+          399.52569169960475,
+          212.6708984375
+        ],
+        [
+          399.52569169960475,
+          226.2939453125
+        ],
+        [
+          292.79296875,
+          226.2939453125
+        ]
+      ]
+    },
+    {
+      "title": "7.13 Ozone",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          293.6363636363636,
+          392.7978515625
+        ],
+        [
+          360.703125,
+          392.7978515625
+        ],
+        [
+          360.703125,
+          406.4208984375
+        ],
+        [
+          293.6363636363636,
+          406.4208984375
+        ]
+      ]
+    },
+    {
+      "title": "7.15 Sulphur Dioxide",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          291.9580078125,
+          525.62255859375
+        ],
+        [
+          409.2885375494071,
+          525.62255859375
+        ],
+        [
+          409.2885375494071,
+          540.00244140625
+        ],
+        [
+          291.9580078125,
+          540.00244140625
+        ]
+      ]
+    },
+    {
+      "title": "7.16 Oxoacids of Sulphur",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          42.055335968379445,
+          65.8447265625
+        ],
+        [
+          179.48616600790513,
+          65.8447265625
+        ],
+        [
+          179.48616600790513,
+          79.4677734375
+        ],
+        [
+          42.055335968379445,
+          79.4677734375
+        ]
+      ]
+    },
+    {
+      "title": "7.17 Sulphuric Acid",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          42.861328125,
+          345.49560546875
+        ],
+        [
+          150.19762845849803,
+          345.49560546875
+        ],
+        [
+          150.19762845849803,
+          359.87548828125
+        ],
+        [
+          42.861328125,
+          359.87548828125
+        ]
+      ]
+    },
+    {
+      "title": "List I\n(Substances)",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          76.259765625,
+          401.50146484375
+        ],
+        [
+          135.263671875,
+          401.50146484375
+        ],
+        [
+          135.263671875,
+          423.13649564375606
+        ],
+        [
+          76.259765625,
+          423.13649564375606
+        ]
+      ]
+    },
+    {
+      "title": "List II\n(Processes)",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          181.1865234375,
+          401.50146484375
+        ],
+        [
+          233.55731225296444,
+          401.50146484375
+        ],
+        [
+          233.55731225296444,
+          423.13649564375606
+        ],
+        [
+          181.1865234375,
+          423.13649564375606
+        ]
+      ]
+    },
+    {
+      "title": "7.18 Group 17 Elements",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          42.0263671875,
+          555.13916015625
+        ],
+        [
+          174.22924901185772,
+          555.13916015625
+        ],
+        [
+          174.22924901185772,
+          571.03271484375
+        ],
+        [
+          42.0263671875,
+          571.03271484375
+        ]
+      ]
+    },
+    {
+      "title": "7.19 Chlorine",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          42.0263671875,
+          65.46630859375
+        ],
+        [
+          120.15810276679842,
+          65.46630859375
+        ],
+        [
+          120.15810276679842,
+          78.7754114230397
+        ],
+        [
+          42.0263671875,
+          78.7754114230397
+        ]
+      ]
+    },
+    {
+      "title": "7.20 Hydrogen Chloride",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          39.521484375,
+          664.501953125
+        ],
+        [
+          172.72727272727272,
+          664.501953125
+        ],
+        [
+          172.72727272727272,
+          679.638671875
+        ],
+        [
+          39.521484375,
+          679.638671875
+        ]
+      ]
+    },
+    {
+      "title": "7.21 Oxoacids of Halogens",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          293.90625,
+          66.22314453125
+        ],
+        [
+          437.82608695652175,
+          66.22314453125
+        ],
+        [
+          437.82608695652175,
+          79.08935546875
+        ],
+        [
+          293.90625,
+          79.08935546875
+        ]
+      ]
+    },
+    {
+      "title": "7.22 Interhalogen Compounds",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          292.79296875,
+          380.31005859375
+        ],
+        [
+          455.8498023715415,
+          380.31005859375
+        ],
+        [
+          455.8498023715415,
+          394.68994140625
+        ],
+        [
+          292.79296875,
+          394.68994140625
+        ]
+      ]
+    },
+    {
+      "title": "Code:",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          310.8837890625,
+          516.54052734375
+        ],
+        [
+          341.699604743083,
+          516.54052734375
+        ],
+        [
+          341.699604743083,
+          527.4201355275895
+        ],
+        [
+          310.8837890625,
+          527.4201355275895
+        ]
+      ]
+    },
+    {
+      "title": "7.23 Group-18 elements",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          292.236328125,
+          604.33349609375
+        ],
+        [
+          425.0592885375494,
+          604.33349609375
+        ],
+        [
+          425.0592885375494,
+          618.71337890625
+        ],
+        [
+          292.236328125,
+          618.71337890625
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          256.0546875,
+          196.56340755082286
+        ],
+        [
+          311.71875,
+          196.56340755082286
+        ],
+        [
+          311.71875,
+          207.75146484375
+        ],
+        [
+          256.0546875,
+          207.75146484375
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          194.50592885375494,
+          351.1132623426912
+        ],
+        [
+          374.74308300395256,
+          351.1132623426912
+        ],
+        [
+          374.74308300395256,
+          371.3697967086157
+        ],
+        [
+          194.50592885375494,
+          371.3697967086157
+        ]
+      ]
+    },
+    {
+      "title": "The p-Block Elements 53",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          38.6865234375,
+          43.1396484375
+        ],
+        [
+          527.5149593353271,
+          43.1396484375
+        ],
+        [
+          527.5149593353271,
+          54.48467445373535
+        ],
+        [
+          38.6865234375,
+          54.48467445373535
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          207
+        ],
+        [
+          "Span",
+          161
+        ],
+        [
+          "ListItem",
+          85
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          163
+        ],
+        [
+          "Line",
+          119
+        ],
+        [
+          "ListItem",
+          79
+        ],
+        [
+          "ListGroup",
+          13
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          229
+        ],
+        [
+          "Span",
+          169
+        ],
+        [
+          "ListItem",
+          85
+        ],
+        [
+          "TableCell",
+          14
+        ],
+        [
+          "ListGroup",
+          12
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          176
+        ],
+        [
+          "Line",
+          126
+        ],
+        [
+          "ListItem",
+          87
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          148
+        ],
+        [
+          "Line",
+          121
+        ],
+        [
+          "ListItem",
+          73
+        ],
+        [
+          "TableCell",
+          59
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "SectionHeader",
+          6
+        ],
+        [
+          "PageHeader",
+          4
+        ],
+        [
+          "Table",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "TableCell",
+          160
+        ],
+        [
+          "Line",
+          125
+        ],
+        [
+          "Span",
+          95
+        ],
+        [
+          "ListItem",
+          32
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          87
+        ],
+        [
+          "Span",
+          72
+        ],
+        [
+          "Equation",
+          13
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "ListItem",
+          8
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Picture",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          103
+        ],
+        [
+          "Line",
+          90
+        ],
+        [
+          "Text",
+          21
+        ],
+        [
+          "Equation",
+          14
+        ],
+        [
+          "PageHeader",
+          3
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          142
+        ],
+        [
+          "Span",
+          113
+        ],
+        [
+          "Text",
+          22
+        ],
+        [
+          "ListItem",
+          9
+        ],
+        [
+          "Equation",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          143
+        ],
+        [
+          "Line",
+          48
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Figure",
+          3
+        ],
+        [
+          "Picture",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\21_The_p-Block_Elements"
+}

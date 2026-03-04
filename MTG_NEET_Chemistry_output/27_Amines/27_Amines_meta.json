@@ -1,0 +1,597 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Amines",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          289.7314453125,
+          111.63330078125
+        ],
+        [
+          414.54545454545456,
+          111.63330078125
+        ],
+        [
+          414.54545454545456,
+          141.14990234375
+        ],
+        [
+          289.7314453125,
+          141.14990234375
+        ]
+      ]
+    },
+    {
+      "title": "13.4 Preparation of Amines",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.55731225296443,
+          226.2939453125
+        ],
+        [
+          190.7509881422925,
+          226.2939453125
+        ],
+        [
+          190.7509881422925,
+          240.07744433688288
+        ],
+        [
+          43.55731225296443,
+          240.07744433688288
+        ]
+      ]
+    },
+    {
+      "title": "13.6 Chemical Reactions",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          43.1396484375,
+          113.14697265625
+        ],
+        [
+          176.1767578125,
+          113.14697265625
+        ],
+        [
+          176.1767578125,
+          127.26604652404785
+        ],
+        [
+          43.1396484375,
+          127.26604652404785
+        ]
+      ]
+    },
+    {
+      "title": "13.7 Methods of Preparation of Diazonium Salts",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          41.748046875,
+          586.16943359375
+        ],
+        [
+          278.6166007905138,
+          586.16943359375
+        ],
+        [
+          278.6166007905138,
+          612.65869140625
+        ],
+        [
+          41.748046875,
+          612.65869140625
+        ]
+      ]
+    },
+    {
+      "title": "13.9 Chemical Reactions",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          41.19140625,
+          689.4724104549855
+        ],
+        [
+          176.4822134387352,
+          689.4724104549855
+        ],
+        [
+          176.4822134387352,
+          703.1005859375
+        ],
+        [
+          41.19140625,
+          703.1005859375
+        ]
+      ]
+    },
+    {
+      "title": "13.A Other Nitrogen Containing Compounds",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          42.80632411067194,
+          401.50146484375
+        ],
+        [
+          276.650390625,
+          401.50146484375
+        ],
+        [
+          276.650390625,
+          417.134559535334
+        ],
+        [
+          42.80632411067194,
+          417.134559535334
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          252.9931640625,
+          637.255859375
+        ],
+        [
+          312.4110671936759,
+          637.255859375
+        ],
+        [
+          312.4110671936759,
+          648.9593417231365
+        ],
+        [
+          252.9931640625,
+          648.9593417231365
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          193.7109375,
+          71.2729912875121
+        ],
+        [
+          378.498023715415,
+          71.2729912875121
+        ],
+        [
+          378.498023715415,
+          91.19873046875
+        ],
+        [
+          193.7109375,
+          91.19873046875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          145
+        ],
+        [
+          "Span",
+          87
+        ],
+        [
+          "ListItem",
+          46
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "ListGroup",
+          8
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          335
+        ],
+        [
+          "Line",
+          93
+        ],
+        [
+          "ListItem",
+          29
+        ],
+        [
+          "Equation",
+          7
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          87
+        ],
+        [
+          "Span",
+          42
+        ],
+        [
+          "ListItem",
+          22
+        ],
+        [
+          "TableCell",
+          18
+        ],
+        [
+          "Equation",
+          8
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          112
+        ],
+        [
+          "Span",
+          66
+        ],
+        [
+          "ListItem",
+          30
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "Equation",
+          7
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          172
+        ],
+        [
+          "Span",
+          131
+        ],
+        [
+          "ListItem",
+          24
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "Equation",
+          7
+        ],
+        [
+          "ListGroup",
+          5
+        ],
+        [
+          "PageHeader",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          75
+        ],
+        [
+          "Span",
+          41
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "Equation",
+          8
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          78
+        ],
+        [
+          "Span",
+          64
+        ],
+        [
+          "Equation",
+          13
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          81
+        ],
+        [
+          "Span",
+          52
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "Equation",
+          9
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          42
+        ],
+        [
+          "Span",
+          8
+        ],
+        [
+          "Equation",
+          6
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\27_Amines"
+}

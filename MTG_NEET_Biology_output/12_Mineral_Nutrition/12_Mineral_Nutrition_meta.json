@@ -1,0 +1,597 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Mineral Nutrition 12",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          79.84199333190918,
+          94.0473575592041
+        ],
+        [
+          492.6796932220459,
+          94.0473575592041
+        ],
+        [
+          492.6796932220459,
+          150.04949378967285
+        ],
+        [
+          79.84199333190918,
+          150.04949378967285
+        ]
+      ]
+    },
+    {
+      "title": "12.2 Essential Mineral Elements",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          43.41796875,
+          226.67236328125
+        ],
+        [
+          210.13162803649902,
+          226.67236328125
+        ],
+        [
+          210.13162803649902,
+          241.35601234436035
+        ],
+        [
+          43.41796875,
+          241.35601234436035
+        ]
+      ]
+    },
+    {
+      "title": "12.3 Mechanism of Absorption of Elements",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          43.55731225296443,
+          65.46630859375
+        ],
+        [
+          267.3517786561265,
+          65.46630859375
+        ],
+        [
+          267.3517786561265,
+          79.84619140625
+        ],
+        [
+          43.55731225296443,
+          79.84619140625
+        ]
+      ]
+    },
+    {
+      "title": "12.6 Metabolism of Nitrogen",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          42.861328125,
+          154.39453125
+        ],
+        [
+          197.5098814229249,
+          154.39453125
+        ],
+        [
+          197.5098814229249,
+          168.054211035818
+        ],
+        [
+          42.861328125,
+          168.054211035818
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          252.4365234375,
+          425.72021484375
+        ],
+        [
+          311.8230037689209,
+          425.72021484375
+        ],
+        [
+          311.8230037689209,
+          437.21599769592285
+        ],
+        [
+          252.4365234375,
+          437.21599769592285
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          195.380859375,
+          563.46435546875
+        ],
+        [
+          374.619140625,
+          563.46435546875
+        ],
+        [
+          374.619140625,
+          583.5334873199463
+        ],
+        [
+          195.380859375,
+          583.5334873199463
+        ]
+      ]
+    },
+    {
+      "title": "12. (b)",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          41.30434782608695,
+          616.44287109375
+        ],
+        [
+          74.34782608695652,
+          616.44287109375
+        ],
+        [
+          74.34782608695652,
+          625.701839303001
+        ],
+        [
+          41.30434782608695,
+          625.701839303001
+        ]
+      ]
+    },
+    {
+      "title": "15. None of the options is correct.",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          291.3833992094862,
+          64.52081316553728
+        ],
+        [
+          444.5849802371541,
+          64.52081316553728
+        ],
+        [
+          444.5849802371541,
+          74.54833984375
+        ],
+        [
+          291.3833992094862,
+          74.54833984375
+        ]
+      ]
+    },
+    {
+      "title": "20. (a)",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          290.6324110671937,
+          493.6592449177154
+        ],
+        [
+          323.67588932806325,
+          493.6592449177154
+        ],
+        [
+          323.67588932806325,
+          504.052734375
+        ],
+        [
+          290.6324110671937,
+          504.052734375
+        ]
+      ]
+    },
+    {
+      "title": "Telegram @unacademyplusdiscounts",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          212.44140625,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          6.9892578125
+        ],
+        [
+          423.5768127441406,
+          21.78631591796875
+        ],
+        [
+          212.44140625,
+          21.78631591796875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          366
+        ],
+        [
+          "Line",
+          77
+        ],
+        [
+          "ListItem",
+          45
+        ],
+        [
+          "TableCell",
+          26
+        ],
+        [
+          "Text",
+          18
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          489
+        ],
+        [
+          "TableCell",
+          215
+        ],
+        [
+          "Line",
+          100
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Form",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          126
+        ],
+        [
+          "Line",
+          112
+        ],
+        [
+          "ListItem",
+          60
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          544
+        ],
+        [
+          "TableCell",
+          136
+        ],
+        [
+          "Line",
+          80
+        ],
+        [
+          "ListItem",
+          55
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListGroup",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          111
+        ],
+        [
+          "Line",
+          109
+        ],
+        [
+          "ListItem",
+          11
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          128
+        ],
+        [
+          "Span",
+          64
+        ],
+        [
+          "ListItem",
+          18
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          121
+        ],
+        [
+          "Line",
+          104
+        ],
+        [
+          "ListItem",
+          19
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          45
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\12_Mineral_Nutrition"
+}

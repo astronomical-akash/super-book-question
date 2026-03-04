@@ -1,0 +1,348 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Surface Chemistry",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          203.73046875,
+          110.498046875
+        ],
+        [
+          502.4110671936759,
+          110.498046875
+        ],
+        [
+          502.4110671936759,
+          149.853515625
+        ],
+        [
+          203.73046875,
+          149.853515625
+        ]
+      ]
+    },
+    {
+      "title": "5.1 Adsorption",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          46.4794921875,
+          225.91552734375
+        ],
+        [
+          134.42687747035572,
+          225.91552734375
+        ],
+        [
+          134.42687747035572,
+          240.29541015625
+        ],
+        [
+          46.4794921875,
+          240.29541015625
+        ]
+      ]
+    },
+    {
+      "title": "5.2 Catalysis",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          294.1845703125,
+          406.63117134559536
+        ],
+        [
+          373.99209486166006,
+          407.55615234375
+        ],
+        [
+          373.99209486166006,
+          421.93603515625
+        ],
+        [
+          294.1845703125,
+          421.93603515625
+        ]
+      ]
+    },
+    {
+      "title": "5.3 Colloids",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          45.9228515625,
+          228.94287109375
+        ],
+        [
+          118.65830039978027,
+          228.94287109375
+        ],
+        [
+          118.65830039978027,
+          243.6149845123291
+        ],
+        [
+          45.9228515625,
+          243.6149845123291
+        ]
+      ]
+    },
+    {
+      "title": "5.4 Classification of Colloids",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          44.53125,
+          331.11572265625
+        ],
+        [
+          203.73046875,
+          331.11572265625
+        ],
+        [
+          203.73046875,
+          345.5039920806885
+        ],
+        [
+          44.53125,
+          345.5039920806885
+        ]
+      ]
+    },
+    {
+      "title": "ANSWER KEY",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          253.5498046875,
+          177.8564453125
+        ],
+        [
+          313.1620553359684,
+          177.8564453125
+        ],
+        [
+          313.1620553359684,
+          188.4521484375
+        ],
+        [
+          253.5498046875,
+          188.4521484375
+        ]
+      ]
+    },
+    {
+      "title": "Hints & Explanations",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          195.25691699604744,
+          264.8354307841239
+        ],
+        [
+          375.49407114624506,
+          267.0861568247822
+        ],
+        [
+          375.49407114624506,
+          288.09293320425945
+        ],
+        [
+          194.50592885375494,
+          286.8408203125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          122
+        ],
+        [
+          "Line",
+          80
+        ],
+        [
+          "ListItem",
+          49
+        ],
+        [
+          "ListGroup",
+          9
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          346
+        ],
+        [
+          "Line",
+          90
+        ],
+        [
+          "ListItem",
+          67
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "ListGroup",
+          12
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          130
+        ],
+        [
+          "Span",
+          87
+        ],
+        [
+          "ListItem",
+          21
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "ListGroup",
+          6
+        ],
+        [
+          "Equation",
+          5
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          156
+        ],
+        [
+          "Line",
+          45
+        ],
+        [
+          "ListItem",
+          11
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "ListGroup",
+          3
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\19_Surface_Chemistry"
+}

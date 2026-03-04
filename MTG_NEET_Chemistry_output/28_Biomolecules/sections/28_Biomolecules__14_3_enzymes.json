@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "chapter_number": "28",
+    "source_book": "MTG NEET Chemistry",
+    "section": "14.3 Enzymes",
+    "total_questions": 5,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T09:54:37.341980"
+  },
+  "questions": [
+    {
+      "id": "q36",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "RNA and DNA are chiral molecules, their chirality is due to",
+      "question_latex": "RNA and DNA are chiral molecules, their chirality is due to",
+      "options": [
+        {
+          "id": "a",
+          "text": "chiral bases",
+          "latex": "chiral bases",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "chiral phosphate ester units",
+          "latex": "chiral phosphate ester units",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "*D*-sugar component",
+          "latex": "$\\textit{D}$-sugar component",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "*L*-sugar component.",
+          "latex": "$\\textit{L}$-sugar component.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2007"
+    },
+    {
+      "id": "q37",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "A sequence of how many nucleotides in messenger RNA makes a codon for an amino acid?",
+      "question_latex": "A sequence of how many nucleotides in messenger RNA makes a codon for an amino acid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Three",
+          "latex": "Three",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Four",
+          "latex": "Four",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "One",
+          "latex": "One",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Two",
+          "latex": "Two",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2004"
+    },
+    {
+      "id": "q38",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Chargaff 's rule states that in an organism",
+      "question_latex": "Chargaff 's rule states that in an organism",
+      "options": [
+        {
+          "id": "a",
+          "text": "amount of adenine (A) is equal to that of thymine (T) and the amount of guanine (G) is equal to that of cytosine (C)",
+          "latex": "amount of adenine (A) is equal to that of thymine (T) and the amount of guanine (G) is equal to that of cytosine (C)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "amount of adenine (A) is equal to that of guanine (G) and the amount of thymine (T) is equal to that of cytosine (C)",
+          "latex": "amount of adenine (A) is equal to that of guanine (G) and the amount of thymine (T) is equal to that of cytosine (C)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "amount of adenine (A) is equal to that of cytosine (C) and the amount of thymine (T) is equal to that of guanine (G)",
+          "latex": "amount of adenine (A) is equal to that of cytosine (C) and the amount of thymine (T) is equal to that of guanine (G)",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "amounts of all bases are equal.",
+          "latex": "amounts of all bases are equal.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q39",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Which of the following is correct about H-bonding in nucleotide?",
+      "question_latex": "Which of the following is correct about H-bonding in nucleotide?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A T, G C",
+          "latex": "A T, G C",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "A G , T C",
+          "latex": "A G , T C",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "G T, A C",
+          "latex": "G T, A C",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "A A, T T",
+          "latex": "A A, T T",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2001"
+    },
+    {
+      "id": "q40",
+      "type": "standard",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "An example of biopolymer is",
+      "question_latex": "An example of biopolymer is",
+      "options": [
+        {
+          "id": "a",
+          "text": "teflon",
+          "latex": "teflon",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "neoprene",
+          "latex": "neoprene",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "nylon-6, 6",
+          "latex": "nylon-6, 6",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "DNA.",
+          "latex": "DNA.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1994"
+    }
+  ]
+}

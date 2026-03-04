@@ -1,0 +1,406 @@
+{
+  "metadata": {
+    "subject": "Biology",
+    "chapter": "BiologicalClassification",
+    "chapter_number": "02",
+    "source_book": "MTG NEET Biology",
+    "section": "2.0 Introduction",
+    "total_questions": 8,
+    "schema_version": "2.0",
+    "extracted_at": "2026-03-04T08:53:13.691777"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Five kingdom system of classification suggested by R.H. Whittaker is not based on",
+      "question_latex": "Five kingdom system of classification suggested by R.H. Whittaker is not based on",
+      "options": [
+        {
+          "id": "a",
+          "text": "presence or absence of a well defined nucleus",
+          "latex": "presence or absence of a well defined nucleus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "mode of reproduction",
+          "latex": "mode of reproduction",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "mode of nutrition",
+          "latex": "mode of nutrition",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "complexity of body organisation.",
+          "latex": "complexity of body organisation.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2014"
+    },
+    {
+      "id": "q2",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "Maximum nutritional diversity is found in the group",
+      "question_latex": "Maximum nutritional diversity is found in the group",
+      "options": [
+        {
+          "id": "a",
+          "text": "fungi",
+          "latex": "fungi",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "animalia",
+          "latex": "animalia",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "monera",
+          "latex": "monera",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "plantae.",
+          "latex": "plantae.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2012"
+    },
+    {
+      "id": "q3",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Medium",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In the five kingdom classification, Chlamydomonas and Chlorella have been included in",
+      "question_latex": "In the five kingdom classification, $\\textit{Chlamydomonas}$ and $\\textit{Chlorella}$ have been included in",
+      "options": [
+        {
+          "id": "a",
+          "text": "protista",
+          "latex": "protista",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "algae",
+          "latex": "algae",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "plantae",
+          "latex": "plantae",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "monera.",
+          "latex": "monera.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "a",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "Mains 2012"
+    },
+    {
+      "id": "q4",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In which kingdom would you classify the archaea and nitrogen-fixing organisms, if the five kingdom system of classification is used?",
+      "question_latex": "In which kingdom would you classify the archaea and nitrogen-fixing organisms, if the five kingdom system of classification is used?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plantae",
+          "latex": "Plantae",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Fungi",
+          "latex": "Fungi",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Protista",
+          "latex": "Protista",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Monera",
+          "latex": "Monera",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "d",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2003"
+    },
+    {
+      "id": "q5",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In five kingdom system, the main basis of classification is",
+      "question_latex": "In five kingdom system, the main basis of classification is",
+      "options": [
+        {
+          "id": "a",
+          "text": "structure of nucleus",
+          "latex": "structure of nucleus",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "mode of nutrition",
+          "latex": "mode of nutrition",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "structure of cell wall",
+          "latex": "structure of cell wall",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "asexual reproduction.",
+          "latex": "asexual reproduction.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "2002"
+    },
+    {
+      "id": "q6",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "In the five kingdom system of classification, which single kingdom out of the following can include blue-green algae, nitrogen fixing bacteria and methanogenic archaebacteria?",
+      "question_latex": "In the five kingdom system of classification, which single kingdom out of the following can include blue-green algae, nitrogen fixing bacteria and methanogenic archaebacteria?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plantae",
+          "latex": "Plantae",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Protista",
+          "latex": "Protista",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Monera",
+          "latex": "Monera",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Fungi",
+          "latex": "Fungi",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "c",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1998"
+    },
+    {
+      "id": "q7",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "BGA (blue green algae) are included in which of the following groups?",
+      "question_latex": "BGA (blue green algae) are included in which of the following groups?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bryophytes",
+          "latex": "Bryophytes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "Prokaryotes",
+          "latex": "Prokaryotes",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "Protista",
+          "latex": "Protista",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "Fungi",
+          "latex": "Fungi",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1996"
+    },
+    {
+      "id": "q8",
+      "type": "standard",
+      "subject": "Biology",
+      "chapter": "BiologicalClassification",
+      "difficulty": "Easy",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "has_image": false,
+      "media": null,
+      "question_text": "An important criterion for modern day classification is",
+      "question_latex": "An important criterion for modern day classification is",
+      "options": [
+        {
+          "id": "a",
+          "text": "resemblances in morphology",
+          "latex": "resemblances in morphology",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "b",
+          "text": "anatomical and physiological traits",
+          "latex": "anatomical and physiological traits",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "c",
+          "text": "breeding habits",
+          "latex": "breeding habits",
+          "has_image": false,
+          "image": null
+        },
+        {
+          "id": "d",
+          "text": "presence or absence of notochord.",
+          "latex": "presence or absence of notochord.",
+          "has_image": false,
+          "image": null
+        }
+      ],
+      "answer": "b",
+      "explanation": "",
+      "explanation_latex": "",
+      "source": "1991"
+    }
+  ]
+}
