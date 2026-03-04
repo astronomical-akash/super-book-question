@@ -39,8 +39,9 @@ if not api_key:
 genai.configure(api_key=api_key)
 
 MODEL_NAME    = "models/gemini-2.5-flash"   # high output capacity
-SCHEMA_DOC_PATH = r"d:\book_mdx_react\question\Comprehensive Guide\SCHEMA_DOCUMENTATION.md"
-ROOT_DIR      = r"d:\book_mdx_react\question\MTG_NEET_Biology_output"
+_SCRIPT_DIR   = Path(__file__).parent
+SCHEMA_DOC_PATH = str(_SCRIPT_DIR / "Comprehensive Guide" / "SCHEMA_DOCUMENTATION.md")
+ROOT_DIR      = str(_SCRIPT_DIR / "MTG_NEET_Biology_output")
 MAX_CHUNK_CHARS  = 20_000   # chars per chunk before splitting
 MAX_OUTPUT_TOKENS = 16384   # allow large responses
 VERBOSE       = True        # print full prompt to terminal
